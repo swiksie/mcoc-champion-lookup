@@ -3304,5 +3304,568 @@
    "defenders": [],
    "summonerSelected": true
   }
- ]
+ ],
+ "nodeText": {
+  "Adaptive (Passive)": {
+   "text": "When the Defender is struck, they gain either an indefinite +4% Physical Resistance or Energy Resistance Passive. The type of Passive gained cycles every 8 seconds, starting with Physical Resistance, and only one can be gained per cycle.",
+   "approx": false
+  },
+  "Aggression (Precision)": {
+   "text": "Every 2 seconds on a timer, gain a Precision passive increasing Critical Hit Chance by 25% per stack. When struck, reset the timer and remove a Precision passive stack.",
+   "approx": false
+  },
+  "Aggression: Fury": {
+   "text": "Every 2 seconds on a timer, gain a Fury passive increasing Attack by 50% per stack. When struck, reset the timer and remove a Fury passive stack.",
+   "approx": false
+  },
+  "Aggression: Prowess": {
+   "text": "Every 2 seconds, the Defender gains a Prowess Passive increasing Special Attack damage by 50% per stack. When the Defender is struck, remove a stack.",
+   "approx": false
+  },
+  "Always Forward": {
+   "text": "The Defender cannot heal above the amount of Health they started the fight with.",
+   "approx": false
+  },
+  "Arrogance 1": {
+   "text": "Every 15 Hits on the Attacker's Combo Meter afflicts them with a Falter Passive. Falter causes their attacks to Miss, and lasts 3 second(s). When the Attacker is Struck, Falter is removed.",
+   "approx": true
+  },
+  "Arrogance 2": {
+   "text": "Every 15 Hits on the Attacker's Combo Meter afflicts them with a Falter Passive. Falter causes their attacks to Miss, and lasts 3 second(s). When the Attacker is Struck, Falter is removed.",
+   "approx": false
+  },
+  "Aspect of Evolution": {
+   "text": "Whenever this Defender fills a bar of Power, they raise their Attack, Armor, Critical Rating, Critical Resistance, Block Penetration, Combat Power Rate, and Ability Accuracy attributes by 5% for the remainder of the fight.",
+   "approx": false
+  },
+  "Bane 1": {
+   "text": "Whichever Champion lands the first hit will place a Curse on the opposing Champion which deals 0.5% of their current Health as Direct Damage per second. Whenever a Champion with the Curse strikes the other Champion or if the Curse has been on the same Champion for 10 seconds, it passes to the other Champion.",
+   "approx": false
+  },
+  "Be Like Water 1": {
+   "text": "Whenever the Defender is inflicted with a non-damaging Debuff, they gain an Unblockable Passive for 6 second(s).",
+   "approx": false
+  },
+  "Be Like Water 2": {
+   "text": "Whenever the Defender is inflicted with a non-damaging Debuff, they gain an Unblockable Passive for 8 second(s).",
+   "approx": false
+  },
+  "Biohazard": {
+   "text": "When struck, 20% chance to inflict Bleed, dealing 100% of Attack as direct damage over 7.50 seconds. When Blocking an attack, 50% chance to inflict Poison, dealing 100% of Attack as direct damage over 7.50 seconds.",
+   "approx": false
+  },
+  "Blood in the Water 1": {
+   "text": "While the Attacker is suffering from a Debuff, the Defender gains a Passive Fury granting +100% Attack Rating lasting until all Debuffs on the Attacker expire.",
+   "approx": false
+  },
+  "Breakthrough": {
+   "text": "This Champion starts with +5000 Armor Rating, but the Opponent reduces their Armor Rating by 200 with each hit.",
+   "approx": false
+  },
+  "Brute Force": {
+   "text": "If the Attacker hasn't landed a hit in 6 seconds they take Direct Damage, losing 100% of their total Health over 30 seconds. Landing a hit removes the Damage and resets the timer. The strength of this Damage is affected by Class Relationships.",
+   "approx": false
+  },
+  "Bubble Shield 1": {
+   "text": "Each time the Attacker Blocks an attack, their Block Proficiency reduces by 2%. After 10 stacks, the Defender's next attack is Unblockable.",
+   "approx": false
+  },
+  "Bubble Shield 2": {
+   "text": "Each time the Attacker Blocks an attack, their Block Proficiency reduces by 4%. After 10 stacks, the Defender's next attack is Unblockable.",
+   "approx": false
+  },
+  "Buffet Over Time 1": {
+   "text": "When the Attacker triggers a Buff, it is immediately Nullified and the Defender gains a Regeneration Buff, granting 5% of their Max Health over 7 seconds. This Ability has a 7 second cooldown.",
+   "approx": false
+  },
+  "Buffet Over Time 2": {
+   "text": "When the Attacker triggers a Buff, it is immediately Nullified and the Defender gains a Regeneration Buff, granting 5% of their Max Health over 7 seconds. This Ability has a 7 second cooldown.",
+   "approx": true
+  },
+  "Chitinous Thorns": {
+   "text": "Each time the Attacker makes contact with the Defender, the Attacker is inflicted with a Bleed Debuff for each Armor Up Buff on the Defender. Each Bleed deals 50% of the Defender's Attack in Direct Damage over 5 second(s).",
+   "approx": false
+  },
+  "Cold Turkey 2": {
+   "text": "Whenever the Attacker Purifies a Debuff they take a burst of Degeneration Damage equal to 30% of the Defender's Attack.",
+   "approx": false
+  },
+  "Combat Déjà vu – Prowess": {
+   "text": "Whenever the Attacker lands the same type of Basic Attack twice in a row, the Defender gains a Prowess Buff, increasing Special Attack Damage by 50% for 10 seconds.",
+   "approx": false
+  },
+  "Conflictor 1": {
+   "text": "Every 7 seconds the next Debuff activated on the Defender is immediately Purified. Each time this triggers, the Defender gains 25% of a bar of power.",
+   "approx": false
+  },
+  "Conflictor 2": {
+   "text": "Every 7 seconds the next Debuff activated on the Defender is immediately Purified. Each time this triggers, the Defender gains 50% of a bar of power.",
+   "approx": false
+  },
+  "Cornered 1": {
+   "text": "Whenever a damage over time Debuff is applied to the Defender, they gain 100% more power for the duration of that Debuff.",
+   "approx": false
+  },
+  "Cornered 2": {
+   "text": "Whenever a damage over time Debuff is applied to the Defender, they gain 200% more power for the duration of that Debuff.",
+   "approx": false
+  },
+  "Critical Setup": {
+   "text": "When the Attacker ends a Combo with the same attack they ended their previous combo with, the attack is a guaranteed Critical Hit.",
+   "approx": false
+  },
+  "Daunting Doom 1": {
+   "text": "Any time any Champion gains a Bar of Power, the Attacker is inflicted with a 10% Daunted Passive for 10 seconds.",
+   "approx": true
+  },
+  "Daunting Doom 2": {
+   "text": "Any time any Champion gains a Bar of Power, the Attacker is inflicted with a 10% Daunted Passive for 10 seconds.",
+   "approx": false
+  },
+  "Daunting Taunting 1": {
+   "text": "Each time the Attacker reaches a Bar of Power they are inflicted with a Taunt Debuff for 4 second(s).",
+   "approx": false
+  },
+  "Dirty Work 1": {
+   "text": "When the Attacker Purifies or Cleanses a Debuff, the Defender gains a non-stacking 40% Protection Passive for 10 seconds.",
+   "approx": true
+  },
+  "Dirty Work 2": {
+   "text": "When the Attacker Purifies or Cleanses a Debuff, the Defender gains a non-stacking 40% Protection Passive for 10 seconds.",
+   "approx": false
+  },
+  "Ebb and Flow – Intercept": {
+   "text": "The Defender has Protection, reducing all incoming damage by 60%. Intercepting the Defender removes the Protection and grants the Attacker a Fury Passive, increasing Attack Rating by 40% for 12 second(s). When the Fury expires, the Protection returns, and all Debuffs on the Defender are Purified.",
+   "approx": false
+  },
+  "Ebb and Flow – Knockdown": {
+   "text": "The Defender has Protection, reducing all incoming damage by 60%. Knocking down the Defender removes the Protection and grants the Attacker a Fury Passive, increasing Attack Rating by 40% for 12 second(s). When a Fury expires, the Protection returns, and all Debuffs on the Defender are Purified.",
+   "approx": false
+  },
+  "Empathic Lock 1": {
+   "text": "All Power Lock, Heal Block and Fate Seal Debuffs are automatically shared with the Attacker for 4 seconds. Attacker begins the fight with these 3 Debuffs for 8 seconds.",
+   "approx": false
+  },
+  "Empowered Immunity": {
+   "text": "Whenever this champion would receive a debuff they are immune to, they generate 33% of a Bar of Power.",
+   "approx": false
+  },
+  "Encroaching Stun 1": {
+   "text": "Every 20 seconds the Attacker becomes Stunned for 3 seconds, unless they are performing Special Attack 1 or Special Attack 2 when the timer expires. During this Stun, the Attacker's Armor Rating is doubled.",
+   "approx": true
+  },
+  "Encroaching Stun 2": {
+   "text": "Every 20 seconds the Attacker becomes Stunned for 3 seconds, unless they are performing Special Attack 1 or Special Attack 2 when the timer expires. During this Stun, the Attacker's Armor Rating is doubled.",
+   "approx": true
+  },
+  "Encroaching Stun 3": {
+   "text": "Every 20 seconds the Attacker becomes Stunned for 3 seconds, unless they are performing Special Attack 1 or Special Attack 2 when the timer expires. During this Stun, the Attacker's Armor Rating is doubled.",
+   "approx": false
+  },
+  "Enhanced Abilities": {
+   "text": "All abilities trigger 20% more often.",
+   "approx": true
+  },
+  "Enhanced Bleed (40)": {
+   "text": "Bleed abilities are 40% more effective.",
+   "approx": true
+  },
+  "Enhanced Special 1": {
+   "text": "Special 1 deals 30% more damage and the first melee hit or instant projectile hit, such as that from a beam or psychic blast, is Unblockable. Projectiles with flight time, such as an arrow or rock, are not Unblockable.",
+   "approx": false
+  },
+  "Fight or Flight": {
+   "text": "Every 12 seconds, the Defender gains an Unstoppable Buff for 4 seconds. If the Attacker is far away from the Defender when this triggers, the Attacker gains Unstoppable instead.",
+   "approx": false
+  },
+  "Fisticuffs 2": {
+   "text": "Neither Champion can activate Buffs or Debuffs for the first 20 seconds of the fight.",
+   "approx": false
+  },
+  "Footloose 1": {
+   "text": "After activating a Special Attack, the Defender gains an Evade Buff granting a 25% chance to Evade incoming attacks, and an Unstoppable Buff for 3 seconds.",
+   "approx": false
+  },
+  "Force of Will": {
+   "text": "The Defender is Immune to Ability Accuracy reduction Passives and Debuffs.",
+   "approx": false
+  },
+  "Gifted (Ability Accuracy) 1": {
+   "text": "The Defender's Ability Accuracy is increased by 20%.",
+   "approx": false
+  },
+  "Gifted (Ability Accuracy) 2": {
+   "text": "The Defender's Ability Accuracy is increased by 50%.",
+   "approx": false
+  },
+  "Hazard Shift – Coldsnap and Bleed": {
+   "text": "Striking the Defender has a 40% chance to inflict the Attacker with a Coldsnap Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Bleed instead.",
+   "approx": false
+  },
+  "Hazard Shift – Incinerate and Bleed": {
+   "text": "Striking the Defender has a 40% chance to inflict the Attacker with an Incinerate Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Bleed instead.",
+   "approx": false
+  },
+  "Hazard Shift – Incinerate and Poison": {
+   "text": "Striking the Defender has a 40% chance to inflict the Attacker with an Incinerate Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Poison instead.",
+   "approx": false
+  },
+  "Hazard Shift – Incinerate, Poison": {
+   "text": "Striking the Defender has a 40% chance to inflict the Attacker with an Incinerate Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Poison instead.",
+   "approx": false
+  },
+  "Hazard Shift – Incinerate, Shock": {
+   "text": "Striking the Defender has a 40% chance to inflict the Attacker with an Incinerate Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Shock instead.",
+   "approx": false
+  },
+  "Hazard Shift – Poison and Coldsnap": {
+   "text": "Striking the Defender has a 40% chance to inflict the Attacker with a Poison Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Coldsnap instead.",
+   "approx": false
+  },
+  "Hazard Shift – Poison, Rupture": {
+   "text": "Striking the Defender has a 40% chance to inflict the Attacker with a Poison Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Rupture instead.",
+   "approx": false
+  },
+  "Hazard Shift – Rupture and Bleed": {
+   "text": "Striking the Defender has a 40% chance to inflict the Attacker with a Rupture Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Bleed instead.",
+   "approx": false
+  },
+  "Hazard Shift – Shock and Bleed": {
+   "text": "Striking the Defender has a 40% chance to inflict the Attacker with a Shock Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Bleed instead.",
+   "approx": false
+  },
+  "Hazard Shift – Shock and Poison": {
+   "text": "Striking the Defender has a 40% chance to inflict the Attacker with a Shock Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Poison instead.",
+   "approx": false
+  },
+  "Heal Block (Debuff)": {
+   "text": "The Attacker is permanently affected by a Heal Block Debuff.",
+   "approx": false
+  },
+  "Healthy Disposition": {
+   "text": "The Defender rotates between Stun, Slow and Heal Block Immunity every 8 seconds.",
+   "approx": false
+  },
+  "Heavy-Hitter": {
+   "text": "The Defender is Unstoppable during Heavy Attacks. This cannot be prevented by Ability Accuracy Reduction.",
+   "approx": false
+  },
+  "High Energy Diet 1": {
+   "text": "The Defender has 99% Energy Resistance, and any Hit that deals Energy Damage Regenerates them for what the damage would have been. While the Defender is affected by an Incinerate, Shock, or Coldsnap Debuff, the Defender gains 100% of a Bar of Power every 10 second(s).",
+   "approx": true
+  },
+  "Improved Power Gain 1": {
+   "text": "Increases all Power this Defender receives from Power Gain Effects by 50%.",
+   "approx": true
+  },
+  "Improved Power Gain 50%": {
+   "text": "Increases all Power this Defender receives from Power Gain Effects by 50%.",
+   "approx": false
+  },
+  "Indomitable": {
+   "text": "The Defender's healing abilities can't be reversed, when this would occur they're instead only prevented from Healing.",
+   "approx": false
+  },
+  "Kinetic Reactor": {
+   "text": "The Defender gains 5.5% of their Max Power when striking the Attacker's Block.",
+   "approx": false
+  },
+  "Kinetic Transference 1": {
+   "text": "Blocked attacks cause the Defender to gain 5% Power. If the Blocked attack dealt 0 damage, the amount of Power gained is doubled.",
+   "approx": false
+  },
+  "Life Transfer": {
+   "text": "The Opponent suffers a permanent Degeneration effect, losing 2% of their Max Health per second, but Lifestealing 125% of their Damage done. The Lifesteal percentage is affected by Class Relationships.",
+   "approx": false
+  },
+  "Limber 10": {
+   "text": "Each time the Defender receives a Stun Debuff, they reduce the Duration of further Stun Debuffs by 10%.",
+   "approx": false
+  },
+  "Limber 20": {
+   "text": "Each time the Defender receives a Stun Debuff, they reduce the Duration of further Stun Debuffs by 10%.",
+   "approx": true
+  },
+  "Limited Immunity 1": {
+   "text": "Defender is Immune to all Debuffs for the first 18 seconds of the fight.",
+   "approx": true
+  },
+  "Make A Stand 1": {
+   "text": "The Defender has indefinite Protection, reducing all damage received by 50%. This goes onto cooldown for 15 seconds when knocked down.",
+   "approx": false
+  },
+  "Make A Stand 2": {
+   "text": "The Defender has indefinite Protection, reducing all damage received by 75%. This goes onto cooldown for 15 seconds when knocked down.",
+   "approx": false
+  },
+  "Masochism Over Time 1": {
+   "text": "Whenever the Defender is inflicted with a Debuff, it is immediately Purified and the Defender gains a Regeneration Buff, granting 5% of their Max Health over 7 seconds. This Ability has a 7 second cooldown.",
+   "approx": false
+  },
+  "Masochism Over Time 2": {
+   "text": "Whenever the Defender is inflicted with a Debuff, it is immediately Purified and the Defender gains a Regeneration Buff, granting 10% of their Max Health over 7 seconds. This Ability has a 7 second cooldown.",
+   "approx": false
+  },
+  "Mighty-Charge 1": {
+   "text": "When performing a Medium dash attack the Defender Purifies all active Debuffs and becomes immune to future Debuffs until the dash ends. Any Debuffs remaining after the Purify are removed when the Immunity activates.",
+   "approx": false
+  },
+  "Missing in Action 1": {
+   "text": "Whenever a Buff on the Defender Expires, if the Attacker lands a Heavy or Special Attack within 4 seconds the Defender is Faltered for 4 seconds, otherwise, the Attacker is. Faltered Champions have 100% chance for their attacks to Miss.",
+   "approx": true
+  },
+  "Missing in Action 2": {
+   "text": "Whenever a Buff on the Defender Expires, if the Attacker lands a Heavy or Special Attack within 4 seconds the Defender is Faltered for 4 seconds, otherwise, the Attacker is. Faltered Champions have 100% chance for their attacks to Miss.",
+   "approx": false
+  },
+  "Mix Master": {
+   "text": "If the Attacker attempts the same Basic Attack twice in a row the Defender has a 100% chance to Evade the second Attack.",
+   "approx": false
+  },
+  "Now You See Me 1": {
+   "text": "Every 10 seconds the Attacker is inflicted with a Falter Debuff giving them a 100% chance to Miss for 3 seconds. If the Attacker lands a hit this timer is reset.",
+   "approx": false
+  },
+  "Now You See Me 2": {
+   "text": "Every 8 seconds the Attacker is inflicted with a Falter Debuff giving them a 100% chance to Miss for 3 seconds. If the Attacker lands a hit this timer is reset.",
+   "approx": false
+  },
+  "Obstinate Charge 1": {
+   "text": "When the Defender performs the first attack in any combo, the Defender is Stun Immune until the attack ends. This immunity goes on cooldown for 8 second(s) when the Attacker performs a Well-Timed Block.",
+   "approx": true
+  },
+  "Obstinate Charge 2": {
+   "text": "When the Defender performs the first attack in any combo, the Defender is Stun Immune until the attack ends. This immunity goes on cooldown for 8 second(s) when the Attacker performs a Well-Timed Block.",
+   "approx": false
+  },
+  "One Eye Open": {
+   "text": "100% of the Damage dealt to the Defender while they are stunned is dealt back to the Attacker.",
+   "approx": false
+  },
+  "Opportunist 2": {
+   "text": "This Defender gains +25% Attack for each Buff on them.",
+   "approx": false
+  },
+  "Overwhelming Odds 1": {
+   "text": "This Defender gains +10% Attack for each Buff on them.",
+   "approx": false
+  },
+  "Overwhelming Odds 2": {
+   "text": "This Defender gains +25% Attack for each Buff on them.",
+   "approx": false
+  },
+  "Painful Retreat 1": {
+   "text": "Every 15 seconds, the Attacker is inflicted with a Power Sting, dealing 40% of the Defender's Attack as Direct Damage when activating a Special Attack. They can remove one Power Sting Debuff for every 10 hit(s) on their combo meter.",
+   "approx": false
+  },
+  "Painful Retreat 2": {
+   "text": "Every 15 seconds, the Attacker is inflicted with a Power Sting, dealing 40% of the Defender's Attack as Direct Damage when activating a Special Attack. They can remove one Power Sting Debuff for every 10 hit(s) on their combo meter.",
+   "approx": true
+  },
+  "Physical Resistance 40": {
+   "text": "+40% Physical Resistance.",
+   "approx": false
+  },
+  "Plagued Mind 1": {
+   "text": "Attacker's Power is drained every 30 seconds.",
+   "approx": false
+  },
+  "Power Creep 1": {
+   "text": "Each time the Defender Purifies or Cleanses a Debuff, they gain a Charge that permanently increases their Combat Power Rate by 5%. This goes up to a maximum of 20 Charges.",
+   "approx": true
+  },
+  "Power Creep 2": {
+   "text": "Each time the Defender Purifies or Cleanses a Debuff, they gain a Charge that permanently increases their Combat Power Rate by 5%. This goes up to a maximum of 20 Charges.",
+   "approx": false
+  },
+  "Power Efficiency": {
+   "text": "The Defender's Special Attacks cost 50% less Power.",
+   "approx": false
+  },
+  "Power Focus 1": {
+   "text": "The Defender gains +60% Combat Power Rate while below 1 Bar of Power, but suffers -80% Combat Power Rate while above.",
+   "approx": false
+  },
+  "Power Focus 2": {
+   "text": "The Defender gains +60% Combat Power Rate while below 2 Bars of Power, but suffers -80% Combat Power Rate while above.",
+   "approx": false
+  },
+  "Power Snack 1": {
+   "text": "When the Attacker triggers a Buff, it is immediately Nullified and the Defender gains 25% of a bar of power. This ability has a 7 second cooldown.",
+   "approx": false
+  },
+  "Power Snack 2": {
+   "text": "When the Attacker triggers a Buff, it is immediately Nullified and the Defender gains 50% of a bar of power. This ability has a 7 second cooldown.",
+   "approx": false
+  },
+  "Power Snack 3": {
+   "text": "When the Attacker triggers a Buff, it is immediately Nullified and the Defender gains 75% of a bar of power. This ability has a 7 second cooldown.",
+   "approx": false
+  },
+  "Prey on the Weak 2": {
+   "text": "The Defender gains 2% of their Max Power each time a Buff is Nullified, expires, or is removed off the Attacker.",
+   "approx": false
+  },
+  "Prey on the Weak 3": {
+   "text": "The Defender gains 3% of their Max Power each time a Buff is Nullified, expires, or is removed off the Attacker.",
+   "approx": false
+  },
+  "Prey on the Weak 4": {
+   "text": "The Defender gains 5% of their Max Power each time a Buff is Nullified, expires, or is removed off the Attacker.",
+   "approx": false
+  },
+  "Recovery 50": {
+   "text": "Healing and Regeneration abilities recover 50% more Health.",
+   "approx": true
+  },
+  "Redoubled Determination 1": {
+   "text": "For each Debuff, Defender gains +35% Attack and +10% Combat Power Rate. Bleed, Poison and Armor Break Debuffs count twice for this effect.",
+   "approx": false
+  },
+  "Redoubled Determination 2": {
+   "text": "For each Debuff, Defender gains +50% Attack and +15% Combat Power Rate. Bleed, Poison and Armor Break Debuffs count twice for this effect.",
+   "approx": false
+  },
+  "Reluctant Retaliation 1": {
+   "text": "When the Attacker activates a Special Attack, they are inflicted with a 30% Cowardice Passive for 15 seconds. Max stacks: 2.",
+   "approx": true
+  },
+  "Reluctant Retaliation 2": {
+   "text": "When the Attacker activates a Special Attack, they are inflicted with a 30% Cowardice Passive for 15 seconds. Max stacks: 2.",
+   "approx": false
+  },
+  "Rich get Richer 1": {
+   "text": "Whichever Champion has more Unique Buffs gains 5% of a bar of Power every second.",
+   "approx": true
+  },
+  "Rich get Richer 2": {
+   "text": "Whichever Champion has more Unique Buffs gains 9% of a bar of Power every second.",
+   "approx": false
+  },
+  "Rich get Richer 3": {
+   "text": "Whichever Champion has more Unique Buffs gains 12% of a bar of Power every second.",
+   "approx": false
+  },
+  "Right Back At It 1": {
+   "text": "When the Defender is knocked down by a Heavy or Special Attack they become Debuff Immune for 4 seconds.",
+   "approx": false
+  },
+  "Right Back At It 2": {
+   "text": "When the Defender is knocked down by a Heavy or Special Attack they become Debuff Immune for 4 seconds.",
+   "approx": true
+  },
+  "Rise to Power 1": {
+   "text": "When the Defender is knocked down a 4 second timer starts. While active, each time the Defender lands a hit or strikes into the block, they gain 15% of a bar of Power.",
+   "approx": false
+  },
+  "Rise to Power 2": {
+   "text": "When the Defender is knocked down a 4 second timer starts. While active, each time the Defender lands a hit or strikes into the block, they gain 30% of a bar of Power.",
+   "approx": false
+  },
+  "Sadist 1": {
+   "text": "This Defender gains +10% Attack for each Debuff on them.",
+   "approx": false
+  },
+  "Sadist 2": {
+   "text": "This Defender gains +25% Attack for each Debuff on them.",
+   "approx": false
+  },
+  "Safeguard": {
+   "text": "Prevents champion from losing more than 1% Health from a single source.",
+   "approx": false
+  },
+  "Second Wind (Damage Reflection) 1": {
+   "text": "Whenever the Defender Purifies or Cleanses a Debuff, they gain a Damage Reflection Passive for 6 seconds dealing back 25% of the damage dealt by the Attacker.",
+   "approx": true
+  },
+  "Second Wind (Damage Reflection) 2": {
+   "text": "Whenever the Defender Purifies or Cleanses a Debuff, they gain a Damage Reflection Passive for 6 seconds dealing back 25% of the damage dealt by the Attacker.",
+   "approx": false
+  },
+  "Sixth Sense 1": {
+   "text": "The Defender has a 40% Chance to Auto Block all Medium and Light Attacks.",
+   "approx": true
+  },
+  "Sixth Sense 2": {
+   "text": "The Defender has a 40% Chance to Auto Block all Medium and Light Attacks.",
+   "approx": false
+  },
+  "Sloped Armor 1": {
+   "text": "Each Armor Up Buff gives the Defender a 15% Chance to Glance incoming Attacks.",
+   "approx": true
+  },
+  "Sloped Armor 2": {
+   "text": "Each Armor Up Buff gives the Defender a 15% Chance to Glance incoming Attacks.",
+   "approx": false
+  },
+  "Special 2 Bias": {
+   "text": "This Defender is more likely to activate Special Attack 2.",
+   "approx": false
+  },
+  "Special Burst Trauma (Severe) 1": {
+   "text": "When the Defender activates a Special Attack, the Attacker is inflicted with a Severe Taunt Debuff and a Severe Physical Vulnerability Debuff reducing Physical Resistance by 300, each lasting 10 seconds.",
+   "approx": false
+  },
+  "Steady As She Goes 1": {
+   "text": "Each time the Attacker Blocks an attack, the Defender gains a 50% Inexorable Passive for 4 seconds.",
+   "approx": true
+  },
+  "Steady As She Goes 2": {
+   "text": "Each time the Attacker Blocks an attack, the Defender gains a 50% Inexorable Passive for 4 seconds.",
+   "approx": false
+  },
+  "Steady Perseverance 1": {
+   "text": "When the Defender activates a Special Attack, they gain a Stun Immunity Buff for 4 second(s) plus 2 second(s) for each of the Defender's unique Buffs. This Buff is paused during the Defender's Special Attacks.",
+   "approx": false
+  },
+  "Steady Perseverance 2": {
+   "text": "When the Defender activates a Special Attack, they gain a Stun Immunity Buff for 4 second(s) plus 2 second(s) for each of the Defender's unique Buffs. This Buff is paused during the Defender's Special Attacks.",
+   "approx": true
+  },
+  "Stun Immunity": {
+   "text": "The Defender is immune to the effects of Stun.",
+   "approx": false
+  },
+  "Stunning Reflection (Bleed, Shock)": {
+   "text": "At the start of the fight, the Defender receives a permanent Stun shield, while this shield is active the Defender can't be stunned. Every time a Stun is attempted, the Attacker is stunned instead for 3 seconds. The shield will go into a cooldown for 8 seconds if the Defender is inflicted with either Bleed or Shock. While this cooldown is active, the Attacker gains a +40% Fury Passive.",
+   "approx": false
+  },
+  "Stunning Reflection (Poison, Incinerate)": {
+   "text": "At the start of the fight, the Defender receives a permanent Stun shield, while this shield is active the Defender can't be stunned. Every time a Stun is attempted, the Attacker is stunned instead for 3 seconds. The shield will go into a cooldown for 8 seconds if the Defender is inflicted with either Poison or Incinerate. While this cooldown is active, the Attacker gains +40% Attack Rating.",
+   "approx": false
+  },
+  "Supercharge 1": {
+   "text": "Every 15 second(s) the Defender activates a Power Gain Buff, granting 20% of their maximum Power over 10 second(s).",
+   "approx": true
+  },
+  "Supercharge 2": {
+   "text": "Every 15 second(s) the Defender activates a Power Gain Buff, granting 20% of their maximum Power over 10 second(s).",
+   "approx": true
+  },
+  "Thorns (Physical) 1": {
+   "text": "When struck by a contact attack, the Defender has a 60% chance to deal 10% of their Attack as a burst of Physical Damage to the Attacker.",
+   "approx": true
+  },
+  "Thorns (Physical) 2": {
+   "text": "When struck by a contact attack, the Defender has a 60% chance to deal 10% of their Attack as a burst of Physical Damage to the Attacker.",
+   "approx": false
+  },
+  "Tranquility 2": {
+   "text": "Every 20 seconds, all Buffs and Debuffs are removed from both Champions and both Champions are reset to 0 Power.",
+   "approx": false
+  },
+  "Arc Overload 2.0": {
+   "text": "At the start of the fight and then every 15 seconds, the Defender gains a short Armor Up and a large Regeneration buff.",
+   "approx": true
+  },
+  "E.M.P. Modification": {
+   "text": "The Defender takes 90% less damage unless it is Poisoned, and Poison hurts it more. Both fighters' hits can apply Poison.",
+   "approx": false
+  },
+  "Electric Fluctuations 2": {
+   "text": "Shortens the Attacker's buffs, and Robot attackers lose Ability Accuracy.",
+   "approx": true
+  }
+ },
+ "nodeTextSource": "https://marvel-contestofchampions.fandom.com/wiki/Node"
 }

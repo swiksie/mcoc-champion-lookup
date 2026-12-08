@@ -1,0 +1,142 @@
+# Node buff descriptions from the community MCOC wiki "Node" page (checked 2026-12-08).
+# name<TAB>description. A leading ~ means the wiki text is for another level of the same buff, so numbers may differ.
+Adaptive (Passive)	When the Defender is struck, they gain either an indefinite +4% Physical Resistance or Energy Resistance Passive. The type of Passive gained cycles every 8 seconds, starting with Physical Resistance, and only one can be gained per cycle.
+Aggression (Precision)	Every 2 seconds on a timer, gain a Precision passive increasing Critical Hit Chance by 25% per stack. When struck, reset the timer and remove a Precision passive stack.
+Aggression: Fury	Every 2 seconds on a timer, gain a Fury passive increasing Attack by 50% per stack. When struck, reset the timer and remove a Fury passive stack.
+Aggression: Prowess	Every 2 seconds, the Defender gains a Prowess Passive increasing Special Attack damage by 50% per stack. When the Defender is struck, remove a stack.
+Always Forward	The Defender cannot heal above the amount of Health they started the fight with.
+Arrogance 1	~Every 15 Hits on the Attacker's Combo Meter afflicts them with a Falter Passive. Falter causes their attacks to Miss, and lasts 3 second(s). When the Attacker is Struck, Falter is removed.
+Arrogance 2	Every 15 Hits on the Attacker's Combo Meter afflicts them with a Falter Passive. Falter causes their attacks to Miss, and lasts 3 second(s). When the Attacker is Struck, Falter is removed.
+Aspect of Evolution	Whenever this Defender fills a bar of Power, they raise their Attack, Armor, Critical Rating, Critical Resistance, Block Penetration, Combat Power Rate, and Ability Accuracy attributes by 5% for the remainder of the fight.
+Bane 1	Whichever Champion lands the first hit will place a Curse on the opposing Champion which deals 0.5% of their current Health as Direct Damage per second. Whenever a Champion with the Curse strikes the other Champion or if the Curse has been on the same Champion for 10 seconds, it passes to the other Champion.
+Be Like Water 1	Whenever the Defender is inflicted with a non-damaging Debuff, they gain an Unblockable Passive for 6 second(s).
+Be Like Water 2	Whenever the Defender is inflicted with a non-damaging Debuff, they gain an Unblockable Passive for 8 second(s).
+Biohazard	When struck, 20% chance to inflict Bleed, dealing 100% of Attack as direct damage over 7.50 seconds. When Blocking an attack, 50% chance to inflict Poison, dealing 100% of Attack as direct damage over 7.50 seconds.
+Blood in the Water 1	While the Attacker is suffering from a Debuff, the Defender gains a Passive Fury granting +100% Attack Rating lasting until all Debuffs on the Attacker expire.
+Breakthrough	This Champion starts with +5000 Armor Rating, but the Opponent reduces their Armor Rating by 200 with each hit.
+Brute Force	If the Attacker hasn't landed a hit in 6 seconds they take Direct Damage, losing 100% of their total Health over 30 seconds. Landing a hit removes the Damage and resets the timer. The strength of this Damage is affected by Class Relationships.
+Bubble Shield 1	Each time the Attacker Blocks an attack, their Block Proficiency reduces by 2%. After 10 stacks, the Defender's next attack is Unblockable.
+Bubble Shield 2	Each time the Attacker Blocks an attack, their Block Proficiency reduces by 4%. After 10 stacks, the Defender's next attack is Unblockable.
+Buffet Over Time 1	When the Attacker triggers a Buff, it is immediately Nullified and the Defender gains a Regeneration Buff, granting 5% of their Max Health over 7 seconds. This Ability has a 7 second cooldown.
+Buffet Over Time 2	~When the Attacker triggers a Buff, it is immediately Nullified and the Defender gains a Regeneration Buff, granting 5% of their Max Health over 7 seconds. This Ability has a 7 second cooldown.
+Chitinous Thorns	Each time the Attacker makes contact with the Defender, the Attacker is inflicted with a Bleed Debuff for each Armor Up Buff on the Defender. Each Bleed deals 50% of the Defender's Attack in Direct Damage over 5 second(s).
+Cold Turkey 2	Whenever the Attacker Purifies a Debuff they take a burst of Degeneration Damage equal to 30% of the Defender's Attack.
+Combat Déjà vu – Prowess	Whenever the Attacker lands the same type of Basic Attack twice in a row, the Defender gains a Prowess Buff, increasing Special Attack Damage by 50% for 10 seconds.
+Conflictor 1	Every 7 seconds the next Debuff activated on the Defender is immediately Purified. Each time this triggers, the Defender gains 25% of a bar of power.
+Conflictor 2	Every 7 seconds the next Debuff activated on the Defender is immediately Purified. Each time this triggers, the Defender gains 50% of a bar of power.
+Cornered 1	Whenever a damage over time Debuff is applied to the Defender, they gain 100% more power for the duration of that Debuff.
+Cornered 2	Whenever a damage over time Debuff is applied to the Defender, they gain 200% more power for the duration of that Debuff.
+Critical Setup	When the Attacker ends a Combo with the same attack they ended their previous combo with, the attack is a guaranteed Critical Hit.
+Daunting Doom 1	~Any time any Champion gains a Bar of Power, the Attacker is inflicted with a 10% Daunted Passive for 10 seconds.
+Daunting Doom 2	Any time any Champion gains a Bar of Power, the Attacker is inflicted with a 10% Daunted Passive for 10 seconds.
+Daunting Taunting 1	Each time the Attacker reaches a Bar of Power they are inflicted with a Taunt Debuff for 4 second(s).
+Dirty Work 1	~When the Attacker Purifies or Cleanses a Debuff, the Defender gains a non-stacking 40% Protection Passive for 10 seconds.
+Dirty Work 2	When the Attacker Purifies or Cleanses a Debuff, the Defender gains a non-stacking 40% Protection Passive for 10 seconds.
+Ebb and Flow – Intercept	The Defender has Protection, reducing all incoming damage by 60%. Intercepting the Defender removes the Protection and grants the Attacker a Fury Passive, increasing Attack Rating by 40% for 12 second(s). When the Fury expires, the Protection returns, and all Debuffs on the Defender are Purified.
+Ebb and Flow – Knockdown	The Defender has Protection, reducing all incoming damage by 60%. Knocking down the Defender removes the Protection and grants the Attacker a Fury Passive, increasing Attack Rating by 40% for 12 second(s). When a Fury expires, the Protection returns, and all Debuffs on the Defender are Purified.
+Empathic Lock 1	All Power Lock, Heal Block and Fate Seal Debuffs are automatically shared with the Attacker for 4 seconds. Attacker begins the fight with these 3 Debuffs for 8 seconds.
+Empowered Immunity	Whenever this champion would receive a debuff they are immune to, they generate 33% of a Bar of Power.
+Encroaching Stun 1	~Every 20 seconds the Attacker becomes Stunned for 3 seconds, unless they are performing Special Attack 1 or Special Attack 2 when the timer expires. During this Stun, the Attacker's Armor Rating is doubled.
+Encroaching Stun 2	~Every 20 seconds the Attacker becomes Stunned for 3 seconds, unless they are performing Special Attack 1 or Special Attack 2 when the timer expires. During this Stun, the Attacker's Armor Rating is doubled.
+Encroaching Stun 3	Every 20 seconds the Attacker becomes Stunned for 3 seconds, unless they are performing Special Attack 1 or Special Attack 2 when the timer expires. During this Stun, the Attacker's Armor Rating is doubled.
+Enhanced Abilities	~All abilities trigger 20% more often.
+Enhanced Bleed (40)	~Bleed abilities are 40% more effective.
+Enhanced Special 1	Special 1 deals 30% more damage and the first melee hit or instant projectile hit, such as that from a beam or psychic blast, is Unblockable. Projectiles with flight time, such as an arrow or rock, are not Unblockable.
+Fight or Flight	Every 12 seconds, the Defender gains an Unstoppable Buff for 4 seconds. If the Attacker is far away from the Defender when this triggers, the Attacker gains Unstoppable instead.
+Fisticuffs 2	Neither Champion can activate Buffs or Debuffs for the first 20 seconds of the fight.
+Footloose 1	After activating a Special Attack, the Defender gains an Evade Buff granting a 25% chance to Evade incoming attacks, and an Unstoppable Buff for 3 seconds.
+Force of Will	The Defender is Immune to Ability Accuracy reduction Passives and Debuffs.
+Gifted (Ability Accuracy) 1	The Defender's Ability Accuracy is increased by 20%.
+Gifted (Ability Accuracy) 2	The Defender's Ability Accuracy is increased by 50%.
+Hazard Shift – Coldsnap and Bleed	Striking the Defender has a 40% chance to inflict the Attacker with a Coldsnap Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Bleed instead.
+Hazard Shift – Incinerate and Bleed	Striking the Defender has a 40% chance to inflict the Attacker with an Incinerate Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Bleed instead.
+Hazard Shift – Incinerate and Poison	Striking the Defender has a 40% chance to inflict the Attacker with an Incinerate Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Poison instead.
+Hazard Shift – Incinerate, Poison	Striking the Defender has a 40% chance to inflict the Attacker with an Incinerate Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Poison instead.
+Hazard Shift – Incinerate, Shock	Striking the Defender has a 40% chance to inflict the Attacker with an Incinerate Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Shock instead.
+Hazard Shift – Poison and Coldsnap	Striking the Defender has a 40% chance to inflict the Attacker with a Poison Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Coldsnap instead.
+Hazard Shift – Poison, Rupture	Striking the Defender has a 40% chance to inflict the Attacker with a Poison Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Rupture instead.
+Hazard Shift – Rupture and Bleed	Striking the Defender has a 40% chance to inflict the Attacker with a Rupture Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Bleed instead.
+Hazard Shift – Shock and Bleed	Striking the Defender has a 40% chance to inflict the Attacker with a Shock Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Bleed instead.
+Hazard Shift – Shock and Poison	Striking the Defender has a 40% chance to inflict the Attacker with a Shock Debuff, dealing 30% of the Defender's Attack in Damage over 7 second(s). Every 12 second(s), this is swapped for a chance to inflict Poison instead.
+Heal Block (Debuff)	The Attacker is permanently affected by a Heal Block Debuff.
+Healthy Disposition	The Defender rotates between Stun, Slow and Heal Block Immunity every 8 seconds.
+Heavy-Hitter	The Defender is Unstoppable during Heavy Attacks. This cannot be prevented by Ability Accuracy Reduction.
+High Energy Diet 1	~The Defender has 99% Energy Resistance, and any Hit that deals Energy Damage Regenerates them for what the damage would have been. While the Defender is affected by an Incinerate, Shock, or Coldsnap Debuff, the Defender gains 100% of a Bar of Power every 10 second(s).
+Improved Power Gain 1	~Increases all Power this Defender receives from Power Gain Effects by 50%.
+Improved Power Gain 50%	Increases all Power this Defender receives from Power Gain Effects by 50%.
+Indomitable	The Defender's healing abilities can't be reversed, when this would occur they're instead only prevented from Healing.
+Kinetic Reactor	The Defender gains 5.5% of their Max Power when striking the Attacker's Block.
+Kinetic Transference 1	Blocked attacks cause the Defender to gain 5% Power. If the Blocked attack dealt 0 damage, the amount of Power gained is doubled.
+Life Transfer	The Opponent suffers a permanent Degeneration effect, losing 2% of their Max Health per second, but Lifestealing 125% of their Damage done. The Lifesteal percentage is affected by Class Relationships.
+Limber 10	Each time the Defender receives a Stun Debuff, they reduce the Duration of further Stun Debuffs by 10%.
+Limber 20	~Each time the Defender receives a Stun Debuff, they reduce the Duration of further Stun Debuffs by 10%.
+Limited Immunity 1	~Defender is Immune to all Debuffs for the first 18 seconds of the fight.
+Make A Stand 1	The Defender has indefinite Protection, reducing all damage received by 50%. This goes onto cooldown for 15 seconds when knocked down.
+Make A Stand 2	The Defender has indefinite Protection, reducing all damage received by 75%. This goes onto cooldown for 15 seconds when knocked down.
+Masochism Over Time 1	Whenever the Defender is inflicted with a Debuff, it is immediately Purified and the Defender gains a Regeneration Buff, granting 5% of their Max Health over 7 seconds. This Ability has a 7 second cooldown.
+Masochism Over Time 2	Whenever the Defender is inflicted with a Debuff, it is immediately Purified and the Defender gains a Regeneration Buff, granting 10% of their Max Health over 7 seconds. This Ability has a 7 second cooldown.
+Mighty-Charge 1	When performing a Medium dash attack the Defender Purifies all active Debuffs and becomes immune to future Debuffs until the dash ends. Any Debuffs remaining after the Purify are removed when the Immunity activates.
+Missing in Action 1	~Whenever a Buff on the Defender Expires, if the Attacker lands a Heavy or Special Attack within 4 seconds the Defender is Faltered for 4 seconds, otherwise, the Attacker is. Faltered Champions have 100% chance for their attacks to Miss.
+Missing in Action 2	Whenever a Buff on the Defender Expires, if the Attacker lands a Heavy or Special Attack within 4 seconds the Defender is Faltered for 4 seconds, otherwise, the Attacker is. Faltered Champions have 100% chance for their attacks to Miss.
+Mix Master	If the Attacker attempts the same Basic Attack twice in a row the Defender has a 100% chance to Evade the second Attack.
+Now You See Me 1	Every 10 seconds the Attacker is inflicted with a Falter Debuff giving them a 100% chance to Miss for 3 seconds. If the Attacker lands a hit this timer is reset.
+Now You See Me 2	Every 8 seconds the Attacker is inflicted with a Falter Debuff giving them a 100% chance to Miss for 3 seconds. If the Attacker lands a hit this timer is reset.
+Obstinate Charge 1	~When the Defender performs the first attack in any combo, the Defender is Stun Immune until the attack ends. This immunity goes on cooldown for 8 second(s) when the Attacker performs a Well-Timed Block.
+Obstinate Charge 2	When the Defender performs the first attack in any combo, the Defender is Stun Immune until the attack ends. This immunity goes on cooldown for 8 second(s) when the Attacker performs a Well-Timed Block.
+One Eye Open	100% of the Damage dealt to the Defender while they are stunned is dealt back to the Attacker.
+Opportunist 2	This Defender gains +25% Attack for each Buff on them.
+Overwhelming Odds 1	This Defender gains +10% Attack for each Buff on them.
+Overwhelming Odds 2	This Defender gains +25% Attack for each Buff on them.
+Painful Retreat 1	Every 15 seconds, the Attacker is inflicted with a Power Sting, dealing 40% of the Defender's Attack as Direct Damage when activating a Special Attack. They can remove one Power Sting Debuff for every 10 hit(s) on their combo meter.
+Painful Retreat 2	~Every 15 seconds, the Attacker is inflicted with a Power Sting, dealing 40% of the Defender's Attack as Direct Damage when activating a Special Attack. They can remove one Power Sting Debuff for every 10 hit(s) on their combo meter.
+Physical Resistance 40	+40% Physical Resistance.
+Plagued Mind 1	Attacker's Power is drained every 30 seconds.
+Power Creep 1	~Each time the Defender Purifies or Cleanses a Debuff, they gain a Charge that permanently increases their Combat Power Rate by 5%. This goes up to a maximum of 20 Charges.
+Power Creep 2	Each time the Defender Purifies or Cleanses a Debuff, they gain a Charge that permanently increases their Combat Power Rate by 5%. This goes up to a maximum of 20 Charges.
+Power Efficiency	The Defender's Special Attacks cost 50% less Power.
+Power Focus 1	The Defender gains +60% Combat Power Rate while below 1 Bar of Power, but suffers -80% Combat Power Rate while above.
+Power Focus 2	The Defender gains +60% Combat Power Rate while below 2 Bars of Power, but suffers -80% Combat Power Rate while above.
+Power Snack 1	When the Attacker triggers a Buff, it is immediately Nullified and the Defender gains 25% of a bar of power. This ability has a 7 second cooldown.
+Power Snack 2	When the Attacker triggers a Buff, it is immediately Nullified and the Defender gains 50% of a bar of power. This ability has a 7 second cooldown.
+Power Snack 3	When the Attacker triggers a Buff, it is immediately Nullified and the Defender gains 75% of a bar of power. This ability has a 7 second cooldown.
+Prey on the Weak 2	The Defender gains 2% of their Max Power each time a Buff is Nullified, expires, or is removed off the Attacker.
+Prey on the Weak 3	The Defender gains 3% of their Max Power each time a Buff is Nullified, expires, or is removed off the Attacker.
+Prey on the Weak 4	The Defender gains 5% of their Max Power each time a Buff is Nullified, expires, or is removed off the Attacker.
+Recovery 50	~Healing and Regeneration abilities recover 50% more Health.
+Redoubled Determination 1	For each Debuff, Defender gains +35% Attack and +10% Combat Power Rate. Bleed, Poison and Armor Break Debuffs count twice for this effect.
+Redoubled Determination 2	For each Debuff, Defender gains +50% Attack and +15% Combat Power Rate. Bleed, Poison and Armor Break Debuffs count twice for this effect.
+Reluctant Retaliation 1	~When the Attacker activates a Special Attack, they are inflicted with a 30% Cowardice Passive for 15 seconds. Max stacks: 2.
+Reluctant Retaliation 2	When the Attacker activates a Special Attack, they are inflicted with a 30% Cowardice Passive for 15 seconds. Max stacks: 2.
+Rich get Richer 1	~Whichever Champion has more Unique Buffs gains 5% of a bar of Power every second.
+Rich get Richer 2	Whichever Champion has more Unique Buffs gains 9% of a bar of Power every second.
+Rich get Richer 3	Whichever Champion has more Unique Buffs gains 12% of a bar of Power every second.
+Right Back At It 1	When the Defender is knocked down by a Heavy or Special Attack they become Debuff Immune for 4 seconds.
+Right Back At It 2	~When the Defender is knocked down by a Heavy or Special Attack they become Debuff Immune for 4 seconds.
+Rise to Power 1	When the Defender is knocked down a 4 second timer starts. While active, each time the Defender lands a hit or strikes into the block, they gain 15% of a bar of Power.
+Rise to Power 2	When the Defender is knocked down a 4 second timer starts. While active, each time the Defender lands a hit or strikes into the block, they gain 30% of a bar of Power.
+Sadist 1	This Defender gains +10% Attack for each Debuff on them.
+Sadist 2	This Defender gains +25% Attack for each Debuff on them.
+Safeguard	Prevents champion from losing more than 1% Health from a single source.
+Second Wind (Damage Reflection) 1	~Whenever the Defender Purifies or Cleanses a Debuff, they gain a Damage Reflection Passive for 6 seconds dealing back 25% of the damage dealt by the Attacker.
+Second Wind (Damage Reflection) 2	Whenever the Defender Purifies or Cleanses a Debuff, they gain a Damage Reflection Passive for 6 seconds dealing back 25% of the damage dealt by the Attacker.
+Sixth Sense 1	~The Defender has a 40% Chance to Auto Block all Medium and Light Attacks.
+Sixth Sense 2	The Defender has a 40% Chance to Auto Block all Medium and Light Attacks.
+Sloped Armor 1	~Each Armor Up Buff gives the Defender a 15% Chance to Glance incoming Attacks.
+Sloped Armor 2	Each Armor Up Buff gives the Defender a 15% Chance to Glance incoming Attacks.
+Special 2 Bias	This Defender is more likely to activate Special Attack 2.
+Special Burst Trauma (Severe) 1	When the Defender activates a Special Attack, the Attacker is inflicted with a Severe Taunt Debuff and a Severe Physical Vulnerability Debuff reducing Physical Resistance by 300, each lasting 10 seconds.
+Steady As She Goes 1	~Each time the Attacker Blocks an attack, the Defender gains a 50% Inexorable Passive for 4 seconds.
+Steady As She Goes 2	Each time the Attacker Blocks an attack, the Defender gains a 50% Inexorable Passive for 4 seconds.
+Steady Perseverance 1	When the Defender activates a Special Attack, they gain a Stun Immunity Buff for 4 second(s) plus 2 second(s) for each of the Defender's unique Buffs. This Buff is paused during the Defender's Special Attacks.
+Steady Perseverance 2	~When the Defender activates a Special Attack, they gain a Stun Immunity Buff for 4 second(s) plus 2 second(s) for each of the Defender's unique Buffs. This Buff is paused during the Defender's Special Attacks.
+Stun Immunity	The Defender is immune to the effects of Stun.
+Stunning Reflection (Bleed, Shock)	At the start of the fight, the Defender receives a permanent Stun shield, while this shield is active the Defender can't be stunned. Every time a Stun is attempted, the Attacker is stunned instead for 3 seconds. The shield will go into a cooldown for 8 seconds if the Defender is inflicted with either Bleed or Shock. While this cooldown is active, the Attacker gains a +40% Fury Passive.
+Stunning Reflection (Poison, Incinerate)	At the start of the fight, the Defender receives a permanent Stun shield, while this shield is active the Defender can't be stunned. Every time a Stun is attempted, the Attacker is stunned instead for 3 seconds. The shield will go into a cooldown for 8 seconds if the Defender is inflicted with either Poison or Incinerate. While this cooldown is active, the Attacker gains +40% Attack Rating.
+Supercharge 1	~Every 15 second(s) the Defender activates a Power Gain Buff, granting 20% of their maximum Power over 10 second(s).
+Supercharge 2	~Every 15 second(s) the Defender activates a Power Gain Buff, granting 20% of their maximum Power over 10 second(s).
+Thorns (Physical) 1	~When struck by a contact attack, the Defender has a 60% chance to deal 10% of their Attack as a burst of Physical Damage to the Attacker.
+Thorns (Physical) 2	When struck by a contact attack, the Defender has a 60% chance to deal 10% of their Attack as a burst of Physical Damage to the Attacker.
+Tranquility 2	Every 20 seconds, all Buffs and Debuffs are removed from both Champions and both Champions are reset to 0 Power.
+Arc Overload 2.0	~At the start of the fight and then every 15 seconds, the Defender gains a short Armor Up and a large Regeneration buff.
+E.M.P. Modification	The Defender takes 90% less damage unless it is Poisoned, and Poison hurts it more. Both fighters' hits can apply Poison.
+Electric Fluctuations 2	~Shortens the Attacker's buffs, and Robot attackers lose Ability Accuracy.
