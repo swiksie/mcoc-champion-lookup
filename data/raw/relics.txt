@@ -1,0 +1,53 @@
+# Relics: name|family|class|effect
+# Names, families and classes from the MCOC Guide Blog relic chart (updated 4 Nov 2026), https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html
+# Battlecast relics trigger mid-fight and summon a champion briefly; Statcast relics give a passive stat bonus that also works on defence.
+# No source shows relics granting immunities. Effects are still to be filled in (MCOC-33).
+Ant-Man Relic|Battlecast|Science|
+Black Panther Relic|Battlecast|Skill|
+Black Widow Relic|Battlecast|Skill|
+Captain America (WWII) Relic|Battlecast|Science|
+Gambit Relic|Battlecast|Mutant|
+Gamora Relic|Battlecast|Cosmic|
+Ghost Rider Relic|Battlecast|Mystic|
+Green Goblin Relic|Battlecast|Tech|
+Hulkbuster Relic|Battlecast|Tech|
+Iron Fist Relic|Battlecast|Mystic|
+Juggernaut Relic|Battlecast|Mystic|
+Mister Sinister Relic|Battlecast|Mutant|
+Ms. Marvel Relic|Battlecast|Cosmic|
+Red Hulk Relic|Battlecast|Science|
+Scarlet Witch Relic|Battlecast|Mystic|
+Sentinel Relic|Battlecast|Tech|
+Spider-Man 2099 Relic|Battlecast|Science|
+Storm Relic|Battlecast|Mutant|
+The Cosmic Egg Relic|Battlecast|Cosmic|
+Thor Relic|Battlecast|Cosmic|
+Valkyrie Relic|Battlecast|Skill|
+Venom Relic|Battlecast|Cosmic|
+Vision Relic|Battlecast|Tech|
+Winter Soldier Relic|Battlecast|Skill|
+Wolverine Relic|Battlecast|Mutant|
+Apocalypse Relic|Statcast|Mutant|
+Bullseye Relic|Statcast|Skill|
+Captain America (Infinity War) Relic|Statcast|Science|
+Colossus Relic|Statcast|Mutant|
+Doctor Doom Relic|Statcast|Mystic|
+Domino Relic|Statcast|Mutant|
+Heimdall Relic|Statcast|Cosmic|
+Hulkling Relic|Statcast|Cosmic|
+Human Torch Relic|Statcast|Science|
+Iron Man Relic|Statcast|Tech|
+Karnak Relic|Statcast|Skill|
+Kushala Relic|Statcast|Mystic|
+Magneto Relic|Statcast|Mutant|
+Moondragon Relic|Statcast|Skill|
+Morbius Relic|Statcast|Science|
+Prowler Relic|Statcast|Tech|
+Punisher Relic|Statcast|Skill|
+Red Skull Relic|Statcast|Tech|
+Spider-Man (Stark Enhanced) Relic|Statcast|Tech|
+Superior Iron Man Relic|Statcast|Cosmic|
+Terrax Relic|Statcast|Cosmic|
+The Destroyer Relic|Statcast|Mystic|
+Thing Relic|Statcast|Science|
+Unstoppable Colossus Relic|Statcast|Mystic|
