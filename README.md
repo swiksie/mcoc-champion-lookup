@@ -61,3 +61,7 @@ Known gaps: a few node buffs have no description (read them in game), synergies 
 ## Working on this repo
 
 Claude and ChatGPT both work on this project. Tasks are tracked in Linear (team "mcoc website", project "MCOC Champion Lookup Site"). Move an issue to In Progress before you start it, and keep changes to one issue per branch or PR.
+
+## Automated checks
+
+Run `python3 scripts/check.py` before committing. It rebuilds the site in a temporary directory, catches unmatched champion names and invalid mastery references, and checks that all generated files match. GitHub Actions runs it on every push and pull request.
