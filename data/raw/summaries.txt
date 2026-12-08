@@ -1,0 +1,341 @@
+# Short champion summaries, written in our own words from the MCOC Fandom wiki (CC BY-SA) Mechanics sections. Format: Name|summary
+Abomination (Immortal)|Uses Poisons on himself as a resource, so Poison nodes and Poison-heavy opponents make him stronger.
+Abomination|Simple Poison attacker once awakened. Builds Fury for damage and cuts the opponent's healing with Poison.
+Absorbing Man|Brawler who changes into different materials mid-fight to turn the opponent's strengths against them.
+Adam Warlock|Cosmic attacker whose damage ramps over long combos. His Stasis Pod makes him briefly near-indestructible.
+Agatha Harkness|Throw Special 1 early to open her Rune Prison, keep the opponent inside it and steal their Power.
+Agent Venom|Can shrug off Debuffs and Bleed when he launches Specials, and counters Evade.
+Air-Walker|Stacks Dark Tide Debuffs that weaken the opponent's Block and add damage while they have Armor Break.
+America Chavez|Buff-fuelled brawler. Special Attacks launched during a Heavy open Parallel Dimensions for extra utility and damage.
+Angela|Can parry non-contact attacks and turns damage taken into Resilience Charges that become Regeneration.
+Annihilus|Aggressive rushdown defender who snowballs when he pins the attacker in the corner.
+Ant-Man (Future)|Controls the opponent's Power with Disintegration and Power Drain, earning Armor Up to fuel Surging Swarm.
+Ant-Man|Builds Pym Particles to place Power Stings on the opponent.
+Anti-Venom|Hits combo thresholds to place three Debuffs, then turns them into Fury with his Special 2.
+Apocalypse|Gains Genetic Code by winning fights, then keeps it to grow stronger or spends it to boost other Mutants.
+Arcade|Tech defender who relies on Traps, damage effects and a strong Auto-Block rather than hand-to-hand skill.
+Archangel|His Ability Accuracy can't be reduced. Combines his Bleeds and Poisons into Neurotoxin for big damage.
+Arnim Zola|Targets specific enemy Special Attacks to shut them out, then Disintegrates the opponent.
+Attuma|Water-themed brawler with a broad, damage-focused kit.
+Baron Zemo|Starts with Cleanses to counter Debuffs and wears the opponent down with Debuffs that never expire.
+Bastion|Builds Techno-Mechanic Virus charges into an Infection that powers up his Specials and Disintegrates the opponent.
+Beast|Resists Bleed. Fights in different styles depending on his health, with Bleeds on crits.
+Beta Ray Bill|Long-lasting Shocks deal his damage when they expire during his Special 1.
+Bishop|Gains a large amount of Prowess against Energy attacks and Skill opponents.
+Black Bolt|Easy Cosmic attacker with Poison Immunity, frequent Buffs, Armor Break, and Fury and Cruelty ramp.
+Black Cat|High-risk, high-reward thief who steals from the opponent as the fight goes on.
+Black Panther (Civil War)|Stores up incoming damage and pays it back on his own attacks.
+Black Panther|Fast, aggressive Bleed attacker who rewards dashing in and staying on the offence.
+Black Tarantula|Skill attacker with a strong Evade against tough Specials, triggered by dashing into the attack.
+Black Widow (Claire Voyant)|Cycles through different curses during the fight to stay ahead of the opponent.
+Black Widow (Deadly Origin)|Critical-hit assassin with Shocks, Evade and Defensive Ability Accuracy reduction.
+Black Widow|Top Defensive Ability Accuracy reduction from her signature. Specials grant Cruelty and Precision for damage.
+Blade (Stellar-Forged)|Danger Sense shortens enemy Buffs and shuts down True Buffs.
+Blade|Gains Power from Bleeds on the opponent. Danger Sense counters Mystic and dimensional opponents.
+Blue Marvel|Science attacker whose damage ramps as he places Debuffs.
+Bullseye|Skill defender who cannot miss and always crits, even through block. Builds Critical Damage with Cruelty.
+Cable|Regenerates at Power thresholds and is built to counter Poison.
+Captain America (Infinity War)|Stores Kinetic Potential when blocking and being struck, then releases it for damage and utility.
+Captain America (Sam Wilson)|Stays Locked-On to the opponent, which pauses his Special 1 Debuffs until he reaches Special 2.
+Captain America (WWII)|Perfect Block and Stun chains, with a large Bleed on his Specials.
+Captain America|Shield blocker with very high Block Proficiency and Perfect Block, plus Stuns on Specials.
+Captain Britain|Manages Psionic Charges and Neuroshocks. Throw lots of Specials to build Prowess and charges.
+Captain Marvel (Classic)|Straightforward attacker with useful immunities. Holding Specials raises her damage.
+Captain Marvel|Builds charges to enter Binary Ignition, a burst mode with Armor Break stacks and heavy Energy damage.
+Carina|Elder of the Universe who brings her own fighting style to the Contest.
+Carnage|Symbiote Bleed attacker who punishes opponents for being under Debuffs.
+Cassandra Nova|Mutant attacker with strong defence that mirrors and twists Professor X's abilities.
+Cassie Lang|Keeps Power Stings on the opponent with her Heavy and reapplies them whenever they pop.
+Chee'ilth|Simple, strong kit. Sister Eagle protects on well-timed blocks and Brother Grizzly rewards Heavy Attacks.
+Civil Warrior|Stacks Fury for big damage and has control tools to keep the opponent locked down.
+Colossus (Age of Apocalypse)|Built around entering Berserk for raw damage.
+Colossus|Durable and hard-hitting whether he is attacking or being hit.
+Corvus Glaive|Completes four missions from Thanos for Persistent Charges and Cruelty.
+Cosmic Ghost Rider|Different actions grant different Buffs, and his Buffs trigger Judgments for damage.
+Count Nefaria|Punishes the opponent for gaining Health and Power with Energy Build Up Debuffs.
+Crossbones|Stacks many Fury Buffs instead of crits for high raw damage, using Overrun and Heavy Attacks.
+Cull Obsidian|Bruiser who grows stronger with each fight won. His Rout Buff lets him get past Auto-Block.
+Cyclops (Blue Team)|Reworked Mutant attacker with a completely new kit.
+Cyclops (New Xavier School)|Hard-hitting critical Specials with Armor Break, boosted heavily by a Professor X synergy.
+Dani Moonstar|Mutant attacker who Falters the opponent, builds Prowess and lands big Specials.
+Daredevil (Classic)|Counter pick for Invisible and Miss opponents and other tricky mechanics.
+Daredevil (Hell's Kitchen)|Big Bleed and crit damage while shrugging off Debuffs.
+Dark Phoenix|Builds Ember Charges to power up Nova Flame, with tools for both damage and survival.
+Darkhawk|Immune to Poison and Bleed. Wing attacks fully ignore Armor and resistances.
+Dazzler|Mutant nuke with protections, preventions and reflections to control the fight's rhythm.
+Deadpool (X-Force)|Builds Super Slap charges by dashing forward and on some Light Attacks.
+Deadpool|Sword attacks Bleed the opponent and he regenerates health.
+Diablo|Stacks lots of Poisons using both Specials, Medium 2 and Heavy for big damage over time.
+Doctor Bong|Tech brawler who relies on head-butts and physical strength.
+Doctor Doom (Doomsday)|Controls enemy Power with Wither, then strips it away with Power Dissolve.
+Doctor Doom (Stellar-Forged)|Open Aura of Infinity with Special 1, then throw Special 2 inside it and land many Heavies.
+Doctor Doom|Mix of tech and sorcery to control the fight and Nullify enemy Buffs.
+Doctor Octopus|Builds Research in several categories, each granting passives and Breakthroughs at 100.
+Doctor Strange|Mystic spellcaster with a reworked set of spells and abilities.
+Doctor Voodoo|Mystic with Energy Resistance while blocking and Regeneration at fight start.
+Domino|Steals Critical Rating from the opponent at fight start and lowers their Ability Accuracy.
+Dormammu|Immune to Poison and Bleed. Builds Dark Energy when the opponent loses Power.
+Dracula|Vampire lord who feeds on the opponent's fear.
+Dragon Man|Corners the opponent and uses Power Gain to keep knocking them down with short Unblockable.
+Drax|Damage-focused, with Fury Buffs that build naturally and Bleeds.
+Dust|Places Sand Debuffs by blocking, which cause Glancing, and builds toward her Sandstorm.
+Ebony Maw|Telekinetic attacker who is hard to parry, as only his Light 1 makes contact.
+Electro|Easy Stuns and strong Energy damage on contact, especially with his signature.
+Elektra|Shuts down Defensive Ability Accuracy so abilities that trigger when struck can be prevented.
+Elsa Bloodstone|Fires off her Behemoth Buster rounds first, then her Hellfire rounds, for maximum damage.
+Emma Frost|Switches between Diamond Form and Telepath Form based on who has more Power.
+Enchantress|Mystic who steals the opponent's heart with Spells and seduction effects.
+Falcon (Joaquín Torres)|Swaps between two modes. Weaving between them gives the best results.
+Falcon|Time his Lock-On for the biggest bonuses. Can drop Defensive Ability Accuracy to -100% so Evade and similar abilities never fire.
+Franken-Castle|Skill attacker who turns Unstoppable when he auto-charges forward, then Crushes through defences.
+Galan|Gains Planetary Mass from every Buff. At 100 he can trigger a Planetary Harvest.
+Gambit|Stun-stacking Special nuke. Uses Prowess for big Special damage and his Stuns cut Power and Regen rates.
+Gamora|Buff stacker who keeps adding Fury and Cruelty so her damage climbs all fight.
+Gentle|Builds Muscle Mass with hits and Special 1, then loops Specials once he has enough.
+Ghost Rider (Robbie Reyes)|Judgment-style kit built on his Seeking Vengeance actions.
+Ghost Rider|Fast Mystic attacker who casts Judgments through set actions, then burns the opponent with Penance Stare.
+Ghost|Phases through attacks by dashing back, then punishes with big damage. Strong defender.
+Gladiator|Tanky Cosmic attacker with a short ramp that can be extended for even more damage.
+Goldpool|Utility pick with Taunt Debuffs, Bleed on Specials and Regeneration.
+Gorr|Lands his fourth Light to gain Shadow Magic Buffs, which inflict frequent damaging Debuffs.
+Green Goblin (Stellar-Forged)|Separate attack and defence kits. On attack, deals more damage for each unique Debuff on the opponent.
+Green Goblin|Balances Madness and Cunning charges. Madness regenerates damage taken.
+Groot|Sturdy pick who builds and releases Pacifism charges for well-timed bursts of damage.
+Guardian|Force Field raises his defences and absorbs Specials. Releases the stored energy with Electromagnetic Beams.
+Guillotine (Deathless)|Brings back Guillotine's pre-2021 kit for players who preferred it.
+Guillotine 2099|Pick pre-fight upgrades for her sword, then build combo to unlock their full effect.
+Guillotine|Blade attacks can Bleed, earning Soul Charges for attack while she heals.
+Gwenom|Heavy Attacks after non-finishing hits build Power, utility and Spider-Sense before a huge Special 2.
+Gwenpool|Bleed attacker who can Stun for each Bleed on the target.
+Havok|Immune to Incinerate with high Energy Resistance, and builds Power passively.
+Hawkeye|Bleed and Power Drain, plus trick arrows for extra utility.
+Heimdall|Updated kit that keeps most of his old abilities with some new twists.
+Hela|Spirits of the Dead keep her Fury Buffs going indefinitely. Her summoned swords refill them.
+Hercules|Completes Feats of Strength and intercepts with Specials for large damage boosts.
+High Evolutionary|Big Combo Detonation damage when it expires during Special 1 inside his Evolutionary Field from Special 2.
+Hit-Monkey|Nunchaku attacks always crit. Three crits in a row let him switch weapons to bypass defences.
+Hobgoblin (Phil Urich)|Built on Maniacal Charges, Lunatic Laugh and his Bag of Tricks.
+Howard the Duck|Long-game pick with Fury, Armor Break, Suppression and Heal Block, plus Armor Up for survival.
+Hulk (Immortal)|RAGE stacks raise damage but hurt him. When he would die he becomes Immortal and fights back.
+Hulk (Ragnarok)|Immune to Poison. Crowd Excitement from both fighters' hits powers him up.
+Hulkbuster|Ramping damage and Power control. Breaks Block with Unblockable Specials for bonus effects.
+Hulkling|Versatile damage through Block and Armor. Turns Shapeshift Charges into whichever Buffs the fight needs.
+Hulk|Hits harder the lower his health. Gains Fury from hitting and being hit.
+Human Torch (Victorious)|Builds Ignition Buffs, then consumes them to inflict many Incinerates. Strong against Mystics.
+Human Torch|Places lots of Incinerates with basics and Specials. Raising Temperature makes them last longer.
+Hyperion|Immune to Poison. Gains Cosmic Charges over time for Physical Resistance and damage.
+Iceman|Places Frostbite with crits and Special 1, then detonates it early with Heavy or Special 2 for burst damage.
+Ikaris|Stacks Incinerates, then finishes with Special 3, while managing his own overheating.
+Imperiosa|Alien Founder champion built to dominate fights.
+Invisible Woman (Victorious)|Makes the opponent Miss while she charges an extended Heavy, turning defence into offence.
+Invisible Woman|Force Field soaks damage and Invisibility makes incoming attacks Miss.
+Iron Fist (Immortal)|Armor Breaks with crits and Nullifies Cruelty, Fury or Precision with his Heavy.
+Iron Fist|Armor Breaks for critical damage. His Heavy counters Cosmic Buffs.
+Iron Man (Infamous)|Doctor Doom takes up the Iron Man armour with his own kit.
+Iron Man (Infinity War)|Nanotech suit that changes weapons mid-fight: blade arm, hammer arm and point-blank Repulsors.
+Iron Man|Builds Armor Ups by attacking and Special 2, and pauses them by well-timed blocking enemy Specials.
+Iron Patriot|Gains Armor Up when struck and triggers Arc Overload below 15% health.
+Ironheart|Pre-fight ability swaps her damage type to get around resistances and immunities.
+Isophyne|Manages Ego, gained from Power and Nullifying Buffs, and a Fractured Power Bar.
+Jabari Panther|Hunts the opponent by building Huntress charges, mostly from Special 1 and Cleansing Debuffs.
+Jack O'Lantern|Gains Inflamed Passives from damaging effects in both directions, ramping his strength.
+Jean Grey|Force Field and Neuroshocks that punish Purify. Can even remove the opponent's own Debuffs.
+Jessica Jones|Durable investigator who tanks Specials and builds Investigation from Debuffs and enemy Power.
+Joe Fixit|Draws card suits from attacks and blocks. Stacking one suit gives his Specials extra effects.
+Jubilee|Three Firework types burn, Suppress or Concuss the opponent. Firework Surge doubles them up.
+Juggernaut|Stacks Unstoppable for more attack and Power. Stay aggressive and unload big Specials.
+Kang the Conqueror|Control pick with Heal Block, a Special that wipes all enemy Power, and Stuns.
+Karnak|Martial artist who exploits the opponent's weaknesses.
+Karolina Dean|Stands in moving sunlight to gain Iridescence Buffs, then spends them on her abilities.
+Kate Bishop|Pushes the opponent to the far wall and weakens them with trick arrows.
+Killmonger|Vibranium Armor and Power gain from Debuffs. Counters Cosmic champions.
+Kindred|Damage-over-time pick that drains the opponent's Health and Power.
+King Groot (Deathless)|Builds on King Groot's updated kit with extra Deathless twists.
+King Groot|Immune to Bleed, Power Drain and Power Burn, with a strong ramp.
+Kingpin|Builds Debuffs on himself and turns them into Overpower Fury. Unstoppable from Special 2 and Heavy.
+Kitty Pryde|Dashes back and forth to Phase through attacks, then lands big bursts of damage.
+Knull|Instant Bleeds with his sword, strips Armor Up and restores his own Health.
+Korg|Immune to Bleed and Shock with extra Critical Resistance, but weaker to Energy attacks.
+Kraven|Sets a Trap with Special 1, then punishes the opponent once it springs.
+Kushala|Turns the opponent's Buffs into damaging effects and places her own Buffs on them.
+Lady Deathstrike|Builds Ferocity charges with Ruptures and Special 2 to power up her Special 1.
+Lizard|Keeps many Ruptures on the opponent. They burst for extra damage whenever the opponent uses a Special.
+Loki|Curses the opponent, then Stuns and lands guaranteed crit Heavies while they are Cursed.
+Longshot|Defensive play builds Good Karma, unlocking new effects on his Specials.
+Luke Cage|Simple brawler who stacks attack and reduces the opponent's effects.
+Lumatrix|Evasive Skill attacker who uses light to confuse the opponent, then punishes them.
+M'Baku|Stores damage while Unstoppable, then cashes it out with a big Special 2.
+M.O.D.O.K.|Science attacker who exploits the opponent's Debuffs and builds his own Debuffs into big damage.
+Madelyne Pryor|Punishes the opponent with Misery Buffs that do nothing alone but multiply in potency.
+Maestro|Combo Shield below 75% health and rising crit rate as his combo grows.
+Magik|Power control with Special 2 to handle Power Gain. Special 3 removes Buffs and hits harder per Buff.
+Magneto (House of X)|Gives big stat boosts to Metal and Hero allies and deals solid damage himself.
+Magneto|Shuts down Metal opponents with Magnetized, cutting their Ability Accuracy and Regeneration.
+Man-Thing|Punishes Buffs, both the opponent's own and those it places on them.
+Mangog|Charges his Heavy as long as possible for huge bursts of Energy damage, with several play styles.
+Mantis|Inflicts Mixed Emotions, then cancels a Heavy into Special 2 for huge Critical Damage.
+Masacre|Deals burst damage whenever his Incinerate fails to land because of an immunity.
+Medusa|Immune to Poison. Medium Attacks Armor Break and her Specials hit hard through it.
+Mephisto|Carries Soul Charges between fights and spends them to survive below 30% health.
+Mister Fantastic (Victorious)|Medium Attacks inflict Shock, borrowing tech and tactics from Doctor Doom.
+Mister Fantastic|Utility pick that helps his whole team. Stacks many Debuffs on the opponent.
+Mister Negative|Inverts the opponent and corrupts their abilities in several ways.
+Mister Sinister|Strong defender who Regenerates damage taken from Critical Hits.
+Misty Knight|Builds Anti-Metal and Cryogenic charges by parrying, dodging and finishing combos.
+Mojo|His audience gives him Prompts, such as "block a hit", and he is rewarded for completing them.
+Mole Man|Uses his giant monster Giganto Jr. to bully the opponent.
+Moon Knight|Switches between Phases during the fight.
+Moondragon|Skill class's top Energy burst damage, with telepathic effects inside and outside the fight.
+Morbius|Glides in fast and stacks Bleeds to Petrify, then drains the opponent with Special 2 and 3.
+Mordo|Charges lots of Heavies for Fury, and gains Power while under one bar to throw Specials often.
+Morningstar|Immune to Bleed. Captures Souls during a quest for growing bonuses.
+Mr. Knight|Brawler backed by the power of Khonshu.
+Ms. Marvel (Kamala Khan)|Hard-hitting Cosmic champion.
+Ms. Marvel|Fast, hard-hitting attacker with a strong Fury and extra damage when awakened.
+Mysterio|Builds Chemical Gas and finishes combos with a Light for a permanent passive Heal Block that works through Debuff immunity.
+Namor|Highly offensive. Builds Outrage over time and whenever a Debuff fails to land.
+Nebula|Shock-focused control using Amp Charges, Heavy and Special Attacks.
+Negasonic Teenage Warhead|All her attacks are non-contact Energy damage, so she ignores contact threats like Thorns.
+Nick Fury|Builds tactical charges all fight, unlocking more abilities the longer it goes.
+Nico Minoru|Gains Power from the opponent's Buffs, then strips them and leaves Poison. Staff of One gives pre-fight options.
+Night Thrasher|Immune to Incinerate with high Physical Resistance.
+Nightcrawler|Boosts Bleed damage with Prowess. Special 3 Incinerates opponents that can't be Bled.
+Nimrod|Tanky Mutant hunter with huge Energy bursts. Swaps between offence and defence modes.
+Northstar|Prowess and Reverb damage in long fights. Specials trigger Speed Burst.
+Nova|Uses the Nova Force for energy beams, shielding and flight.
+Odin|Gains many unique Buffs through the Odinforce. His damage scales with the opponent's Max Health.
+Okoye|Dexterity dodges stack long Precision Buffs for more crits.
+Old Man Logan|Heals and deals damage. Easy Fury stacks and strong Bleeds after Specials.
+Omega Red|Immune to Poison and very resistant to Bleed. Tentacle hits counter damage-over-time effects.
+Omega Sentinel|Swaps weapons to inflict Cowardice, Heal Block or Tracking and shut down abilities.
+Onslaught|Inflicts Neuroshocks with basics and Special 1, and pauses them with Heavies on a non-stunned opponent.
+Patriot|Endures what the fight throws at him, grows stronger, then turns it around suddenly.
+Peni Parker|Sync-Shield boosts her block with protection and Power control. Spider-Sense lets her Power Burn or Incinerate.
+Phoenix|Strong healing and passive Incinerate just from her presence.
+Photon|Debuffs the opponent to build toward her Pure Light Form, which overwhelms their defences.
+Phyla-Vell|Builds Oblivion Energy from Buffs and Special 1 for a devastating Special 2.
+Pixie|Counter-Evade followed by a Heavy casts her spells.
+Platinumpool|Draws random Battlerealm Cards for random effects. No two fights are the same.
+Professor X|Mind Controls the opponent to stop Specials and Power gain. Wins grant Cerebro Charges that boost his synergies.
+Prowler|Gadget utility with easy Falter to extend combos and push the opponent's Power around.
+Proxima Midnight|Completes three random missions from Thanos to unlock her bonuses.
+Psycho-Man|Control Box with Hate, Fear and Doubt modes manipulates and punishes the opponent's actions.
+Psylocke|Gains Critical Damage the lower the opponent's Power.
+Punisher 2099|Nano-Tech Battery recharges faster when the opponent has few Buffs and powers his abilities.
+Punisher|Hard to kill. Shrugs off damage for a while and finds openings for crits and Bleeds.
+Purgatory|Builds Bloodthirst to enter Demonic Rampage, then floods the opponent with Specials and Incinerates.
+Quake|Charged Heavy creates an Earthquake that deals damage and Concusses the opponent.
+Quicksilver|Builds Momentum with basics, dodges and Special 1, while keeping Whiplash on the opponent.
+Red Goblin|Combos into Specials to gain Buffs, then Carnage Bombs inflict Debuffs based on those Buffs.
+Red Guardian|Shield fighter whose shield has Durability stacks that can wear down.
+Red Hulk|Counters Mystics, Energy attackers and Poison or Incinerate users. Builds Heat Charges for damage.
+Red Skull|Immune to Nullify, Fate Seal and Stagger. Starts with five indefinite Armor Ups.
+Rhino|Dash in and out to build Fury, gain Physical Resistance from Debuffs and deal Trauma damage.
+Rintrah|Punishes the opponent in the corner. Goes Unstoppable, Regenerates and Neutralizes Buffs.
+Rocket Raccoon|Tech kit upgraded in his rework.
+Rogue|Debuffs on her last much shorter. Absorbs the opponent's abilities.
+Ronan|Punishes Buff users, turning Fury into Weakness and breaking Armor with Heavies.
+Ronin|Bleed and crit damage, with three Stances to switch abilities mid-fight.
+Ruby Thursday|Special 1 activates Organic Circuitry, which is needed for her main damage Special 2.
+Sabretooth|Immune to cold effects. Builds Persistent Charges and his Stuns can't be shortened.
+Sandman|Knocks the opponent down often. Each knockdown raises his Heavy damage.
+Sasquatch|Tank who reduces damage with Rage stacks and heals himself.
+Sauron|Drains life force and builds Prowess for stronger Specials.
+Scarlet Witch (Classic)|Buffs and Debuffs, Nullify and frequent critical Specials.
+Scarlet Witch|Push-your-luck defender. Specials raise Instability, and Chaos Surge grants powerful random Buffs.
+Scorpion|Heavy-charges near 2 bars for Torment Charges, then fires Special 1 for many Sting Debuffs.
+Scream|Cosmic attacker with defensive potential, using symbiote tendrils with twists on older symbiote mechanics.
+Sentinel|Builds Analysis Charges for power and damage reduction. Use his Heavy's Intimidate to ramp.
+Sentry|Places Debuffs and gains Buffs, turning them into Passives and Solar Energy for big damage.
+Sersi|Tanky Cosmic brawler with big burst damage at long and close range.
+Shang-Chi|Medium and Light combos called Wushu Strikes unlock utility and guaranteed crits.
+Shathra|Builds Astral Eggs and hatches them into Astral Wasps with any Special.
+Shatterstar|Mixes Skill and Mutant styles. Builds combo to inflict Daunted, which empowers his Specials.
+She-Hulk (Deathless)|Plays much like the original She-Hulk with a darker twist.
+She-Hulk|Debuff toolkit. Slow and her Heavy handle Unstoppable and Evade defenders.
+Shocker|Frequent Stuns and a huge Heavy Attack.
+Shuri|Builds Kinetic Matrix charges from hits taken to boost Armor and fuel steady Shock damage.
+Silk|Constant aggression. Many hits stack Debuffs and she can weave Heavies into combos.
+Silver Centurion|His drones need time to lock on, then punish the opponent hard.
+Silver Sable|Lays Sable Mines in the arena that trigger when the opponent steps into them.
+Silver Samurai|Gives the opponent Combo in small amounts, then consumes it to power up his own attacks.
+Silver Surfer|Keeps as many unique Buffs as possible. Each one adds Energy damage on hit and new Buffs on Specials.
+Solvarch|Swaps between ISO Core modes with Special 1. Absorb builds charge and Armor Up, Release turns it into Power and damage.
+Sorcerer Supreme|Gains Power over time and rotates Blessings, with more control over the rotation than Doctor Strange.
+Spider-Gwen|Flexible toolkit, including Slow to counter Unstoppable.
+Spider-Ham|Medium Attacks place Porker Poppers, stronger Power Stings that hurt when the opponent uses a Special.
+Spider-Man (Classic)|Reworked Spider-Man with a new set of abilities.
+Spider-Man (Miles Morales)|Rewards good fundamentals: combos, dodging and blocking all grant bonuses.
+Spider-Man (Pavitr Prabhakar)|Webs the opponent with Spider-Seals, steals Power and swaps their Buffs for his own.
+Spider-Man (Stark Enhanced)|Strong Evade against Special Attacks thanks to Stark AI.
+Spider-Man (Stealth Suit)|Ending combos on a Light or using Special 2 inflicts unique Debuffs.
+Spider-Man (Supreme)|Needs the opponent to gain Buffs for his Spider Totem Blessing, and can hand them Buffs to speed it up.
+Spider-Man (Symbiote)|Cosmic attacker who ramps damage in long fights with simple Buffs and Armor Breaks.
+Spider-Man 2099|Light and Medium hits place Ruptures that burst for damage. Special 2 bursts per unique Debuff.
+Spider-Man Noir|Solves clues, then punches through the opponent's block as their failing abilities hurt them.
+Spider-Punk|Built on intercepts and a Special 2 timing minigame. Well-timed blocks unlock a counter Evade.
+Spider-Slayer (J. Jonah Jameson)|J. Jonah Jameson brings his newsroom bluster into the fight.
+Spider-Woman (Jessica Drew)|Gains Fury from hits and Special 2, then turns it into Power Stings with Special 1.
+Spiral|Six arms, each holding a different weapon.
+Spot|Uses portals to strike from unexpected angles and disrupt the opponent.
+Squirrel Girl|Spends combo to power Tippy-Toe, who assists, inflicts Debuffs and deals Bleed bursts.
+Star-Lord (Kitty Pryde)|Tech attacker who combos to unload Element Blasts, then Phases into dash attacks for big Specials.
+Star-Lord (Stellar-Forged)|Combo Meter raises his Critical Damage Rating.
+Star-Lord|Keep the combo going and launch Special 2 for maximum damage.
+Storm (Pyramid X)|Picks Tempests pre-fight for immunities and passives, and builds Prowess for Specials.
+Storm|Powers up her tornadoes with Prowess Buffs gained in many ways.
+Stryfe|Builds Telepathic Charges with Heavies and his cloak to Concuss, block Unblockable or Stun Unstoppable.
+Sunspot|Starts with limited Solar Charges, and each hit that lands spends one for a big damage boost.
+Super-Skrull|Gains Fury or Armor Up every second depending on whether he is attacking or defending.
+Superior Iron Man|Attacker who stacks as many Buffs as he can for big damage.
+Symbiote Supreme|Gains Power over time rather than from combat, plus Genetic Potential Power Gain.
+Taskmaster|Each unique enemy attack lowers their Ability Accuracy and raises his Perfect Block.
+Terrax|Creates a Rock Field to shred the opponent and gains Indestructible and Power Rate.
+Thanos (Deathless)|Fast Special gain, Counterpunch openings, big Fury ramp and Armor shattering, while healing.
+Thanos|Armor Up when struck and Fury on hits. Infinity Gauntlet stones power his Specials.
+The Champion|Gains Persistent Charges over time that fuel stacking Fury Buffs.
+The Destroyer|Builds Destruction Charges to trigger Power Gain and reach Special 3 quickly.
+The Hood|Mystic Miss specialist. Hex Pistols add damage and his Miss can reliably dodge Specials.
+The Leader|Keeps Debuffs on the opponent to build Gamma Radiation and open the Green Door in the arena.
+The Maker|Sets a Plasma Mine first, then schemes around it to pummel the opponent.
+The Overseer|Gains Gamma Power when the opponent gains Power. At three stacks a Special activates the Cosmic Cube.
+The Serpent|Chases the opponent to the wall and breaks their Block, using Power Gain for frequent Specials.
+Thing (Victorious)|Builds Stone Stacks by trading blows while aggressive, eventually becoming Unstoppable.
+Thing|Immune to Bleed, Shock, Armor Break and Nullify. Builds Rock Stacks by blocking and being struck.
+Thor (Jane Foster)|Stacks Shocks on herself to strengthen her abilities.
+Thor (Ragnarok)|Stacks Debuffs to disable and damage. Special 3 grants a Buff that Shocks on every hit.
+Thor|Ignores and breaks all Armor, ramps through the fight and resists Shock.
+Tigra|Prevents the opponent gaining Buffs while she attacks, keeping her Primal and Huntress Senses going.
+Titania|Debuff queen. Haymakers make her briefly Unblockable, Unstoppable and Indestructible.
+Toad|Poison specialist. Paralytic Poison forces the opponent to move or be Stunned.
+Ultron (Classic)|Gains Armor as he loses health and Evades periodically.
+Ultron|Activates as many Functions as possible. Heavy plus Specials for bonus attack, big Bleeds and crits.
+Unstoppable Colossus|Three different Buffs. His Fury raises his attack.
+Valkyrie|Measured, forceful fighter who leads New Asgard.
+Venom the Duck|Gains random Symbiote Buffs over time through his Aberration effect.
+Venompool|Builds his Cookin' Meter for endless Blender Buffs that spike his offence.
+Venom|Adaptable counter pick. Using the right attacks for the matchup is the key.
+Vision (Aarkus)|Starts with Power Gain and Armor Breaks the opponent just by staying near them.
+Vision (Age of Ultron)|Power control. Specials burn or steal the defender's Power.
+Vision (Deathless)|Gains Miss and a stronger Heal Block in place of some old utility.
+Vision|Simple denial pick who burns Power with every Special.
+Viv Vision|Fresh take on Vision's powers.
+Void|Immune to Incinerate. Inflicts random Debuffs regularly through his Intimidating Presence.
+Vox|Sharp, edgy attacker.
+Vulture|Elusive Power controller. Chitauri Core Charges add Armor Break, Power Drain or Incinerate.
+War Machine|Pre-fight abilities boost himself or his Tech teammates.
+Warlock|Builds Infection Charges on contact. At full they Heal Block and drain Power.
+Wasp|Charged Heavy from a combo Stuns and Weakens the opponent.
+Wave|Offence-focused, leaning on her Heavy Attack and Battered Debuff.
+Werewolf By Night|Feral attacker who places Ruptures very well, even through Block.
+White Tiger|Gains Power as the opponent does, then steals even more.
+Wiccan|Launch Special 2 with many Spells active for long Power Efficiency, then turn Shocks into Plasma with Special 1.
+Winter Soldier|Cycles Ammo types to change the damage type of his Specials.
+Wolverine (Weapon X)|Berserker who builds Rage Charges until he snaps.
+Wolverine (X-23)|Builds Frenzy from hits and dodges to raise crits and land her Eviscerating Stun.
+Wolverine|Constant Regeneration and adamantium claws.
+Wong|Casts Eldritch Spells, then turns the energy into large amounts of Power with his Heavy.
+Yelena Belova|Switches between Observation and Elimination modes using her Combo Meter.
+Yellowjacket|Manages Nuclear Cores for big bursts and Petrifies to reverse the opponent's healing.
+Yondu|Steals Armor Up and Prowess from the opponent and turns them into Armor for himself.
+Ægon|Critical Rating grows with his combo meter, rewarding long combos.
