@@ -370,7 +370,7 @@ footer p{margin:4px 0}
     <div id="ruResources"></div>
     </div>
     <h2 style="margin-top:28px">Prestige</h2>
-    <p class="lede">Prestige is the average of your five highest champion ratings, and it sets how hard Alliance Quest and War maps are. Values below are for 7★ Rank 5 from the MCOC Guide Blog list (Nov 2026), which only covers the top 30 champions. Values between sig levels are estimated in a straight line.</p>
+    <p class="lede">Use your roster to estimate top-30 champion prestige and compare upgrades. The reference table shows 7★ Rank 5 for up to 30 champions. The roster calculator also uses 7★ Rank 4 where measured.</p>
     <p id="prMine" class="note" role="status"></p>
     <div id="prUpgrades"></div>
     <div class="scroll"><table><thead><tr><th>Champion</th><th class="c">Sig 0</th><th class="c">Sig 100</th><th class="c">Sig 200</th><th class="c">Yours</th></tr></thead><tbody id="prRows"></tbody></table></div>
@@ -1217,9 +1217,9 @@ function prestigeRoster(roster, valueAt) {
 }
 
 function renderPr() {
-  const names = Object.keys(PR).filter(n => PR[n]['7-5']).sort((a, b) => PR[b]['7-5'][2] - PR[a]['7-5'][2]);
+  const names = Object.keys(PR).filter(n => PR[n]['7-5']).sort((a, b) => PR[b]['7-5'][2] - PR[a]['7-5'][2]).slice(0, 30);
   const mine = n => own(n) ? prAt(n, R[n].r, R[n].k, R[n].sig) : null;
-  $('#prRows').innerHTML = names.map(n => { const c = findC(n), v = PR[n]['7-5'], m = mine(n); return `<tr><td><button type="button" class="nm" data-open="${esc(c.name)}">${champLabel(c)}</button></td>${v.map(x => `<td class="c">${x.toLocaleString('en-US')}</td>`).join('')}<td class="c">${m == null ? (own(n) ? '<span class="note">not 7★ R5</span>' : '') : `<b>${m.toLocaleString('en-US')}</b>`}</td></tr>`; }).join('');
+  $('#prRows').innerHTML = names.map(n => { const c = findC(n), v = PR[n]['7-5'], m = mine(n); return `<tr><td><button type="button" class="nm" data-open="${esc(c.name)}">${champLabel(c)}</button></td>${v.map(x => `<td class="c">${x.toLocaleString('en-US')}</td>`).join('')}<td class="c">${m == null ? (own(n) ? '<span class="note">no data for saved rank</span>' : '') : `<b>${m.toLocaleString('en-US')}</b>`}</td></tr>`; }).join('');
   const estimate = prestigeRoster(R, prAt);
   const note = $('#prMine');
   const n = Math.min(30, estimate.known);
@@ -1387,8 +1387,8 @@ const DATA_SOURCES = [
   ],
   [
     "prestige.txt",
-    "Partial 7★ R5 prestige values",
-    "MCOC Guide Blog prestige chart",
+    "Partial 7★ R4 and R5 prestige values",
+    "MCOC Guide Blog and MCOC Help prestige curves",
     "https://www.mcocguideblog.com/2026/08/mcoc-prestige-list-chart-calculator.html",
     "8 Dec 2026"
   ],
