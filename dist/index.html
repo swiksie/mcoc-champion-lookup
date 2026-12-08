@@ -372,6 +372,7 @@ footer p{margin:4px 0}
     <h2 style="margin-top:28px">Prestige</h2>
     <p class="lede">Prestige is the average of your five highest champion ratings, and it sets how hard Alliance Quest and War maps are. Values below are for 7★ Rank 5 from the MCOC Guide Blog list (Nov 2026), which only covers the top 30 champions. Values between sig levels are estimated in a straight line.</p>
     <p id="prMine" class="note" role="status"></p>
+    <div id="prUpgrades"></div>
     <div class="scroll"><table><thead><tr><th>Champion</th><th class="c">Sig 0</th><th class="c">Sig 100</th><th class="c">Sig 200</th><th class="c">Yours</th></tr></thead><tbody id="prRows"></tbody></table></div>
   </section>
 
@@ -1186,12 +1187,53 @@ $('#ruClear').addEventListener('click', () => { RUP = []; saveRup(); renderRu();
 /* prestige */
 const PR = (D.extra || {}).prestige || {};
 function prAt(name, r, k, sig) { const v = (PR[name] || {})[r + '-' + k]; if (!v) return null; const g = Math.max(0, Math.min(200, +sig || 0)); return Math.round(g <= 100 ? v[0] + (v[1] - v[0]) * g / 100 : v[1] + (v[2] - v[1]) * (g - 100) / 100); }
+function prestigeRoster(roster, valueAt) {
+  const entries = Object.entries(roster);
+  const current = entries.flatMap(([name, row]) => {
+    const value = valueAt(name, row.r, row.k, row.sig);
+    return Number.isFinite(value) ? [{name, row, value}] : [];
+  });
+  const average = values => {
+    const top = [...values].sort((a, b) => b - a).slice(0, 30);
+    return top.length ? top.reduce((sum, value) => sum + value, 0) / top.length : null;
+  };
+  const values = current.map(entry => entry.value);
+  const baseline = average(values);
+  const candidates = current.flatMap(({name, row, value}, index) => {
+    const nextRank = Number(row.k) + 1;
+    const options = [
+      ['Rank ' + nextRank, valueAt(name, row.r, nextRank, row.sig)],
+      ['Sig 200', Number(row.sig) < 200 ? valueAt(name, row.r, row.k, 200) : null],
+    ];
+    return options.flatMap(([label, projected]) => {
+      if (!Number.isFinite(projected) || projected <= value) return [];
+      const next = values.map((v, i) => i === index ? projected : v);
+      const gain = Math.round(average(next) - baseline);
+      return gain > 0 ? [{name, label, gain}] : [];
+    });
+  });
+  candidates.sort((a, b) => b.gain - a.gain || a.name.localeCompare(b.name));
+  return {average: baseline === null ? null : Math.round(baseline), known: current.length, total: entries.length, candidates};
+}
+
 function renderPr() {
   const names = Object.keys(PR).filter(n => PR[n]['7-5']).sort((a, b) => PR[b]['7-5'][2] - PR[a]['7-5'][2]);
   const mine = n => own(n) ? prAt(n, R[n].r, R[n].k, R[n].sig) : null;
   $('#prRows').innerHTML = names.map(n => { const c = findC(n), v = PR[n]['7-5'], m = mine(n); return `<tr><td><button type="button" class="nm" data-open="${esc(c.name)}">${champLabel(c)}</button></td>${v.map(x => `<td class="c">${x.toLocaleString('en-US')}</td>`).join('')}<td class="c">${m == null ? (own(n) ? '<span class="note">not 7★ R5</span>' : '') : `<b>${m.toLocaleString('en-US')}</b>`}</td></tr>`; }).join('');
-  const vals = Object.keys(R).map(mine).filter(v => v != null).sort((a, b) => b - a);
-  $('#prMine').textContent = vals.length >= 5 ? `Estimated prestige from your five best listed champions: ${Math.round(vals.slice(0, 5).reduce((a, b) => a + b, 0) / 5).toLocaleString('en-US')}.` : vals.length ? `${vals.length} of your champions are in this list at 7★ R5. Add five to see an estimated prestige.` : 'Add 7★ R5 champions to your roster to see their prestige here.';
+  const estimate = prestigeRoster(R, prAt);
+  const note = $('#prMine');
+  const n = Math.min(30, estimate.known);
+  const missing = estimate.total - estimate.known;
+  note.textContent = estimate.average === null
+    ? 'No prestige data is available for your current roster ranks.'
+    : 'Average of your best ' + n + ' covered champions: ' + estimate.average.toLocaleString() + '. ' +
+      (missing ? missing + ' roster entries have no matching data. ' : '') +
+      (n < 30 ? 'A full top-30 estimate needs 30 covered champions.' : 'Estimates exclude ascension and relics.');
+  $('#prUpgrades').innerHTML = estimate.candidates.length
+    ? `<h3>Best measured upgrades</h3><ol>${estimate.candidates.slice(0, 5).map(c => `<li>${esc(c.name)} to ${esc(c.label)}: +${c.gain.toLocaleString()} average prestige</li>`).join('')}</ol>`
+    : '<p class="note">No measurable upgrades for your roster at its current ranks.</p>';
+  if (!estimate.total) $('#prUpgrades').innerHTML = '';
+
 }
 
 /* masteries planner */
