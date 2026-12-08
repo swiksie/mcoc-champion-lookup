@@ -86,6 +86,9 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible,.c
 .btn.sm{min-height:36px;padding:0 12px;font-size:14px}
 table.cmp th[scope=row]{text-align:left;font-weight:500}
 table.cmp tr.diff td{background:color-mix(in srgb,var(--acc) 12%,transparent);font-weight:600}
+table.cmp td.ok{color:var(--acc);font-weight:700}
+table.cmp td.part{font-weight:600}
+table.cmp tr.gap th{color:var(--acc)}
 table.cmp th.grp{text-align:left;padding-top:16px;font-size:15px}
 .node{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:8px 10px;cursor:pointer;text-align:left;min-height:72px}
 .node b{font-family:"Barlow Condensed";font-size:22px;display:block;line-height:1}
@@ -132,6 +135,7 @@ footer p{margin:4px 0}
     <a href="#war" data-v="war">Alliance War</a>
     <a href="#champions" data-v="champions">All champions</a>
     <a href="#compare" data-v="compare">Compare</a>
+    <a href="#team" data-v="team">Team builder</a>
     <a href="#roster" data-v="roster">My roster</a>
   </nav>
 </header>
@@ -217,6 +221,24 @@ footer p{margin:4px 0}
     <div id="cmpOut"></div>
   </section>
 
+  <section class="view" id="v-team">
+    <div class="bar"><h2>Team builder</h2></div>
+    <p class="lede">Pick the three attackers you plan to bring, then a war path or the threats you expect. The grid shows who covers what (½ means only with a synergy or a condition), and the list below suggests champions for the gaps.</p>
+    <div class="bar">
+      <input type="text" id="tb0" list="champList" placeholder="Attacker 1" aria-label="Attacker 1">
+      <input type="text" id="tb1" list="champList" placeholder="Attacker 2" aria-label="Attacker 2">
+      <input type="text" id="tb2" list="champList" placeholder="Attacker 3" aria-label="Attacker 3">
+      <button class="btn g" type="button" id="tbClear">Clear</button>
+    </div>
+    <div class="bar">
+      <label class="f" for="tbTarget" style="margin:0">Has to beat</label>
+      <select id="tbTarget"></select>
+      <label class="tog"><input type="checkbox" id="tbMine"> Suggest only from my roster</label>
+    </div>
+    <div id="tbThreatsWrap"><div class="tags" id="tbThreats" style="gap:4px 16px;margin-bottom:12px"></div></div>
+    <div id="tbOut"></div>
+  </section>
+
   <section class="view" id="v-roster">
     <div class="bar"><h2>My roster</h2><span class="count" id="roCount"></span></div>
     <p class="lede">Add the champions you own with their rarity, rank and signature level. Everything else on the site can then filter to your roster and shows your rank next to each pick. Saved in this browser only, so make a backup now and then.</p>
@@ -280,7 +302,7 @@ const classOpts = '<option value="">All classes</option>' + Object.keys(CLS).map
 $('#imClass').innerHTML = classOpts; $('#chClass').innerHTML = classOpts;
 
 /* routing */
-const VIEWS = ['immunities','counters','war','champions','compare','roster'];
+const VIEWS = ['immunities','counters','war','champions','compare','team','roster'];
 function route() {
   const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'immunities';
   VIEWS.forEach(x => $('#v-' + x).classList.toggle('on', x === v));
@@ -568,15 +590,47 @@ function renderPlan(mp, sec) {
   ${per.map(p => `<div class="buff"><b>Node ${p.n.node}</b><span>${esc(p.n.buffs.join(', '))}${p.threats.length ? `<br>Threats: ${esc(p.threats.join(', '))}` : ''}${p.warns.length ? `<br>${p.warns.map(esc).join('<br>')}` : ''}</span></div>`).join('')}
   <label class="tog"><input type="checkbox" id="awMine" ${mine ? 'checked' : ''}> Only my roster</label>
   <h3 style="margin-top:12px">Best attackers for this path</h3>
-  <p class="note">Threats used: ${threats.length ? esc(threats.join(', ')) : 'none of the nodes on this path have damage threats we track'}. Pick a single node for a defender-specific list.</p>
+  <p class="note">Threats used: ${threats.length ? esc(threats.join(', ')) : 'none of the nodes on this path have damage threats we track'}. Pick a single node for a defender-specific list, or <a href="#team" id="awToTb">check your team against this path</a>.</p>
   <ol class="rank">${rankHtml(rankCounters(null, threats, {mine, limit: 10}), threats)}</ol>`;
   $('#awMine').addEventListener('change', () => renderPlan(mp, sec));
+  $('#awToTb').addEventListener('click', e => { e.preventDefault(); openTeam(mp, sec); });
 }
+
+/* team builder */
+let TEAM = ['', '', ''];
+try { const t = JSON.parse(localStorage.getItem('mcoc.team') || '[]'); if (Array.isArray(t)) TEAM = [0, 1, 2].map(i => typeof t[i] === 'string' ? t[i] : ''); } catch (e) {}
+const covers = (a, t) => MECH[t] ? (MECH[t].some(g => a.abil[g] === true) ? 'y' : MECH[t].some(g => a.abil[g]) ? 's' : '') : (a.imm[t] === true ? 'y' : a.imm[t] ? 's' : '');
+const pathThreats = v => { const [mp, sec] = v.split('|'); return [...new Set(AW.nodes.filter(n => n.map === mp && n.section === sec).flatMap(n => n.buffs.flatMap(b => nodeInfo(b).threats || [])))]; };
+$('#tbTarget').innerHTML = '<option value="">Threats I tick below</option>' + Object.entries(MAPN).map(([mp, label]) => `<optgroup label="War · ${esc(label)}">${[...new Set(AW.nodes.filter(n => n.map === mp).map(n => n.section))].map(s => `<option value="${esc(mp + '|' + s)}">${esc(s)}</option>`).join('')}</optgroup>`).join('');
+$('#tbThreats').innerHTML = THREATS.map(t => `<label class="tog"><input type="checkbox" value="${esc(t)}"> ${esc(t)}</label>`).join('');
+function renderTb() {
+  TEAM = [0, 1, 2].map(i => $('#tb' + i).value.trim());
+  try { localStorage.setItem('mcoc.team', JSON.stringify(TEAM)); localStorage.setItem('mcoc.teamTarget', $('#tbTarget').value); } catch (e) {}
+  const tgt = $('#tbTarget').value;
+  $('#tbThreatsWrap').hidden = !!tgt;
+  const threats = tgt ? pathThreats(tgt) : [...document.querySelectorAll('#tbThreats input:checked')].map(i => i.value);
+  const team = TEAM.map(findC).filter(Boolean);
+  const mine = $('#tbMine').checked;
+  if (!threats.length) { $('#tbOut').innerHTML = `<div class="empty">${tgt ? 'This path has no damage threats we track, so any strong team works.' : 'Tick the threats your team has to handle, or pick a war path.'}</div>`; return; }
+  const cell = v => v === 'y' ? '<td class="c ok">✓</td>' : v === 's' ? '<td class="c part" title="Only with a synergy or a condition">½</td>' : '<td class="c">–</td>';
+  const gaps = threats.filter(t => !team.some(a => covers(a, t) === 'y'));
+  const sugg = gaps.length ? rankCounters(null, gaps, {mine, limit: 8, pool: C.filter(c => !team.includes(c))}) : [];
+  $('#tbOut').innerHTML = `${team.length ? `<div class="scroll"><table class="cmp"><thead><tr><th>Threat</th>${team.map(a => `<th><button type="button" class="nm" data-open="${esc(a.name)}">${esc(a.name)}</button> ${rk(a)}</th>`).join('')}</tr></thead><tbody>
+  ${threats.map(t => `<tr${gaps.includes(t) ? ' class="gap"' : ''}><th scope="row">${esc(t)}</th>${team.map(a => cell(covers(a, t))).join('')}</tr>`).join('')}</tbody></table></div>` : '<p class="note">Add champions above to see what they cover.</p>'}
+  <p class="${gaps.length ? 'warn' : 'note'}">${gaps.length ? `Not fully covered: ${esc(gaps.join(', '))}.` : 'Every threat is covered by at least one champion.'}</p>
+  ${gaps.length ? `<h3 style="margin-top:12px">Best picks to fill the gaps${mine ? ' from your roster' : ''}</h3><ol class="rank">${rankHtml(sugg, gaps)}</ol>` : ''}`;
+}
+['#tb0', '#tb1', '#tb2'].forEach(s => { $(s).addEventListener('change', renderTb); $(s).addEventListener('input', () => { if (!$(s).value || findC($(s).value)) renderTb(); }); });
+['#tbTarget', '#tbThreats', '#tbMine'].forEach(s => $(s).addEventListener('change', renderTb));
+$('#tbClear').addEventListener('click', () => { [0, 1, 2].forEach(i => $('#tb' + i).value = ''); renderTb(); });
+function openTeam(mp, sec) { $('#tbTarget').value = mp + '|' + sec; renderTb(); location.hash = 'team'; }
 
 /* boot */
 try { const m = localStorage.getItem('mcoc.awMap'); if (m && MAPN[m]) $('#awMap').value = m; } catch (e) {}
 renderChips(); renderIm(); renderCh(); renderMap(); renderRo(); setDefender('Wolverine (Weapon X)');
 try { const [x, y] = JSON.parse(localStorage.getItem('mcoc.cmp') || '[]'); $('#cmpA').value = x || 'Wolverine (Weapon X)'; $('#cmpB').value = y || 'Hulkling'; } catch (e) {}
+{ let tt = null; try { tt = localStorage.getItem('mcoc.teamTarget'); } catch (e) {} const ok = [...$('#tbTarget').options].map(o => o.value); if (tt === null) tt = ok.find(v => v.startsWith($('#awMap').value + '|') && pathThreats(v).length) || ''; if (ok.includes(tt)) $('#tbTarget').value = tt; }
+[0, 1, 2].forEach(i => $('#tb' + i).value = TEAM[i]); renderTb();
 renderCmp(); route();
 const first = document.querySelector('.node.dot'); if (first) first.click();
 }
