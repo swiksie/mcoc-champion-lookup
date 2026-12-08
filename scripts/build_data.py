@@ -208,8 +208,8 @@ VERIFIED_KITS = {
 for champion in champs:
     champion["source"] = {"catalog": CATALOG_SOURCE, "kit": VERIFIED_KITS.get(champion["name"], KIT_SOURCE)}
     champion["dataGaps"] = []
-    for key, label in (("released", "release date"), ("imm", "immunities"), ("abil", "ability counters")):
-        if not champion[key]:
+    for field, label in (("released", "release date"), ("imm", "immunities"), ("abil", "ability counters")):
+        if not champion[field]:
             champion["dataGaps"].append(label)
 
 (ROOT / "data" / "champions.json").write_text(json.dumps(champs, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
