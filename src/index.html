@@ -29,7 +29,7 @@ a{color:var(--acc)}
 .top h1 span{color:#ff4d5e}
 .top p{margin:4px 0 0;color:#b9b2c6;font-size:14px}
 .hs{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
-.hs input{min-height:40px;width:240px;max-width:100%;border-radius:8px;border:1px solid #ffffff33;background:#ffffff14;color:#fff;padding:0 12px;font:inherit}
+.hs input{min-height:40px;width:320px;max-width:100%;border-radius:8px;border:1px solid #ffffff33;background:#ffffff14;color:#fff;padding:0 12px;font:inherit}
 .hs input::placeholder{color:#d8d2e2}
 nav{display:flex;gap:4px;max-width:1240px;margin:14px auto 0;overflow-x:auto}
 nav a{flex:none;padding:12px 16px;color:#d8d2e2;text-decoration:none;font-weight:600;border-radius:8px 8px 0 0}
@@ -104,6 +104,10 @@ table.cmp tr.diff td{background:color-mix(in srgb,var(--acc) 12%,transparent);fo
 .cwn.on circle{stroke:var(--ink);stroke-width:4}
 .cwn:focus-visible{outline:none}.cwn:focus-visible circle{stroke:var(--acc);stroke-width:4}
 @media(max-width:700px){.cw{grid-template-columns:minmax(0,1fr)}#cwSvg{margin:0 auto;display:block}.tierrow{grid-template-columns:44px minmax(0,1fr)}.tl{font-size:20px}}
+table.bg input,table.bg select{min-height:40px;width:100%;min-width:130px;border:1px solid var(--line);border-radius:6px;padding:0 8px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
+table.bg input.bad{border-color:var(--acc)}
+table.bg td.st{min-width:160px;white-space:normal}
+table.bg td.st .tag{white-space:normal}
 table.cmp td.ok{color:var(--acc);font-weight:700}
 table.cmp td.part{font-weight:600}
 table.cmp tr.gap th{color:var(--acc)}
@@ -151,6 +155,7 @@ footer p{margin:4px 0}
     <a href="#immunities" data-v="immunities">Immunities</a>
     <a href="#counters" data-v="counters">Counter finder</a>
     <a href="#war" data-v="war">Alliance War</a>
+    <a href="#plan" data-v="plan">War planner</a>
     <a href="#champions" data-v="champions">All champions</a>
     <a href="#tiers" data-v="tiers">Tier list</a>
     <a href="#releases" data-v="releases">Releases</a>
@@ -228,6 +233,24 @@ footer p{margin:4px 0}
       <thead><tr><th data-s="name">Champion</th><th data-s="cls">Class</th><th data-s="released" class="hide-s">Released</th><th data-s="atk">Attack</th><th data-s="def">Defense</th><th data-s="imm">Immunities</th></tr></thead>
       <tbody id="chBody"></tbody>
     </table></div>
+  </section>
+
+  <section class="view" id="v-plan">
+    <div class="bar"><h2>War planner</h2></div>
+    <p class="lede">For war officers: give each battlegroup member a path and three attackers. The last column shows which of that path's threats the team doesn't fully cover. Saved in this browser; export it as text for alliance chat.</p>
+    <div class="bar">
+      <select id="bgMap" aria-label="Map tier"><option value="easy">Easy / Normal</option><option value="inter">Intermediate</option><option value="heroic">Heroic</option><option value="challenger">Challenger</option></select>
+      <button class="btn g" type="button" id="bgAdd">Add member</button>
+      <button class="btn" type="button" id="bgExport">Copy plan as text</button>
+      <button class="btn g" type="button" id="bgClear">Clear plan</button>
+      <span class="note" id="bgMsg" role="status"></span>
+    </div>
+    <div id="bgSum"></div>
+    <div class="scroll"><table class="bg">
+      <thead><tr><th>Member</th><th>Path</th><th>Attacker 1</th><th>Attacker 2</th><th>Attacker 3</th><th>Coverage</th><th></th></tr></thead>
+      <tbody id="bgBody"></tbody>
+    </table></div>
+    <textarea id="bgText" rows="8" hidden aria-label="War plan as text" style="width:100%;margin-top:12px;font:14px/1.4 ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)"></textarea>
   </section>
 
   <section class="view" id="v-tiers">
@@ -356,7 +379,7 @@ const classOpts = '<option value="">All classes</option>' + Object.keys(CLS).map
 $('#imClass').innerHTML = classOpts; $('#chClass').innerHTML = classOpts;
 
 /* routing */
-const VIEWS = ['immunities','counters','war','champions','tiers','releases','classes','compare','team','roster'];
+const VIEWS = ['immunities','counters','war','plan','champions','tiers','releases','classes','compare','team','roster'];
 function route() {
   const [h, q] = location.hash.slice(1).split('?');
   const v = VIEWS.includes(h) ? h : 'immunities';
@@ -758,13 +781,54 @@ $('#cwSvg').addEventListener('click', e => { const g = e.target.closest('[data-c
 $('#cwSvg').addEventListener('keydown', e => { const g = e.target.closest('[data-cw]'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); cwSel = g.dataset.cw; renderCw(); $(`[data-cw="${cwSel}"]`).focus(); } });
 $('#cwMine').addEventListener('change', renderCw);
 
+/* battlegroup planner */
+let BG = {map: 'heroic', rows: []};
+try { const b = JSON.parse(localStorage.getItem('mcoc.bg') || 'null'); if (b && Array.isArray(b.rows)) BG = {map: MAPN[b.map] ? b.map : 'heroic', rows: b.rows.filter(r => r && typeof r === 'object').map(r => ({n: String(r.n || ''), p: String(r.p || ''), a: [0, 1, 2].map(i => String((r.a || [])[i] || ''))}))}; } catch (e) {}
+if (!BG.rows.length) BG.rows = Array.from({length: 10}, () => ({n: '', p: '', a: ['', '', '']}));
+const saveBg = () => { try { localStorage.setItem('mcoc.bg', JSON.stringify(BG)); } catch (e) {} };
+const bgPaths = () => [...new Set(AW.nodes.filter(n => n.map === BG.map).map(n => n.section))];
+function bgGaps(r) { if (!r.p) return null; const th = pathThreats(BG.map + '|' + r.p); const team = r.a.map(findC).filter(Boolean); return {th, team, gaps: th.filter(t => !team.some(a => covers(a, t) === 'y'))}; }
+function bgStatus(r) {
+  const g = bgGaps(r); if (!g) return '<span class="note">Pick a path</span>';
+  if (!g.team.length) return '<span class="note">Add attackers</span>';
+  if (!g.th.length) return '<span class="tag">No tracked threats</span>';
+  return g.gaps.length ? `<span class="tag m" title="Not covered">Missing: ${esc(g.gaps.join(', '))}</span>` : '<span class="tag">All threats covered</span>';
+}
+function renderBg() {
+  $('#bgMap').value = BG.map;
+  const paths = bgPaths();
+  $('#bgBody').innerHTML = BG.rows.map((r, i) => `<tr data-i="${i}"><td><input type="text" data-k="n" value="${esc(r.n)}" placeholder="Member ${i + 1}" aria-label="Member ${i + 1} name"></td><td><select data-k="p" aria-label="Path for member ${i + 1}"><option value="">Path…</option>${paths.map(p => `<option ${p === r.p ? 'selected' : ''}>${esc(p)}</option>`).join('')}</select></td>${[0, 1, 2].map(j => `<td><input type="text" list="champList" data-k="a${j}" value="${esc(r.a[j])}" placeholder="Attacker ${j + 1}" aria-label="Member ${i + 1} attacker ${j + 1}"${r.a[j] && !findC(r.a[j]) ? ' class="bad"' : ''}></td>`).join('')}<td class="st">${bgStatus(r)}</td><td><button type="button" class="btn g sm" data-rm="${i}" aria-label="Remove row ${i + 1}">✕</button></td></tr>`).join('');
+  bgSummary();
+}
+function bgSummary() {
+  const paths = bgPaths(), used = new Map();
+  BG.rows.forEach(r => { if (r.p) used.set(r.p, (used.get(r.p) || 0) + 1); });
+  const open = paths.filter(p => !used.has(p)), dbl = [...used].filter(([, n]) => n > 1).map(([p]) => p);
+  $('#bgSum').innerHTML = `${open.length ? `<p class="warn">No one on: ${esc(open.join(', '))}.</p>` : '<p class="note">Every path has someone assigned.</p>'}${dbl.length ? `<p class="note">More than one member on: ${esc(dbl.join(', '))}.</p>` : ''}`;
+}
+$('#bgBody').addEventListener('input', e => {
+  const k = e.target.dataset.k, tr = e.target.closest('[data-i]'); if (!k || !tr) return;
+  const r = BG.rows[+tr.dataset.i];
+  if (k === 'n') r.n = e.target.value; else if (k === 'p') r.p = e.target.value; else { r.a[+k.slice(1)] = e.target.value; e.target.classList.toggle('bad', !!e.target.value && !findC(e.target.value)); }
+  saveBg(); tr.querySelector('.st').innerHTML = bgStatus(r); bgSummary();
+});
+$('#bgBody').addEventListener('click', e => { const b = e.target.closest('[data-rm]'); if (!b) return; BG.rows.splice(+b.dataset.rm, 1); saveBg(); renderBg(); });
+$('#bgAdd').addEventListener('click', () => { BG.rows.push({n: '', p: '', a: ['', '', '']}); saveBg(); renderBg(); });
+$('#bgMap').addEventListener('change', () => { BG.map = $('#bgMap').value; const ps = bgPaths(); BG.rows.forEach(r => { if (!ps.includes(r.p)) r.p = ''; }); saveBg(); renderBg(); });
+$('#bgClear').addEventListener('click', () => { BG.rows = Array.from({length: 10}, () => ({n: '', p: '', a: ['', '', '']})); saveBg(); renderBg(); $('#bgMsg').textContent = 'Plan cleared.'; });
+$('#bgExport').addEventListener('click', () => {
+  const lines = [`War plan · ${MAPN[BG.map]} · Season ${AW.season}`, ...bgPaths().map(p => { const rs = BG.rows.filter(r => r.p === p); return `${p}: ${rs.length ? rs.map(r => `${r.n || 'Unnamed'} (${r.a.filter(Boolean).join(', ') || 'no attackers yet'})`).join('; ') : 'OPEN'}`; })];
+  const t = lines.join('\n'); $('#bgText').value = t; $('#bgText').hidden = false;
+  try { navigator.clipboard.writeText(t).then(() => $('#bgMsg').textContent = 'Copied. Paste it in alliance chat.', () => $('#bgMsg').textContent = 'Copy the text below.'); } catch (e) { $('#bgMsg').textContent = 'Copy the text below.'; }
+});
+
 /* boot */
 try { const m = localStorage.getItem('mcoc.awMap'); if (m && MAPN[m]) $('#awMap').value = m; } catch (e) {}
 renderChips(); renderIm(); renderCh(); renderMap(); renderRo(); setDefender('Wolverine (Weapon X)');
 try { const [x, y] = JSON.parse(localStorage.getItem('mcoc.cmp') || '[]'); $('#cmpA').value = x || 'Wolverine (Weapon X)'; $('#cmpB').value = y || 'Hulkling'; } catch (e) {}
 { let tt = null; try { tt = localStorage.getItem('mcoc.teamTarget'); } catch (e) {} const ok = [...$('#tbTarget').options].map(o => o.value); if (tt === null) tt = ok.find(v => v.startsWith($('#awMap').value + '|') && pathThreats(v).length) || ''; if (ok.includes(tt)) $('#tbTarget').value = tt; }
 [0, 1, 2].forEach(i => $('#tb' + i).value = TEAM[i]); renderTb();
-renderCmp(); renderTl(); renderRl(); renderCw(); route();
+renderCmp(); renderTl(); renderRl(); renderCw(); renderBg(); route();
 const first = document.querySelector('.node.dot'); if (first) first.click();
 }
 </script>
