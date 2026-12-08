@@ -1,6 +1,6 @@
 # MCOC Champion Lookup
 
-A fan-made helper for Marvel Contest of Champions. It is not affiliated with Kabam or Marvel, and it uses no game art, logos or branding.
+A fan-made helper for Marvel Contest of Champions. It is not affiliated with Kabam or Marvel, and champion portraits are game artwork by Kabam and Marvel, hosted by the community MCOC wiki.
 
 ## What it does
 
@@ -27,6 +27,7 @@ data/raw/            hand-maintained source text (edit these)
   imm.txt            Immunity=Name|Name@Synergy partner(s)
   abil.txt           abilityTag=Name~condition note
   tiers.txt          A|tier|names (attack) and D|tier|names (defense)
+  portraits.txt      name|relative portrait path on the MCOC wiki CDN
   node-descriptions.tsv  buff name<TAB>description (leading ~ = text from another level of that buff)
   rankup.txt         rarity|fromRank|count x Tier N Type; … (catalysts per rank up)
   masteries.txt      tree|name|maxRank|prerequisite|unlock cost|effect, plus preset lines
@@ -47,6 +48,7 @@ python3 scripts/build_data.py && python3 scripts/build_site.py
 
 ## Data sources (checked 8 Dec 2026)
 
+- Champion portraits: [community MCOC wiki roster](https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions).
 - Champion list, classes and release dates: the community MCOC wiki "List of Champions".
 - Immunities and ability counters: the MCOC Guide Blog immunity chart (updated 4 Nov 2026).
 - Attack and defense tiers: the MCOC Guide Blog tier list (December 2026). This is one writer's opinion.

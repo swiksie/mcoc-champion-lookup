@@ -56,6 +56,12 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible,.c
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
 .card{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:12px 12px 10px;display:flex;flex-direction:column;gap:6px;cursor:pointer;text-align:left}
 .card:hover{border-color:var(--mute)}
+.champ-label{display:inline-flex;align-items:center;gap:8px;vertical-align:middle}
+.portrait{position:relative;display:inline-grid;place-items:center;flex:none;width:2rem;height:2rem;overflow:hidden;border:1px solid var(--portrait-class);border-radius:8px;background:color-mix(in srgb,var(--portrait-class) 22%,var(--panel));color:var(--ink);font:700 .85rem/1 "Barlow Condensed",sans-serif}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0}
+.portrait img[data-loaded]{opacity:1;background:color-mix(in srgb,var(--portrait-class) 22%,var(--panel))}
+.card .portrait{width:3rem;height:3rem}
+#dlgBody h2 .portrait{width:5rem;height:5rem;margin-right:4px}
 .card h3{font-size:21px;display:flex;justify-content:space-between;gap:8px}
 .cls{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--mute)}
 .cls i{width:11px;height:11px;border-radius:50%;flex:none;background:var(--c)}
@@ -404,7 +410,7 @@ footer p{margin:4px 0}
   </section>
   <section class="view" id="v-about">
     <div class="bar"><h2>About and sources</h2></div>
-    <p class="lede">A free fan-made helper for Marvel Contest of Champions. It is not made by or affiliated with Kabam or Marvel, and it uses no game art, logos or branding. Data is gathered by hand from the sources below, so it can lag behind the game or contain mistakes.</p>
+    <p class="lede">A free fan-made helper for Marvel Contest of Champions. It is not made by or affiliated with Kabam or Marvel. Data is gathered by hand from the sources below, so it can lag behind the game or contain mistakes.</p>
     <div class="scroll"><table class="cmp">
       <thead><tr><th>What</th><th>Source</th><th>Checked</th></tr></thead>
       <tbody id="abBody"></tbody>
@@ -423,7 +429,7 @@ footer p{margin:4px 0}
 
 <footer>
   <p>Sources: champion list and classes from the community MCOC wiki; immunities and ability counters from the MCOC Guide Blog immunity chart (updated 4 Nov 2026); attack and defense tiers from the MCOC Guide Blog tier list (December 2026, one writer's opinion); Alliance War Season 71 nodes from the official Season 71 post. Starter defender threat profiles are general community knowledge, so check them in game.</p>
-  <p>Immunities from relics, masteries, nodes or high signature levels are not included unless the source lists them. Newer champions may be missing some data. Original fan tool: no game art, logos or branding.</p>
+  <p>Immunities from relics, masteries, nodes or high signature levels are not included unless the source lists them. Newer champions may be missing some data. Champion portraits are game artwork by Kabam and Marvel, hosted by the <a href="https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions">community MCOC wiki</a>.</p>
 </footer>
 
 <dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
@@ -484,8 +490,20 @@ function renderChips() {
 function immTags(c, sel) {
   return Object.entries(c.imm).sort((a, b) => sel.has(b[0]) - sel.has(a[0])).map(([k, v]) => `<span class="tag ${sel.has(k) ? 'm' : ''} ${v === true ? '' : 's'}" title="${v === true ? '' : 'Needs synergy with ' + esc(v)}">${esc(k)}</span>`).join('');
 }
+const PORTRAIT_CDN = 'https://static.wikia.nocookie.net/marvel-contestofchampions/images/';
+document.addEventListener('load', event => {
+  if (event.target.matches?.('.portrait img')) event.target.setAttribute('data-loaded', '');
+}, true);
+
+function champLabel(c) {
+  const path = D.extra?.portraits?.[c.name];
+  const initials = c.name.match(/[\p{L}\p{N}]+/gu)?.slice(0, 2).map(word => word[0]).join('').toUpperCase() || '•';
+  const image = path ? `<img src="${esc(PORTRAIT_CDN + path)}/revision/latest/scale-to-width-down/200" alt="" width="80" height="80" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : '';
+  return `<span class="champ-label"><span class="portrait" aria-hidden="true" style="--portrait-class:var(${CLS[c.cls]})">${esc(initials)}${image}</span><span>${esc(c.name)}</span></span>`;
+}
+
 function card(c, extra = '') {
-  return `<div class="card" data-open="${esc(c.name)}" role="button" tabindex="0"><h3><span>${esc(c.name)}</span>${star(c)}</h3><div>${cls(c)} ${tierTxt(c)}</div>${extra}</div>`;
+  return `<div class="card" data-open="${esc(c.name)}" role="button" tabindex="0"><h3>${champLabel(c)}${star(c)}</h3><div>${cls(c)} ${tierTxt(c)}</div>${extra}</div>`;
 }
 function renderIm() {
   const q = $('#imSearch').value.trim().toLowerCase(), k = $('#imClass').value, syn = $('#imSyn').checked, mine = $('#imMine').checked;
@@ -528,7 +546,7 @@ function rankCounters(def, threats, opts = {}) {
 }
 function rankHtml(list, threats) {
   if (!list.length) return '<div class="empty">No attackers match. Untick a threat or turn off "Only my roster".</div>';
-  return list.map((x, i) => `<li><span class="no">${i + 1}</span><div><button type="button" class="nm" data-open="${esc(x.a.name)}">${esc(x.a.name)}</button> ${rk(x.a)}<br>${cls(x.a)}</div><span class="sc" title="Score">${threats.length ? x.hits + '/' + threats.length : ''}</span><div class="why">${x.why.map(([t, k]) => `<span class="tag ${k}">${esc(t)}</span>`).join('')}</div></li>`).join('');
+  return list.map((x, i) => `<li><span class="no">${i + 1}</span><div><button type="button" class="nm" data-open="${esc(x.a.name)}">${champLabel(x.a)}</button> ${rk(x.a)}<br>${cls(x.a)}</div><span class="sc" title="Score">${threats.length ? x.hits + '/' + threats.length : ''}</span><div class="why">${x.why.map(([t, k]) => `<span class="tag ${k}">${esc(t)}</span>`).join('')}</div></li>`).join('');
 }
 $('#ctThreats').innerHTML = THREATS.map(t => `<label class="tog"><input type="checkbox" value="${esc(t)}"> ${esc(t)}</label>`).join('');
 function renderCt() {
@@ -638,7 +656,7 @@ function renderCh() {
   const val = c => f === 'atk' || f === 'def' ? -(TIERV[c[f]] ?? -9) : f === 'imm' ? -Object.keys(c.imm).length : f === 'released' ? (c.released || '9999') : String(c[f]);
   const list = C.filter(c => (!q || c.name.toLowerCase().includes(q)) && (!k || c.cls === k) && (!mine || own(c.name)))
     .sort((a, b) => { const x = val(a), y = val(b); return (x < y ? -1 : x > y ? 1 : a.name.localeCompare(b.name)) * d; });
-  $('#chBody').innerHTML = list.map(c => `<tr data-open="${esc(c.name)}"><td>${star(c)} ${esc(c.name)}</td><td class="c">${cls(c)}</td><td class="c hide-s">${fmtDate(c.released)}</td><td class="c">${c.atk || '–'}</td><td class="c">${c.def || '–'}</td><td>${Object.keys(c.imm).length ? `<div class="tags">${immTags(c, new Set())}</div>` : '<span class="note">None listed</span>'}</td></tr>`).join('') || '<tr><td colspan="6" class="note">No champions match.</td></tr>';
+  $('#chBody').innerHTML = list.map(c => `<tr data-open="${esc(c.name)}"><td>${star(c)} ${champLabel(c)}</td><td class="c">${cls(c)}</td><td class="c hide-s">${fmtDate(c.released)}</td><td class="c">${c.atk || '–'}</td><td class="c">${c.def || '–'}</td><td>${Object.keys(c.imm).length ? `<div class="tags">${immTags(c, new Set())}</div>` : '<span class="note">None listed</span>'}</td></tr>`).join('') || '<tr><td colspan="6" class="note">No champions match.</td></tr>';
 }
 ['#chSearch','#chClass','#chMine'].forEach(s => $(s).addEventListener('input', renderCh));
 document.querySelector('#v-champions thead').addEventListener('click', e => { const th = e.target.closest('[data-s]'); if (!th) return; chSort = [th.dataset.s, chSort[0] === th.dataset.s ? -chSort[1] : 1]; renderCh(); });
@@ -655,7 +673,7 @@ function openChamp(name) {
   const i = CSORT.indexOf(c), prev = CSORT[(i - 1 + CSORT.length) % CSORT.length], next = CSORT[(i + 1) % CSORT.length];
   const e = own(c.name) ? R[c.name] : null;
   const opt = (vals, cur) => vals.map(v => `<option ${String(cur) === String(v) ? 'selected' : ''}>${v}</option>`).join('');
-  $('#dlgBody').innerHTML = `<button class="x" type="button" aria-label="Close" id="dlgX">✕</button><h2>${esc(c.name)}</h2>
+  $('#dlgBody').innerHTML = `<button class="x" type="button" aria-label="Close" id="dlgX">✕</button><h2>${champLabel(c)}</h2>
   <p>${cls(c)} · ${c.upcoming ? 'Coming soon' : 'Released ' + fmtDate(c.released)}</p>
   ${X.summaries && X.summaries[c.name] ? `<p>${esc(X.summaries[c.name])}</p>` : ''}
   <div class="dro">${e ? `<b>In my roster</b> <select id="dlR" aria-label="Rarity">${opt([4,5,6,7], e.r)}</select>★ <label>R <select id="dlK" aria-label="Rank">${opt([1,2,3,4,5,6], e.k)}</select></label> <label>Sig <input type="number" id="dlS" min="0" max="200" value="${+e.sig || 0}" style="width:5em"></label> <button type="button" class="btn g sm" id="dlRm">Remove</button>` : `<span class="note">Not in your roster.</span> <button type="button" class="btn g sm" id="dlAdd">Add as 6★ R1</button>`}</div>
@@ -695,7 +713,7 @@ function renderRo() {
   const names = Object.keys(R).filter(n => findC(n)).sort((a, b) => a.localeCompare(b));
   $('#roCount').textContent = `${names.length} champion${names.length === 1 ? '' : 's'}`;
   const opt = (vals, cur) => vals.map(v => `<option ${String(cur) === String(v) ? 'selected' : ''}>${v}</option>`).join('');
-  $('#roBody').innerHTML = names.map(n => { const c = findC(n), e = R[n]; return `<tr data-ro="${esc(n)}"><td><button type="button" class="nm" data-open="${esc(n)}">${esc(n)}</button></td><td class="c">${cls(c)}</td><td class="c"><select data-f="r" aria-label="Rarity of ${esc(n)}">${opt([4,5,6,7], e.r)}</select></td><td class="c"><select data-f="k" aria-label="Rank of ${esc(n)}">${opt([1,2,3,4,5], e.k)}</select></td><td class="c"><input type="number" data-f="sig" min="0" max="200" value="${+e.sig || 0}" style="width:5em" aria-label="Signature level of ${esc(n)}"></td><td class="c"><button type="button" class="btn g" data-del="${esc(n)}" aria-label="Remove ${esc(n)}">Remove</button></td></tr>`; }).join('') || '<tr><td colspan="6" class="note">Your roster is empty. Add champions above, or tap the star on any champion.</td></tr>';
+  $('#roBody').innerHTML = names.map(n => { const c = findC(n), e = R[n]; return `<tr data-ro="${esc(n)}"><td><button type="button" class="nm" data-open="${esc(n)}">${champLabel(c)}</button></td><td class="c">${cls(c)}</td><td class="c"><select data-f="r" aria-label="Rarity of ${esc(n)}">${opt([4,5,6,7], e.r)}</select></td><td class="c"><select data-f="k" aria-label="Rank of ${esc(n)}">${opt([1,2,3,4,5], e.k)}</select></td><td class="c"><input type="number" data-f="sig" min="0" max="200" value="${+e.sig || 0}" style="width:5em" aria-label="Signature level of ${esc(n)}"></td><td class="c"><button type="button" class="btn g" data-del="${esc(n)}" aria-label="Remove ${esc(n)}">Remove</button></td></tr>`; }).join('') || '<tr><td colspan="6" class="note">Your roster is empty. Add champions above, or tap the star on any champion.</td></tr>';
   const byR = {}, byC = {};
   names.forEach(n => { byR[R[n].r] = (byR[R[n].r] || 0) + 1; const k = findC(n).cls; byC[k] = (byC[k] || 0) + 1; });
   $('#roSum').innerHTML = names.length ? [...Object.keys(byR).sort().reverse().map(r => `<span class="tag m">${byR[r]} × ${esc(r)}★</span>`), ...Object.keys(byC).sort().map(k => `<span class="tag">${byC[k]} ${esc(k)}</span>`)].join('') : '';
@@ -759,7 +777,7 @@ function renderCmp() {
   const abs = [...new Set([...Object.keys(a.abil), ...Object.keys(b.abil)])].sort((x, y) => ABIL[x].localeCompare(ABIL[y]));
   const tr = ([k, x, y]) => `<tr${x !== y ? ' class="diff"' : ''}><th scope="row">${esc(k)}</th><td class="c">${esc(x)}</td><td class="c">${esc(y)}</td></tr>`;
   const grp = t => `<tr><th colspan="3" class="grp">${esc(t)}</th></tr>`;
-  $('#cmpOut').innerHTML = `<div class="scroll"><table class="cmp"><thead><tr><th></th><th><button type="button" class="nm" data-open="${esc(a.name)}">${esc(a.name)}</button></th><th><button type="button" class="nm" data-open="${esc(b.name)}">${esc(b.name)}</button></th></tr></thead><tbody>
+  $('#cmpOut').innerHTML = `<div class="scroll"><table class="cmp"><thead><tr><th></th><th><button type="button" class="nm" data-open="${esc(a.name)}">${champLabel(a)}</button></th><th><button type="button" class="nm" data-open="${esc(b.name)}">${champLabel(b)}</button></th></tr></thead><tbody>
   ${rows.map(tr).join('')}
   ${grp('Immunities')}${ims.length ? ims.map(k => tr([k, imv(a, k), imv(b, k)])).join('') : '<tr><td colspan="3" class="note">Neither has listed immunities.</td></tr>'}
   ${grp('Ability counters')}${abs.length ? abs.map(k => tr([ABIL[k], abv(a, k), abv(b, k)])).join('') : '<tr><td colspan="3" class="note">Neither has listed ability counters.</td></tr>'}
@@ -804,7 +822,7 @@ function renderTb() {
   const cell = v => v === 'y' ? '<td class="c ok">✓</td>' : v === 's' ? '<td class="c part" title="Only with a synergy or a condition">½</td>' : '<td class="c">–</td>';
   const gaps = threats.filter(t => !team.some(a => covers(a, t) === 'y'));
   const sugg = gaps.length ? rankCounters(null, gaps, {mine, limit: 8, pool: C.filter(c => !team.includes(c))}) : [];
-  $('#tbOut').innerHTML = `${team.length ? `<div class="scroll"><table class="cmp"><thead><tr><th>Threat</th>${team.map(a => `<th><button type="button" class="nm" data-open="${esc(a.name)}">${esc(a.name)}</button> ${rk(a)}</th>`).join('')}</tr></thead><tbody>
+  $('#tbOut').innerHTML = `${team.length ? `<div class="scroll"><table class="cmp"><thead><tr><th>Threat</th>${team.map(a => `<th><button type="button" class="nm" data-open="${esc(a.name)}">${champLabel(a)}</button> ${rk(a)}</th>`).join('')}</tr></thead><tbody>
   ${threats.map(t => `<tr${gaps.includes(t) ? ' class="gap"' : ''}><th scope="row">${esc(t)}</th>${team.map(a => cell(covers(a, t))).join('')}</tr>`).join('')}</tbody></table></div>` : '<p class="note">Add champions above to see what they cover.</p>'}
   <p class="${gaps.length ? 'warn' : 'note'}">${gaps.length ? `Not fully covered: ${esc(gaps.join(', '))}.` : 'Every threat is covered by at least one champion.'}</p>
   ${gaps.length ? `<h3 style="margin-top:12px">Best picks to fill the gaps${mine ? ' from your roster' : ''}</h3><ol class="rank">${rankHtml(sugg, gaps)}</ol>` : ''}`;
@@ -823,7 +841,7 @@ $('#qs').addEventListener('change', quickOpen);
 const RAR = {'7': 1.5, '6': 1, '5': 0, '4': -1};
 function renderDef() {
   const list = Object.keys(R).map(findC).filter(Boolean).map(c => { const e = R[c.name]; return {c, e, s: (TIERV[c.def] ?? 0.3) + (RAR[e.r] ?? 0) + (+e.k || 1) * 0.25 + Math.min(200, +e.sig || 0) / 400}; }).sort((x, y) => y.s - x.s || x.c.name.localeCompare(y.c.name)).slice(0, 10);
-  $('#roDef').innerHTML = list.length ? list.map((x, i) => `<li><span class="no">${i + 1}</span><div><button type="button" class="nm" data-open="${esc(x.c.name)}">${esc(x.c.name)}</button> ${rk(x.c)}<br>${cls(x.c)}</div><span class="sc" title="Defense tier">${esc(x.c.def || '–')}</span><div class="why"><span class="tag">${x.c.def ? 'Defense tier ' + esc(x.c.def) : 'Not in the defense tier list'}</span>${x.e.sig ? `<span class="tag">Sig ${+x.e.sig}</span>` : ''}${(x.c.threats || []).filter(t => THREATS.includes(t)).map(t => `<span class="tag s">${esc(t)}</span>`).join('')}</div></li>`).join('') : '<div class="empty">Add champions to your roster to see your best defenders.</div>';
+  $('#roDef').innerHTML = list.length ? list.map((x, i) => `<li><span class="no">${i + 1}</span><div><button type="button" class="nm" data-open="${esc(x.c.name)}">${champLabel(x.c)}</button> ${rk(x.c)}<br>${cls(x.c)}</div><span class="sc" title="Defense tier">${esc(x.c.def || '–')}</span><div class="why"><span class="tag">${x.c.def ? 'Defense tier ' + esc(x.c.def) : 'Not in the defense tier list'}</span>${x.e.sig ? `<span class="tag">Sig ${+x.e.sig}</span>` : ''}${(x.c.threats || []).filter(t => THREATS.includes(t)).map(t => `<span class="tag s">${esc(t)}</span>`).join('')}</div></li>`).join('') : '<div class="empty">Add champions to your roster to see your best defenders.</div>';
 }
 
 /* shareable links */
@@ -850,7 +868,7 @@ function applyState(v, q) {
 
 /* tier list */
 const TIERS = ['S+','S','A','B','C','D','E'], CORDER = ['Cosmic','Tech','Mutant','Skill','Science','Mystic'];
-const chip = c => `<button type="button" class="pick" data-open="${esc(c.name)}" style="--c:var(${CLS[c.cls]})">${esc(c.name)}${own(c.name) ? ` <small>${esc(R[c.name].r)}★R${esc(R[c.name].k)}</small>` : ''}</button>`;
+const chip = c => `<button type="button" class="pick" data-open="${esc(c.name)}" style="--c:var(${CLS[c.cls]})">${champLabel(c)}${own(c.name) ? ` <small>${esc(R[c.name].r)}★R${esc(R[c.name].k)}</small>` : ''}</button>`;
 function renderTl() {
   const f = $('#tlKind').value, k = $('#tlClass').value, mine = $('#tlMine').checked;
   const pool = C.filter(c => c[f] && (!k || c.cls === k) && (!mine || own(c.name)));
@@ -949,7 +967,7 @@ function ruForm() {
   ruFill($('#ruTo'), from + 1 <= mx ? from + 1 : mx, mx, Math.min(Math.max(+$('#ruTo').value || from + 1, from + 1), mx));
 }
 function renderRu() {
-  $('#ruRows').innerHTML = RUP.length ? RUP.map((x, i) => { const c = findC(x.n); return `<tr><td><button type="button" class="nm" data-open="${esc(c.name)}">${esc(c.name)}</button></td><td class="c">${cls(c)}</td><td class="c">${esc(x.r)}★ R${x.f} → R${x.t}</td><td class="c"><button type="button" class="btn g sm" data-rurm="${i}" aria-label="Remove ${esc(c.name)}">✕</button></td></tr>`; }).join('') : '<tr><td colspan="4" class="note">Nothing planned yet. Add a champion above, or load your roster.</td></tr>';
+  $('#ruRows').innerHTML = RUP.length ? RUP.map((x, i) => { const c = findC(x.n); return `<tr><td><button type="button" class="nm" data-open="${esc(c.name)}">${champLabel(c)}</button></td><td class="c">${cls(c)}</td><td class="c">${esc(x.r)}★ R${x.f} → R${x.t}</td><td class="c"><button type="button" class="btn g sm" data-rurm="${i}" aria-label="Remove ${esc(c.name)}">✕</button></td></tr>`; }).join('') : '<tr><td colspan="4" class="note">Nothing planned yet. Add a champion above, or load your roster.</td></tr>';
   const tot = new Map();
   for (const x of RUP) for (const [n, t, kind] of ruCost(x.r, x.f, x.t, findC(x.n).cls)) { const key = kind + '|' + t; tot.set(key, (tot.get(key) || 0) + n); }
   const order = k => { const [kind, t] = k.split('|'); return (kind === 'Basic' ? 0 : kind === 'Alpha' ? 2 : 1) * 100 + (+t) + (kind !== 'Basic' && kind !== 'Alpha' ? CORDER.indexOf(kind) * 0.01 : 0); };
