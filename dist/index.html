@@ -185,13 +185,14 @@ footer p{margin:4px 0}
     <a href="#classes" data-v="classes">Class wheel</a>
     <a href="#compare" data-v="compare">Compare</a>
     <a href="#team" data-v="team">Team builder</a>
+    <a href="#synergies" data-v="synergies">Synergy finder</a>
     <a href="#rankup" data-v="rankup">Rank-up</a>
     <a href="#masteries" data-v="masteries">Masteries</a>
     <a href="#roster" data-v="roster">My roster</a>
     <a href="#about" data-v="about">About</a>
   </nav>
   <div class="mnav"><label for="navSel">Go to</label><select id="navSel">
-    <optgroup label="Look up"><option value="immunities">Immunities</option><option value="counters">Counter finder</option><option value="champions">All champions</option><option value="tiers">Tier list</option><option value="releases">Releases</option><option value="classes">Class wheel</option><option value="compare">Compare</option></optgroup>
+    <optgroup label="Look up"><option value="immunities">Immunities</option><option value="counters">Counter finder</option><option value="champions">All champions</option><option value="tiers">Tier list</option><option value="releases">Releases</option><option value="classes">Class wheel</option><option value="compare">Compare</option><option value="synergies">Synergy finder</option></optgroup>
     <optgroup label="Alliance War"><option value="war">Alliance War nodes</option><option value="plan">War planner</option><option value="team">Team builder</option></optgroup>
     <optgroup label="Planning"><option value="rankup">Rank-up</option><option value="masteries">Masteries</option></optgroup>
     <optgroup label="Me"><option value="roster">My roster</option><option value="about">About and sources</option></optgroup>
@@ -413,6 +414,15 @@ footer p{margin:4px 0}
       <p style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn g" type="button" id="roCopy">Copy backup</button><button class="btn g" type="button" id="roLoad">Restore from box</button><span class="note" id="roMsg"></span></p>
     </details>
   </section>
+  <section class="view" id="v-synergies">
+    <div class="bar"><h2>Synergy finder</h2></div>
+    <div class="panel">
+      <label class="f" for="synChampion">Champion</label>
+      <input id="synChampion" type="text" list="champList" autocomplete="off" placeholder="Find a champion">
+      <label class="tog"><input type="checkbox" id="synMine"> Only my roster</label>
+      <div id="synResults" aria-live="polite"></div>
+    </div>
+  </section>
   <section class="view" id="v-about">
     <div class="bar"><h2>About and sources</h2></div>
     <p class="lede">A free fan-made helper for Marvel Contest of Champions. It is not made by or affiliated with Kabam or Marvel. Data is gathered by hand from the sources below, so it can lag behind the game or contain mistakes.</p>
@@ -474,13 +484,14 @@ const classOpts = '<option value="">All classes</option>' + Object.keys(CLS).map
 $('#imClass').innerHTML = classOpts; $('#chClass').innerHTML = classOpts;
 
 /* routing */
-const VIEWS = ['immunities','counters','war','plan','champions','tiers','releases','classes','compare','team','rankup','masteries','roster','about'];
+const VIEWS = ['immunities','counters','war','plan','champions','tiers','releases','classes','compare','team','synergies','rankup','masteries','roster','about'];
 function route() {
   const [h, q] = location.hash.slice(1).split('?');
   const v = VIEWS.includes(h) ? h : 'immunities';
   if (q) applyState(v, q);
   VIEWS.forEach(x => $('#v-' + x).classList.toggle('on', x === v));
   if ($('#navSel')) $('#navSel').value = v;
+  if (v === 'synergies') renderSynergies();
   document.querySelectorAll('nav a').forEach(a => a.toggleAttribute('aria-current', a.dataset.v === v) || a.dataset.v === v && a.setAttribute('aria-current','page'));
 }
 window.addEventListener('hashchange', route);
@@ -492,8 +503,51 @@ function renderChips() {
   const order = [...TOP_IMMS, ...IMMS.filter(i => !TOP_IMMS.includes(i))];
   $('#imChips').innerHTML = order.map(i => `<button type="button" class="chip" data-imm="${esc(i)}" aria-pressed="${imSel.has(i)}">${esc(i)}<span class="n">${C.filter(c => c.imm[i]).length}</span></button>`).join('');
 }
+function synergyLink(c, label, title, classes = 'tag s') {
+  return `<a class="${classes}" href="#synergies?champion=${encodeURIComponent(c.name)}" data-synergy="${esc(c.name)}" title="${esc(title)}">${esc(label)}</a>`;
+}
+
+function availableSynergies(name, mine) {
+  return (D.extra?.synergies || []).flatMap(entry => {
+    if (entry.champ !== name && !entry.partners.includes(name)) return [];
+    const groups = entry.partnerGroups.filter(group => {
+      if (entry.champ !== name && !group.includes(name)) return false;
+      return !mine || (own(entry.champ) && group.every(own));
+    });
+    return groups.length ? [{...entry, partnerGroups: groups}] : [];
+  });
+}
+
+function renderSynergies() {
+  const champ = findC($('#synChampion').value);
+  if (!champ) {
+    $('#synResults').innerHTML = '<p class="note">Pick a champion to see their synergies.</p>';
+    return;
+  }
+  const mine = $('#synMine').checked;
+  const rows = availableSynergies(champ.name, mine);
+  const immunities = Object.entries(champ.imm).filter(([, value]) => typeof value === 'string' && (!mine || (own(champ.name) && value.split(',').every(name => own(findC(name)?.name || name.trim())))));
+  const immunityList = immunities.length
+    ? `<h3>Synergy immunities</h3><ul>${immunities.map(([effect, requirement]) => `<li>${esc(effect)} immunity with ${esc(requirement)}</li>`).join('')}</ul>`
+    : '';
+  const effectList = rows.length
+    ? `<h3>Synergy effects</h3><ul>${rows.map(entry => `<li><strong>${esc(entry.champ)} + ${esc(entry.partnerGroups.map(group => group.join(' + ')).join(' or '))}</strong><br>${esc(entry.effect)}</li>`).join('')}</ul>`
+    : `<p class="note">${mine ? 'No listed synergy effects can be run with your roster.' : 'No synergy effects are listed for this champion yet.'}</p>`;
+  $('#synResults').innerHTML = effectList + immunityList;
+}
+
+for (const event of ['change', 'input']) {
+  $('#synChampion').addEventListener(event, renderSynergies);
+}
+$('#synMine').addEventListener('change', renderSynergies);
+
 function immTags(c, sel) {
-  return Object.entries(c.imm).sort((a, b) => sel.has(b[0]) - sel.has(a[0])).map(([k, v]) => `<span class="tag ${sel.has(k) ? 'm' : ''} ${v === true ? '' : 's'}" title="${v === true ? '' : 'Needs synergy with ' + esc(v)}">${esc(k)}</span>`).join('');
+  return Object.entries(c.imm).sort((a, b) => sel.has(b[0]) - sel.has(a[0])).map(([k, v]) => {
+    const classes = `tag${sel.has(k) ? ' m' : ''}`;
+    return v === true
+      ? `<span class="${classes}">${esc(k)}</span>`
+      : synergyLink(c, k, 'Needs synergy with ' + v, classes + ' s');
+  }).join('');
 }
 const PORTRAIT_CDN = 'https://static.wikia.nocookie.net/marvel-contestofchampions/images/';
 document.addEventListener('load', event => {
@@ -754,6 +808,15 @@ function openChamp(name) {
   $('#dlgBody').scrollTop = 0;
 }
 document.addEventListener('click', e => {
+  const synergy = e.target.closest('[data-synergy]');
+  if (synergy) {
+    e.preventDefault();
+    $('#synChampion').value = synergy.dataset.synergy;
+    if ($('#dlg').open) $('#dlg').close();
+    location.hash = 'synergies';
+    renderSynergies();
+    return;
+  }
   const s = e.target.closest('[data-star]');
   if (s) { e.stopPropagation(); const n = s.dataset.star; toggleOwn(n); document.querySelectorAll(`[data-star="${CSS.escape(n)}"]`).forEach(x => x.setAttribute('aria-pressed', own(n))); if ($('#imMine').checked) renderIm(); if ($('#chMine').checked) renderCh(); renderRo(); return; }
   const o = e.target.closest('[data-open]');
@@ -912,6 +975,7 @@ $('#cmpShare').addEventListener('click', () => share('compare', {a: $('#cmpA').v
 $('#tbShare').addEventListener('click', () => share('team', {m: TEAM.join(','), p: $('#tbTarget').value, t: $('#tbTarget').value ? '' : [...document.querySelectorAll('#tbThreats input:checked')].map(i => i.value).join(',')}, '#tbShareMsg'));
 function applyState(v, q) {
   const p = new URLSearchParams(q), list = k => (p.get(k) || '').split(',').map(s => s.trim()).filter(Boolean);
+  if (v === 'synergies' && p.has('champion')) $('#synChampion').value = findC(p.get('champion'))?.name || '';
   if (v === 'counters') { setDefender(p.get('d') || ''); if (p.has('t')) { const t = list('t'); document.querySelectorAll('#ctThreats input').forEach(i => i.checked = t.includes(i.value)); renderCt(); } }
   if (v === 'compare') { if (p.has('a')) $('#cmpA').value = p.get('a'); if (p.has('b')) $('#cmpB').value = p.get('b'); renderCmp(); }
   if (v === 'team') {
