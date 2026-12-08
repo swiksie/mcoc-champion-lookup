@@ -367,6 +367,7 @@ footer p{margin:4px 0}
     <div class="cw two">
       <div class="scroll"><table><thead><tr><th>Champion</th><th>Class</th><th>Rank up</th><th></th></tr></thead><tbody id="ruRows"></tbody></table></div>
       <div id="ruTot"></div>
+    <div id="ruResources"></div>
     </div>
     <h2 style="margin-top:28px">Prestige</h2>
     <p class="lede">Prestige is the average of your five highest champion ratings, and it sets how hard Alliance Quest and War maps are. Values below are for 7★ Rank 5 from the MCOC Guide Blog list (Nov 2026), which only covers the top 30 champions. Values between sig levels are estimated in a straight line.</p>
@@ -1128,7 +1129,38 @@ function ruForm() {
   ruFill($('#ruFrom'), 1, Math.max(1, mx - 1), from);
   ruFill($('#ruTo'), from + 1 <= mx ? from + 1 : mx, mx, Math.min(Math.max(+$('#ruTo').value || from + 1, from + 1), mx));
 }
+function rankResourceTotals(plan, costs) {
+  const resources = [0, 1, 2].map(() => ({total: 0, known: 0}));
+  let steps = 0;
+  for (const row of plan) {
+    for (let rank = Number(row.f); rank < Number(row.t); rank++) {
+      steps++;
+      const values = costs[row.r]?.[rank];
+      resources.forEach((resource, i) => {
+        if (Number.isFinite(values?.[i])) {
+          resource.total += values[i];
+          resource.known++;
+        }
+      });
+    }
+  }
+  return {steps, resources};
+}
+
+function renderRankResources(plan) {
+  const {steps, resources} = rankResourceTotals(plan, D.extra?.rankupCosts || {});
+  const box = $('#ruResources');
+  if (!steps) { box.innerHTML = ''; return; }
+  const names = ['ISO-8 points to level', 'Gold fees to rank up', 'Gold to level with matching-class ISO'];
+  const rows = resources.map(({total, known}, i) => {
+    const display = known ? total.toLocaleString() + (known < steps ? ' known (' + (steps - known) + ' missing)' : '') : 'Unavailable';
+    return `<tr><th scope="row">${names[i]}</th><td class="c">${display}</td></tr>`;
+  });
+  box.innerHTML = '<h3>Gold and ISO-8</h3><p class="note">Historical estimates assume level 1 at each starting rank. If your champion is already leveled, you’ll need less ISO and level-up gold. Missing steps are excluded from the totals.</p><table class="cmp"><tbody>' + rows.join('') + '</tbody></table>';
+}
+
 function renderRu() {
+  renderRankResources(RUP);
   $('#ruRows').innerHTML = RUP.length ? RUP.map((x, i) => { const c = findC(x.n); return `<tr><td><button type="button" class="nm" data-open="${esc(c.name)}">${champLabel(c)}</button></td><td class="c">${cls(c)}</td><td class="c">${esc(x.r)}★ R${x.f} → R${x.t}</td><td class="c"><button type="button" class="btn g sm" data-rurm="${i}" aria-label="Remove ${esc(c.name)}">✕</button></td></tr>`; }).join('') : '<tr><td colspan="4" class="note">Nothing planned yet. Add a champion above, or load your roster.</td></tr>';
   const tot = new Map();
   for (const x of RUP) for (const [n, t, kind] of ruCost(x.r, x.f, x.t, findC(x.n).cls)) { const key = kind + '|' + t; tot.set(key, (tot.get(key) || 0) + n); }
