@@ -1,0 +1,3308 @@
+{
+ "season": 71,
+ "defenseTactic": "Genesis 2026",
+ "attackTactic": "Coda 2026",
+ "preSeasonStart": "2026-11-04",
+ "seasonStart": "2026-11-18",
+ "source": "https://playcontestofchampions.com/news/alliance-war-season-71/",
+ "checked": "2026-12-08",
+ "defenseTacticChampions": [
+  "Sersi",
+  "Vision (Aarkus)",
+  "Gorr",
+  "Captain Marvel",
+  "Super-Skrull",
+  "Gwenom",
+  "Hyperion",
+  "Terrax",
+  "Galan",
+  "Imperiosa",
+  "Silver Surfer",
+  "Onslaught",
+  "Professor X",
+  "Jean Grey",
+  "Magneto (House of X)",
+  "Bishop",
+  "Colossus (Age of Apocalypse)",
+  "Beast",
+  "Colossus",
+  "Domino",
+  "Iceman",
+  "Storm",
+  "Cyclops (Blue Team)"
+ ],
+ "attackTacticChampions": [
+  "Doctor Doom",
+  "Ghost Rider (Robbie Reyes)",
+  "Kushala",
+  "Purgatory",
+  "Magik",
+  "Agatha Harkness",
+  "Scarlet Witch",
+  "Diablo",
+  "Dragon Man",
+  "Mephisto",
+  "White Tiger",
+  "Wong",
+  "Iron Man (Infamous)",
+  "Star-Lord (Kitty Pryde)",
+  "Jack O'Lantern",
+  "Omega Sentinel",
+  "Shuri",
+  "Peni Parker",
+  "Mysterio",
+  "Lady Deathstrike",
+  "Iron Man (Infinity War)",
+  "Iron Man",
+  "The Maker",
+  "Sentinel"
+ ],
+ "nodes": [
+  {
+   "map": "easy",
+   "node": 1,
+   "section": "Path 1",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Life Transfer"
+   ],
+   "defenders": [
+    "Namor",
+    "Phoenix",
+    "War Machine"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 7,
+   "section": "Path 1",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Enhanced Abilities"
+   ],
+   "defenders": [
+    "Cable",
+    "Ultron",
+    "Anti-Venom"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 13,
+   "section": "Path 1",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Life Transfer"
+   ],
+   "defenders": [
+    "Sabretooth",
+    "Nebula",
+    "Angela"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 19,
+   "section": "Path 1",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Recovery 50"
+   ],
+   "defenders": [
+    "Scarlet Witch (Classic)",
+    "Toad",
+    "King Groot"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 25,
+   "section": "Path 1",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Indomitable"
+   ],
+   "defenders": [
+    "Black Widow (Claire Voyant)",
+    "Kushala",
+    "Mangog"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 31,
+   "section": "Path 1",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Recovery 50"
+   ],
+   "defenders": [
+    "Loki",
+    "Wong",
+    "Symbiote Supreme"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 2,
+   "section": "Path 2",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Physical Resistance 20"
+   ],
+   "defenders": [
+    "Sasquatch",
+    "Man-Thing",
+    "Sorcerer Supreme"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 8,
+   "section": "Path 2",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Energy Resistance 10"
+   ],
+   "defenders": [
+    "The Destroyer",
+    "America Chavez",
+    "Tigra"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 14,
+   "section": "Path 2",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Armor 20"
+   ],
+   "defenders": [
+    "Warlock",
+    "Guardian",
+    "Iron Man (Infamous)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 20,
+   "section": "Path 2",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Breakthrough"
+   ],
+   "defenders": [
+    "Punisher 2099",
+    "Ironheart",
+    "Howard the Duck"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 26,
+   "section": "Path 2",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Energy Resistance 20"
+   ],
+   "defenders": [
+    "Bastion",
+    "Silver Centurion",
+    "Psycho-Man"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 29,
+   "section": "Path 2",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Breakthrough"
+   ],
+   "defenders": [
+    "Green Goblin",
+    "Hulkbuster",
+    "Iron Man"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 3,
+   "section": "Path 3",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Cornered 1"
+   ],
+   "defenders": [
+    "Ant-Man",
+    "She-Hulk (Deathless)",
+    "Abomination"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 9,
+   "section": "Path 3",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Sadist 1"
+   ],
+   "defenders": [
+    "Hulk (Ragnarok)",
+    "Spider-Man (Miles Morales)",
+    "Yellowjacket"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 15,
+   "section": "Path 3",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Tranquility 2"
+   ],
+   "defenders": [
+    "Spider-Man (Classic)",
+    "Mister Fantastic",
+    "Spider-Gwen"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 21,
+   "section": "Path 3",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Cornered 2"
+   ],
+   "defenders": [
+    "Invisible Woman",
+    "Joe Fixit",
+    "Hulk (Immortal)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 27,
+   "section": "Path 3",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Sadist 2"
+   ],
+   "defenders": [
+    "Wasp",
+    "Doctor Octopus",
+    "Dragon Man"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 30,
+   "section": "Path 3",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Redoubled Determination 1"
+   ],
+   "defenders": [
+    "Rintrah",
+    "Void",
+    "Galan"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 4,
+   "section": "Path 4",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Enhanced Energy Attacks"
+   ],
+   "defenders": [
+    "Unstoppable Colossus",
+    "Silver Sable",
+    "Spider-Man (Stark Enhanced)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 10,
+   "section": "Path 4",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Enhanced Critical Buffs"
+   ],
+   "defenders": [
+    "Jabari Panther",
+    "Ikaris",
+    "Nimrod"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 16,
+   "section": "Path 4",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Enhanced Fury"
+   ],
+   "defenders": [
+    "Silver Samurai",
+    "Dazzler",
+    "Dani Moonstar"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 22,
+   "section": "Path 4",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Enhanced Special 1"
+   ],
+   "defenders": [
+    "Sauron",
+    "Deadpool (X-Force)",
+    "Cyclops (Blue Team)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 28,
+   "section": "Path 4",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Opportunist 2"
+   ],
+   "defenders": [
+    "Storm",
+    "Stryfe",
+    "Professor X"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 34,
+   "section": "Path 4",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Aggression: Fury"
+   ],
+   "defenders": [
+    "Nightcrawler",
+    "Jubilee",
+    "Magneto (House of X)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 5,
+   "section": "Path 5",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Energized 1"
+   ],
+   "defenders": [
+    "Agent Venom",
+    "Night Thrasher",
+    "Elsa Bloodstone"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 11,
+   "section": "Path 5",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Plagued Mind 1"
+   ],
+   "defenders": [
+    "Kate Bishop",
+    "Mantis",
+    "Mr. Knight"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 17,
+   "section": "Path 5",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Kinetic Reactor"
+   ],
+   "defenders": [
+    "Masacre",
+    "Valkyrie",
+    "Moondragon"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 23,
+   "section": "Path 5",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Special 2 Bias"
+   ],
+   "defenders": [
+    "Daredevil (Hell's Kitchen)",
+    "Mole Man",
+    "Black Cat"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 29,
+   "section": "Path 5",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Improved Power Gain 1"
+   ],
+   "defenders": [
+    "King Groot (Deathless)",
+    "Venom the Duck",
+    "Thanos"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 35,
+   "section": "Path 5",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Kinetic Transference 1"
+   ],
+   "defenders": [
+    "Venom",
+    "Hela",
+    "Odin"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 6,
+   "section": "Path 6",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Poison Immunity"
+   ],
+   "defenders": [
+    "Silver Surfer",
+    "Beta Ray Bill",
+    "Vox"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 12,
+   "section": "Path 6",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Armor Break Immunity"
+   ],
+   "defenders": [
+    "Captain Marvel",
+    "Hyperion",
+    "Red Goblin"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 18,
+   "section": "Path 6",
+   "championBoost": 75,
+   "healthBoost": 25,
+   "buffs": [
+    "Bleed Immunity"
+   ],
+   "defenders": [
+    "Guillotine",
+    "Guillotine (Deathless)",
+    "Morningstar"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 24,
+   "section": "Path 6",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Limited Immunity 1"
+   ],
+   "defenders": [
+    "Silk",
+    "Spider-Man (Classic)",
+    "Spider-Man 2099"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 30,
+   "section": "Path 6",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Force of Will"
+   ],
+   "defenders": [
+    "Archangel",
+    "Omega Red",
+    "Psylocke"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 36,
+   "section": "Path 6",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Mighty-Charge 1"
+   ],
+   "defenders": [
+    "Cull Obsidian",
+    "Corvus Glaive",
+    "Proxima Midnight"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 37,
+   "section": "Mini boss 1",
+   "championBoost": 100,
+   "healthBoost": 100,
+   "buffs": [
+    "Cornered 2",
+    "Enhanced Special 1"
+   ],
+   "defenders": [
+    "Kraven",
+    "Spider-Man (Supreme)",
+    "Cassandra Nova"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 38,
+   "section": "Mini boss 1",
+   "championBoost": 100,
+   "healthBoost": 100,
+   "buffs": [
+    "Kinetic Reactor",
+    "Opportunist 2"
+   ],
+   "defenders": [
+    "Thor (Ragnarok)",
+    "M.O.D.O.K.",
+    "Mordo"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 39,
+   "section": "Mini boss 1",
+   "championBoost": 100,
+   "healthBoost": 100,
+   "buffs": [
+    "Plagued Mind 1",
+    "Bleed Immunity"
+   ],
+   "defenders": [
+    "Nova",
+    "Cosmic Ghost Rider",
+    "Spider-Man (Symbiote)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 40,
+   "section": "Mini boss 2",
+   "championBoost": 100,
+   "healthBoost": 100,
+   "buffs": [
+    "Life Transfer",
+    "Armor 20"
+   ],
+   "defenders": [
+    "Wave",
+    "Hobgoblin (Phil Urich)",
+    "Ghost Rider"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 41,
+   "section": "Mini boss 2",
+   "championBoost": 100,
+   "healthBoost": 100,
+   "buffs": [
+    "Recovery 50",
+    "Physical Resistance 20"
+   ],
+   "defenders": [
+    "The Hood",
+    "Spot",
+    "Shuri"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 42,
+   "section": "Mini boss 2",
+   "championBoost": 100,
+   "healthBoost": 100,
+   "buffs": [
+    "Kinetic Transference 1",
+    "Limited Immunity 1"
+   ],
+   "defenders": [
+    "Storm (Pyramid X)",
+    "Doctor Bong",
+    "Spider-Punk"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 43,
+   "section": "Mini boss 3",
+   "championBoost": 100,
+   "healthBoost": 100,
+   "buffs": [
+    "Bleed Immunity",
+    "Empowered Immunity"
+   ],
+   "defenders": [
+    "The Leader",
+    "The Overseer",
+    "Mister Negative"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 44,
+   "section": "Mini boss 3",
+   "championBoost": 100,
+   "healthBoost": 100,
+   "buffs": [
+    "Immunity (All)"
+   ],
+   "defenders": [
+    "Captain America (Sam Wilson)",
+    "Viv Vision",
+    "Omega Sentinel"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 45,
+   "section": "Mini boss 3",
+   "championBoost": 100,
+   "healthBoost": 100,
+   "buffs": [
+    "Poison Immunity",
+    "Empowered Immunity"
+   ],
+   "defenders": [
+    "M'Baku",
+    "Taskmaster",
+    "Black Widow (Deadly Origin)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 46,
+   "section": "Final boss side 1",
+   "championBoost": 100,
+   "healthBoost": 150,
+   "buffs": [
+    "Redoubled Determination 2"
+   ],
+   "defenders": [
+    "White Tiger",
+    "Werewolf By Night",
+    "Purgatory"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 48,
+   "section": "Final boss side 1",
+   "championBoost": 100,
+   "healthBoost": 150,
+   "buffs": [
+    "Enhanced Special 2",
+    "Power Focus 2"
+   ],
+   "defenders": [
+    "Lizard",
+    "Franken-Castle",
+    "Phyla-Vell"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 47,
+   "section": "Final boss side 2",
+   "championBoost": 100,
+   "healthBoost": 150,
+   "buffs": [
+    "Electric Fluctuations 2",
+    "Enhanced Special 2"
+   ],
+   "defenders": [
+    "Scream",
+    "Hercules",
+    "Gladiator"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 49,
+   "section": "Final boss side 2",
+   "championBoost": 100,
+   "healthBoost": 150,
+   "buffs": [
+    "Enhanced Special 1",
+    "Power Focus 1"
+   ],
+   "defenders": [
+    "Shatterstar",
+    "Blue Marvel",
+    "Madelyne Pryor"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "easy",
+   "node": 50,
+   "section": "Final boss",
+   "championBoost": 100,
+   "healthBoost": 300,
+   "buffs": [
+    "Healthy Disposition",
+    "Physical Resistance 20"
+   ],
+   "defenders": [
+    "Doctor Doom"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 1,
+   "section": "Path 1",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Personal Space (Healing)",
+    "Always Forward"
+   ],
+   "defenders": [
+    "Namor",
+    "Phoenix",
+    "War Machine"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 10,
+   "section": "Path 1",
+   "championBoost": 100,
+   "healthBoost": 75,
+   "buffs": [
+    "Masochism Over Time 1",
+    "Indomitable"
+   ],
+   "defenders": [
+    "Cable",
+    "Ultron",
+    "Anti-Venom"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 19,
+   "section": "Path 1",
+   "championBoost": 125,
+   "healthBoost": 75,
+   "buffs": [
+    "High Energy Diet 1",
+    "Indomitable"
+   ],
+   "defenders": [
+    "Sabretooth",
+    "Nebula",
+    "Angela"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 28,
+   "section": "Path 1",
+   "championBoost": 125,
+   "healthBoost": 100,
+   "buffs": [
+    "Buffet Over Time 1",
+    "Indomitable"
+   ],
+   "defenders": [
+    "Scarlet Witch (Classic)",
+    "Toad",
+    "King Groot"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 2,
+   "section": "Path 2",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Combat Déjà vu – Placebo 1",
+    "Prey on the Feeble 1"
+   ],
+   "defenders": [
+    "Black Widow (Claire Voyant)",
+    "Kushala",
+    "Mangog"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 11,
+   "section": "Path 2",
+   "championBoost": 100,
+   "healthBoost": 75,
+   "buffs": [
+    "Strike Counter – Amplify"
+   ],
+   "defenders": [
+    "Loki",
+    "Wong",
+    "Symbiote Supreme"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 20,
+   "section": "Path 2",
+   "championBoost": 125,
+   "healthBoost": 75,
+   "buffs": [
+    "Strike Counter – Vitality",
+    "Never Back Down 1",
+    "Always Forward"
+   ],
+   "defenders": [
+    "Sasquatch",
+    "Man-Thing",
+    "Sorcerer Supreme"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 29,
+   "section": "Path 2",
+   "championBoost": 125,
+   "healthBoost": 100,
+   "buffs": [
+    "Personal Space (Placebo)",
+    "Prey on the Weak 2",
+    "Limber 10"
+   ],
+   "defenders": [
+    "The Destroyer",
+    "America Chavez",
+    "Tigra"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 3,
+   "section": "Path 3",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Sloped Armor 1",
+    "Chitinous Thorns"
+   ],
+   "defenders": [
+    "Warlock",
+    "Guardian",
+    "Iron Man (Infamous)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 12,
+   "section": "Path 3",
+   "championBoost": 100,
+   "healthBoost": 75,
+   "buffs": [
+    "Strike Counter – Combat Power Rate"
+   ],
+   "defenders": [
+    "Punisher 2099",
+    "Ironheart",
+    "Howard the Duck"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 21,
+   "section": "Path 3",
+   "championBoost": 125,
+   "healthBoost": 75,
+   "buffs": [
+    "Encroaching Stun 1",
+    "Reluctant Retaliation 1"
+   ],
+   "defenders": [
+    "Bastion",
+    "Silver Centurion",
+    "Psycho-Man"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 30,
+   "section": "Path 3",
+   "championBoost": 125,
+   "healthBoost": 100,
+   "buffs": [
+    "Combat Déjà vu – Disintegration"
+   ],
+   "defenders": [
+    "Green Goblin",
+    "Hulkbuster",
+    "Iron Man"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 4,
+   "section": "Path 4",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Steady Buildup – Reverse Controls"
+   ],
+   "defenders": [
+    "Ant-Man",
+    "She-Hulk (Deathless)",
+    "Abomination"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 13,
+   "section": "Path 4",
+   "championBoost": 100,
+   "healthBoost": 75,
+   "buffs": [
+    "Steady Now (Severe Unsteady) 1"
+   ],
+   "defenders": [
+    "Hulk (Ragnarok)",
+    "Spider-Man (Miles Morales)",
+    "Yellowjacket"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 22,
+   "section": "Path 4",
+   "championBoost": 125,
+   "healthBoost": 75,
+   "buffs": [
+    "Steady Buildup – Fury",
+    "Special Burst Trauma (Severe) 1"
+   ],
+   "defenders": [
+    "Spider-Man (Classic)",
+    "Mister Fantastic",
+    "Spider-Gwen"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 31,
+   "section": "Path 4",
+   "championBoost": 125,
+   "healthBoost": 100,
+   "buffs": [
+    "Painful Retreat 1",
+    "Heal Block (Debuff)"
+   ],
+   "defenders": [
+    "Invisible Woman",
+    "Joe Fixit",
+    "Hulk (Immortal)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 5,
+   "section": "Path 5",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Ebb and Flow – Knockdown",
+    "Obstinate Charge 1",
+    "Bolster Energy 1"
+   ],
+   "defenders": [
+    "Wasp",
+    "Doctor Octopus",
+    "Dragon Man"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 14,
+   "section": "Path 5",
+   "championBoost": 100,
+   "healthBoost": 75,
+   "buffs": [
+    "Ebb and Flow – Knockdown"
+   ],
+   "defenders": [
+    "Rintrah",
+    "Void",
+    "Galan"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 23,
+   "section": "Path 5",
+   "championBoost": 125,
+   "healthBoost": 75,
+   "buffs": [
+    "Ebb and Flow – Intercept",
+    "Now You See Me 1"
+   ],
+   "defenders": [
+    "Unstoppable Colossus",
+    "Silver Sable",
+    "Spider-Man (Stark Enhanced)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 32,
+   "section": "Path 5",
+   "championBoost": 125,
+   "healthBoost": 100,
+   "buffs": [
+    "Ebb and Flow – Intercept",
+    "Mighty-Charge 1"
+   ],
+   "defenders": [
+    "Jabari Panther",
+    "Ikaris",
+    "Nimrod"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 6,
+   "section": "Path 6",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Arrogance 1",
+    "Power Thief – Power Efficiency"
+   ],
+   "defenders": [
+    "Silver Samurai",
+    "Dazzler",
+    "Dani Moonstar"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 15,
+   "section": "Path 6",
+   "championBoost": 100,
+   "healthBoost": 75,
+   "buffs": [
+    "Spinning Wheels (Exhaustion) 1",
+    "Dirty Work 1"
+   ],
+   "defenders": [
+    "Sauron",
+    "Deadpool (X-Force)",
+    "Cyclops (Blue Team)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 24,
+   "section": "Path 6",
+   "championBoost": 125,
+   "healthBoost": 75,
+   "buffs": [
+    "Daunting Doom 1",
+    "Critical Setup"
+   ],
+   "defenders": [
+    "Storm",
+    "Stryfe",
+    "Professor X"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 33,
+   "section": "Path 6",
+   "championBoost": 125,
+   "healthBoost": 100,
+   "buffs": [
+    "Combat Déjà vu – Prowess",
+    "Prowess Puncture 1"
+   ],
+   "defenders": [
+    "Nightcrawler",
+    "Jubilee",
+    "Magneto (House of X)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 7,
+   "section": "Path 7",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Second Wind (Damage Reflection) 1"
+   ],
+   "defenders": [
+    "Agent Venom",
+    "Night Thrasher",
+    "Elsa Bloodstone"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 16,
+   "section": "Path 7",
+   "championBoost": 100,
+   "healthBoost": 75,
+   "buffs": [
+    "Special Burst Tranquilize 1",
+    "Physical Resistance 20"
+   ],
+   "defenders": [
+    "Kate Bishop",
+    "Mantis",
+    "Mr. Knight"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 25,
+   "section": "Path 7",
+   "championBoost": 125,
+   "healthBoost": 75,
+   "buffs": [
+    "Thorns (Physical) 1"
+   ],
+   "defenders": [
+    "Masacre",
+    "Valkyrie",
+    "Moondragon"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 34,
+   "section": "Path 7",
+   "championBoost": 125,
+   "healthBoost": 100,
+   "buffs": [
+    "Second Wind (Unblockable) 1",
+    "Power Creep 1"
+   ],
+   "defenders": [
+    "Daredevil (Hell's Kitchen)",
+    "Mole Man",
+    "Black Cat"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 8,
+   "section": "Path 8",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Rage (Glance) 1"
+   ],
+   "defenders": [
+    "King Groot (Deathless)",
+    "Venom the Duck",
+    "Thanos"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 17,
+   "section": "Path 8",
+   "championBoost": 100,
+   "healthBoost": 75,
+   "buffs": [
+    "Energetic Exercise 1",
+    "Limber 10",
+    "Gifted (Ability Accuracy) 1"
+   ],
+   "defenders": [
+    "Venom",
+    "Hela",
+    "Odin"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 26,
+   "section": "Path 8",
+   "championBoost": 125,
+   "healthBoost": 75,
+   "buffs": [
+    "Combat Déjà vu – Intensify",
+    "Supercharge 1"
+   ],
+   "defenders": [
+    "Silver Surfer",
+    "Beta Ray Bill",
+    "Vox"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 35,
+   "section": "Path 8",
+   "championBoost": 125,
+   "healthBoost": 100,
+   "buffs": [
+    "Inevitable Power (Power Efficiency) 3",
+    "Make A Stand 1"
+   ],
+   "defenders": [
+    "Captain Marvel",
+    "Hyperion",
+    "Red Goblin"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 9,
+   "section": "Path 9",
+   "championBoost": 100,
+   "healthBoost": 50,
+   "buffs": [
+    "Biohazard",
+    "Blood in the Water 1"
+   ],
+   "defenders": [
+    "Guillotine",
+    "Guillotine (Deathless)",
+    "Morningstar"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 18,
+   "section": "Path 9",
+   "championBoost": 100,
+   "healthBoost": 75,
+   "buffs": [
+    "Biohazard",
+    "Power Focus 1"
+   ],
+   "defenders": [
+    "Silk",
+    "Spider-Man (Classic)",
+    "Spider-Man 2099"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 27,
+   "section": "Path 9",
+   "championBoost": 125,
+   "healthBoost": 75,
+   "buffs": [
+    "Hazard Shift – Shock and Bleed"
+   ],
+   "defenders": [
+    "Archangel",
+    "Omega Red",
+    "Psylocke"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 36,
+   "section": "Path 9",
+   "championBoost": 125,
+   "healthBoost": 100,
+   "buffs": [
+    "Hazard Shift – Shock and Bleed"
+   ],
+   "defenders": [
+    "Cull Obsidian",
+    "Corvus Glaive",
+    "Proxima Midnight"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 37,
+   "section": "Mini boss 1",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Root or Rooted"
+   ],
+   "defenders": [
+    "Kraven",
+    "Spider-Man (Supreme)",
+    "Cassandra Nova"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 38,
+   "section": "Mini boss 1",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Ebb and Flow – Knockdown",
+    "Right Back At It 1"
+   ],
+   "defenders": [
+    "Thor (Ragnarok)",
+    "M.O.D.O.K.",
+    "Mordo"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 39,
+   "section": "Mini boss 1",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Rich get Richer 1",
+    "Steady Perseverance 1"
+   ],
+   "defenders": [
+    "Nova",
+    "Cosmic Ghost Rider",
+    "Spider-Man (Symbiote)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 40,
+   "section": "Mini boss 2",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Mix Master"
+   ],
+   "defenders": [
+    "Wave",
+    "Hobgoblin (Phil Urich)",
+    "Ghost Rider"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 41,
+   "section": "Mini boss 2",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Scared Stiff 1",
+    "Power Focus 2"
+   ],
+   "defenders": [
+    "The Hood",
+    "Spot",
+    "Shuri"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 42,
+   "section": "Mini boss 2",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Power Snack 1",
+    "One Too Many Hits 1"
+   ],
+   "defenders": [
+    "Storm (Pyramid X)",
+    "Doctor Bong",
+    "Spider-Punk"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 43,
+   "section": "Mini boss 3",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Hazard Shift – Incinerate, Shock",
+    "Empathic Lock 1"
+   ],
+   "defenders": [
+    "The Leader",
+    "The Overseer",
+    "Mister Negative"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 44,
+   "section": "Mini boss 3",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Hazard Shift – Incinerate, Poison",
+    "Limber 10"
+   ],
+   "defenders": [
+    "Captain America (Sam Wilson)",
+    "Viv Vision",
+    "Omega Sentinel"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 45,
+   "section": "Mini boss 3",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Hazard Shift – Shock and Bleed",
+    "Conflictor 1"
+   ],
+   "defenders": [
+    "M'Baku",
+    "Taskmaster",
+    "Black Widow (Deadly Origin)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 46,
+   "section": "Final boss side 1",
+   "championBoost": 100,
+   "healthBoost": 200,
+   "buffs": [
+    "Aspect of Evolution",
+    "Enhanced Special 2"
+   ],
+   "defenders": [
+    "White Tiger",
+    "Werewolf By Night",
+    "Purgatory"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 48,
+   "section": "Final boss side 1",
+   "championBoost": 100,
+   "healthBoost": 200,
+   "buffs": [
+    "Safeguard",
+    "Stunning Reflection (Bleed, Shock)"
+   ],
+   "defenders": [
+    "Lizard",
+    "Franken-Castle",
+    "Phyla-Vell"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 47,
+   "section": "Final boss side 2",
+   "championBoost": 100,
+   "healthBoost": 200,
+   "buffs": [
+    "Missing in Action 1",
+    "Fight or Flight"
+   ],
+   "defenders": [
+    "Scream",
+    "Hercules",
+    "Gladiator"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 49,
+   "section": "Final boss side 2",
+   "championBoost": 100,
+   "healthBoost": 200,
+   "buffs": [
+    "Polka Dot Power! (Passive)",
+    "Stunning Reflection (Poison, Incinerate)"
+   ],
+   "defenders": [
+    "Shatterstar",
+    "Blue Marvel",
+    "Madelyne Pryor"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "inter",
+   "node": 50,
+   "section": "Final boss",
+   "championBoost": 100,
+   "healthBoost": 500,
+   "buffs": [
+    "Healthy Disposition",
+    "Adaptive (Passive)"
+   ],
+   "defenders": [
+    "Doctor Doom"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 1,
+   "section": "Path 1",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Drip Feed 1",
+    "Resistance is Futile 1",
+    "Personal Space (Healing)",
+    "Always Forward"
+   ],
+   "defenders": [
+    "Hulk (Immortal)",
+    "Sasquatch",
+    "Sauron"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 1,
+   "section": "Path 1",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Drip Feed 2",
+    "Resistance is Futile 2",
+    "Personal Space (Healing)"
+   ],
+   "defenders": [
+    "Hulk (Immortal)",
+    "Sasquatch",
+    "Sauron"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 10,
+   "section": "Path 1",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Reinvigorated (Fury) 1",
+    "Masochism Over Time 2",
+    "Indomitable"
+   ],
+   "defenders": [
+    "Bishop",
+    "Sersi",
+    "Wiccan"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 10,
+   "section": "Path 1",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Reinvigorated (Fury) 2",
+    "Masochism Over Time 2",
+    "Indomitable"
+   ],
+   "defenders": [
+    "Bishop",
+    "Sersi",
+    "Wiccan"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 19,
+   "section": "Path 1",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "High Energy Diet 1",
+    "Indomitable"
+   ],
+   "defenders": [
+    "Anti-Venom",
+    "Sabretooth",
+    "Green Goblin"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 19,
+   "section": "Path 1",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Reinvigorated (Unblockable) 1",
+    "High Energy Diet 1",
+    "Indomitable"
+   ],
+   "defenders": [
+    "Anti-Venom",
+    "Sabretooth",
+    "Green Goblin"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 28,
+   "section": "Path 1",
+   "championBoost": 150,
+   "healthBoost": 125,
+   "buffs": [
+    "Reinvigorated (Unblockable) 1",
+    "Buffet Over Time 2",
+    "Indomitable"
+   ],
+   "defenders": [
+    "Lady Deathstrike",
+    "Wolverine (Weapon X)",
+    "Werewolf By Night"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 28,
+   "section": "Path 1",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Reinvigorated (Unblockable) 1",
+    "Buffet Over Time 2",
+    "Arc Overload 2.0",
+    "Indomitable"
+   ],
+   "defenders": [
+    "Lady Deathstrike",
+    "Wolverine (Weapon X)",
+    "Werewolf By Night"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 2,
+   "section": "Path 2",
+   "championBoost": 150,
+   "healthBoost": 50,
+   "buffs": [
+    "Combat Déjà vu – Placebo 2",
+    "Prey on the Feeble 1"
+   ],
+   "defenders": [
+    "Doctor Strange",
+    "Wong",
+    "Mordo"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 2,
+   "section": "Path 2",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Special Burst (Neutralize) (AVA) 1",
+    "Combat Déjà vu – Placebo 2",
+    "Prey on the Feeble 1"
+   ],
+   "defenders": [
+    "Doctor Strange",
+    "Wong",
+    "Mordo"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 11,
+   "section": "Path 2",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Strike Counter – Amplify",
+    "Encroaching Root 1"
+   ],
+   "defenders": [
+    "Hyperion",
+    "Thor (Ragnarok)",
+    "Havok"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 11,
+   "section": "Path 2",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Strike Counter – Amplify",
+    "Encroaching Root 2"
+   ],
+   "defenders": [
+    "Hyperion",
+    "Thor (Ragnarok)",
+    "Havok"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 20,
+   "section": "Path 2",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Strike Counter – Vitality",
+    "Never Back Down 1",
+    "Use it, or Lose It 1"
+   ],
+   "defenders": [
+    "Man-Thing",
+    "Absorbing Man",
+    "Mephisto"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 20,
+   "section": "Path 2",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Strike Counter – Vitality",
+    "Never Back Down 2",
+    "Use it, or Lose It 1",
+    "Always Forward"
+   ],
+   "defenders": [
+    "Man-Thing",
+    "Absorbing Man",
+    "Mephisto"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 29,
+   "section": "Path 2",
+   "championBoost": 150,
+   "healthBoost": 125,
+   "buffs": [
+    "Personal Space (Placebo)",
+    "Prey on the Weak 3",
+    "Limber 10",
+    "Subterfuge – Special"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 29,
+   "section": "Path 2",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Combat Déjà vu – Disintegration",
+    "Personal Space (Placebo)",
+    "Prey on the Weak 4",
+    "Limber 20",
+    "E.M.P. Modification"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 3,
+   "section": "Path 3",
+   "championBoost": 150,
+   "healthBoost": 50,
+   "buffs": [
+    "Sloped Armor 2",
+    "Chitinous Thorns"
+   ],
+   "defenders": [
+    "Captain America (Sam Wilson)",
+    "Ant-Man (Future)",
+    "Red Skull"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 3,
+   "section": "Path 3",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Sloped Armor 2",
+    "Chitinous Thorns",
+    "Enhanced Bleed (40)"
+   ],
+   "defenders": [
+    "Captain America (Sam Wilson)",
+    "Ant-Man (Future)",
+    "Red Skull"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 12,
+   "section": "Path 3",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Strike Counter – Combat Power Rate",
+    "Sixth Sense 1"
+   ],
+   "defenders": [
+    "Dust",
+    "Korg",
+    "Knull"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 12,
+   "section": "Path 3",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Strike Counter – Combat Power Rate",
+    "Sixth Sense 2"
+   ],
+   "defenders": [
+    "Dust",
+    "Korg",
+    "Knull"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 21,
+   "section": "Path 3",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Encroaching Stun 2",
+    "Reluctant Retaliation 2",
+    "Overwhelming Odds 1"
+   ],
+   "defenders": [
+    "Iron Man",
+    "Viv Vision",
+    "Omega Sentinel"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 21,
+   "section": "Path 3",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Encroaching Stun 3",
+    "Reluctant Retaliation 2",
+    "Overwhelming Odds 2"
+   ],
+   "defenders": [
+    "Iron Man",
+    "Viv Vision",
+    "Omega Sentinel"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 30,
+   "section": "Path 3",
+   "championBoost": 150,
+   "healthBoost": 125,
+   "buffs": [
+    "Combat Déjà vu – Disintegration",
+    "Safeguard"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 30,
+   "section": "Path 3",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Combat Déjà vu – Disintegration",
+    "Cold Turkey 2",
+    "Safeguard"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 4,
+   "section": "Path 4",
+   "championBoost": 150,
+   "healthBoost": 50,
+   "buffs": [
+    "Steady Buildup – Reverse Controls",
+    "Calcify 1"
+   ],
+   "defenders": [
+    "The Leader",
+    "Abomination (Immortal)",
+    "Quicksilver"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 4,
+   "section": "Path 4",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Steady Buildup – Reverse Controls",
+    "Calcify 2"
+   ],
+   "defenders": [
+    "The Leader",
+    "Abomination (Immortal)",
+    "Quicksilver"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 13,
+   "section": "Path 4",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Steady Now (Severe Unsteady) 2"
+   ],
+   "defenders": [
+    "Gentle",
+    "Arcade",
+    "Spiral"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 13,
+   "section": "Path 4",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Steady Now (Severe Unsteady) 2",
+    "Intercept (Suppression) 1"
+   ],
+   "defenders": [
+    "Gentle",
+    "Arcade",
+    "Spiral"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 22,
+   "section": "Path 4",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Steady Buildup – Fury",
+    "Special Burst Trauma (Severe) 1",
+    "Daunting Taunting 1"
+   ],
+   "defenders": [
+    "Joe Fixit",
+    "Count Nefaria",
+    "Mister Fantastic"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 22,
+   "section": "Path 4",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Steady Buildup – Fury",
+    "Special Burst Trauma (Severe) 1",
+    "Daunting Taunting 1"
+   ],
+   "defenders": [
+    "Joe Fixit",
+    "Count Nefaria",
+    "Mister Fantastic"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 31,
+   "section": "Path 4",
+   "championBoost": 150,
+   "healthBoost": 125,
+   "buffs": [
+    "Painful Retreat 2",
+    "Heal Block (Debuff)"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 31,
+   "section": "Path 4",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Steady Buildup – Unblockable",
+    "Painful Retreat 2",
+    "Heal Block (Debuff)"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 5,
+   "section": "Path 5",
+   "championBoost": 150,
+   "healthBoost": 50,
+   "buffs": [
+    "Ebb and Flow – Knockdown",
+    "Obstinate Charge 1",
+    "Bolster Energy 2"
+   ],
+   "defenders": [
+    "Iron Man (Infinity War)",
+    "Hit-Monkey",
+    "Hercules"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 5,
+   "section": "Path 5",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Ebb and Flow – Knockdown",
+    "Obstinate Charge 2",
+    "Bolster Energy 2"
+   ],
+   "defenders": [
+    "Iron Man (Infinity War)",
+    "Hit-Monkey",
+    "Hercules"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 14,
+   "section": "Path 5",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Ebb and Flow – Knockdown",
+    "Aggression (Precision)"
+   ],
+   "defenders": [
+    "Darkhawk",
+    "Professor X",
+    "Nick Fury"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 14,
+   "section": "Path 5",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Ebb and Flow – Knockdown",
+    "Aggression (Precision)",
+    "Heavy-Hitter"
+   ],
+   "defenders": [
+    "Darkhawk",
+    "Professor X",
+    "Nick Fury"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 23,
+   "section": "Path 5",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Ebb and Flow – Intercept",
+    "Now You See Me 2"
+   ],
+   "defenders": [
+    "Black Cat",
+    "Spider-Punk",
+    "Dazzler"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 23,
+   "section": "Path 5",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Ebb and Flow – Intercept",
+    "Now You See Me 2"
+   ],
+   "defenders": [
+    "Black Cat",
+    "Spider-Punk",
+    "Dazzler"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 32,
+   "section": "Path 5",
+   "championBoost": 150,
+   "healthBoost": 125,
+   "buffs": [
+    "Ebb and Flow – Intercept",
+    "Mighty-Charge 1"
+   ],
+   "defenders": [
+    "Killmonger",
+    "Nova",
+    "Agatha Harkness"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 32,
+   "section": "Path 5",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Ebb and Flow – Intercept",
+    "Mighty-Charge 1"
+   ],
+   "defenders": [
+    "Killmonger",
+    "Nova",
+    "Agatha Harkness"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 6,
+   "section": "Path 6",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Arrogance 2",
+    "Power Thief – Power Efficiency"
+   ],
+   "defenders": [
+    "Mister Sinister",
+    "Sauron",
+    "Toad"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 6,
+   "section": "Path 6",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Arrogance 2",
+    "Power Thief – Power Efficiency"
+   ],
+   "defenders": [
+    "Mister Sinister",
+    "Sauron",
+    "Toad"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 15,
+   "section": "Path 6",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Spinning Wheels (Exhaustion) 2",
+    "Dirty Work 2"
+   ],
+   "defenders": [
+    "Baron Zemo",
+    "Gorr",
+    "Madelyne Pryor"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 15,
+   "section": "Path 6",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Spinning Wheels (Exhaustion) 2",
+    "Dirty Work 2",
+    "Phantom Pain 1"
+   ],
+   "defenders": [
+    "Baron Zemo",
+    "Gorr",
+    "Madelyne Pryor"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 24,
+   "section": "Path 6",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Daunting Doom 1",
+    "Fisticuffs 2",
+    "Critical Setup"
+   ],
+   "defenders": [
+    "Emma Frost",
+    "Cassandra Nova",
+    "Stryfe"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 24,
+   "section": "Path 6",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Daunting Doom 2",
+    "Fisticuffs 2",
+    "Critical Setup"
+   ],
+   "defenders": [
+    "Emma Frost",
+    "Cassandra Nova",
+    "Stryfe"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 33,
+   "section": "Path 6",
+   "championBoost": 150,
+   "healthBoost": 125,
+   "buffs": [
+    "Combat Déjà vu – Prowess",
+    "Prowess Puncture 1",
+    "Conflictor 1"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 33,
+   "section": "Path 6",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Combat Déjà vu – Prowess",
+    "Prowess Puncture 2",
+    "Conflictor 2"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 7,
+   "section": "Path 7",
+   "championBoost": 150,
+   "healthBoost": 50,
+   "buffs": [
+    "Second Wind (Damage Reflection) 2",
+    "Attacker Special Burst Lock Down 1"
+   ],
+   "defenders": [
+    "Chee'ilth",
+    "Doctor Bong",
+    "Jabari Panther"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 7,
+   "section": "Path 7",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Second Wind (Damage Reflection) 2",
+    "Attacker Special Burst Lock Down 2"
+   ],
+   "defenders": [
+    "Chee'ilth",
+    "Doctor Bong",
+    "Jabari Panther"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 16,
+   "section": "Path 7",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Special Burst Tranquilize 2",
+    "Physical Resistance 20"
+   ],
+   "defenders": [
+    "Scorpion",
+    "Mojo",
+    "Pixie"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 16,
+   "section": "Path 7",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Special Burst Tranquilize 3",
+    "Blood in the Water 1",
+    "Physical Resistance 40"
+   ],
+   "defenders": [
+    "Scorpion",
+    "Mojo",
+    "Pixie"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 25,
+   "section": "Path 7",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Thorns (Physical) 2",
+    "Be Like Water 1"
+   ],
+   "defenders": [
+    "Kingpin",
+    "Franken-Castle",
+    "Daredevil (Hell's Kitchen)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 25,
+   "section": "Path 7",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Thorns (Physical) 2",
+    "Be Like Water 2"
+   ],
+   "defenders": [
+    "Kingpin",
+    "Franken-Castle",
+    "Daredevil (Hell's Kitchen)"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 34,
+   "section": "Path 7",
+   "championBoost": 150,
+   "healthBoost": 125,
+   "buffs": [
+    "Second Wind (Unblockable) 2",
+    "Power Creep 1"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 34,
+   "section": "Path 7",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Second Wind (Unblockable) 3",
+    "Power Creep 2"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 8,
+   "section": "Path 8",
+   "championBoost": 150,
+   "healthBoost": 50,
+   "buffs": [
+    "Rage (Glance) 1",
+    "Rise to Power 1"
+   ],
+   "defenders": [
+    "Phyla-Vell",
+    "Annihilus",
+    "Adam Warlock"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 8,
+   "section": "Path 8",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Rage (Glance) 2",
+    "Rise to Power 2"
+   ],
+   "defenders": [
+    "Phyla-Vell",
+    "Annihilus",
+    "Adam Warlock"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 17,
+   "section": "Path 8",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Energetic Exercise 2",
+    "Limber 20",
+    "Gifted (Ability Accuracy) 1"
+   ],
+   "defenders": [
+    "Northstar",
+    "Misty Knight",
+    "Nimrod"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 17,
+   "section": "Path 8",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Energetic Exercise 3",
+    "Stun Immunity",
+    "Gifted (Ability Accuracy) 2"
+   ],
+   "defenders": [
+    "Northstar",
+    "Misty Knight",
+    "Nimrod"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 26,
+   "section": "Path 8",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Combat Déjà vu – Intensify",
+    "Supercharge 2",
+    "Force of Will"
+   ],
+   "defenders": [
+    "Heimdall",
+    "Imperiosa",
+    "Super-Skrull"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 26,
+   "section": "Path 8",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Combat Déjà vu – Intensify",
+    "Supercharge 2",
+    "Force of Will"
+   ],
+   "defenders": [
+    "Heimdall",
+    "Imperiosa",
+    "Super-Skrull"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 35,
+   "section": "Path 8",
+   "championBoost": 150,
+   "healthBoost": 125,
+   "buffs": [
+    "Inevitable Power (Power Efficiency) 3",
+    "Make A Stand 2",
+    "One Eye Open"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 35,
+   "section": "Path 8",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Inevitable Power (Power Efficiency) 3",
+    "Make A Stand 2",
+    "One Eye Open",
+    "Overwhelming Odds 1"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 9,
+   "section": "Path 9",
+   "championBoost": 150,
+   "healthBoost": 50,
+   "buffs": [
+    "Hazard Shift – Incinerate and Poison",
+    "Feat of Indestructible 1"
+   ],
+   "defenders": [
+    "Spot",
+    "Mysterio",
+    "Ebony Maw"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 9,
+   "section": "Path 9",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Hazard Shift – Rupture and Bleed",
+    "Power Efficiency"
+   ],
+   "defenders": [
+    "Spot",
+    "Mysterio",
+    "Ebony Maw"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 18,
+   "section": "Path 9",
+   "championBoost": 150,
+   "healthBoost": 75,
+   "buffs": [
+    "Hazard Shift – Incinerate and Poison",
+    "Power Focus 1"
+   ],
+   "defenders": [
+    "Iron Man (Infamous)",
+    "Doctor Doom",
+    "Gladiator"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 18,
+   "section": "Path 9",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Hazard Shift – Shock and Poison",
+    "Power Focus 1"
+   ],
+   "defenders": [
+    "Iron Man (Infamous)",
+    "Doctor Doom",
+    "Gladiator"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 27,
+   "section": "Path 9",
+   "championBoost": 150,
+   "healthBoost": 100,
+   "buffs": [
+    "Hazard Shift – Shock and Bleed",
+    "Special 2 Bias"
+   ],
+   "defenders": [
+    "Spider-Man (Pavitr Prabhakar)",
+    "Nightcrawler",
+    "Spider-Gwen"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 27,
+   "section": "Path 9",
+   "championBoost": 150,
+   "healthBoost": 125,
+   "buffs": [
+    "Hazard Shift – Shock and Bleed",
+    "Limber 10"
+   ],
+   "defenders": [
+    "Spider-Man (Pavitr Prabhakar)",
+    "Nightcrawler",
+    "Spider-Gwen"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 36,
+   "section": "Path 9",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Hazard Shift – Poison and Coldsnap",
+    "Power Focus 2"
+   ],
+   "defenders": [
+    "Wong",
+    "M.O.D.O.K.",
+    "Terrax"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "challenger",
+   "node": 36,
+   "section": "Path 9",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Hazard Shift – Incinerate and Bleed",
+    "One Eye Open"
+   ],
+   "defenders": [
+    "Wong",
+    "M.O.D.O.K.",
+    "Terrax"
+   ],
+   "summonerSelected": false
+  },
+  {
+   "map": "heroic",
+   "node": 37,
+   "section": "Mini boss 1",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Root or Rooted",
+    "Personal Space (Healing)"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 37,
+   "section": "Mini boss 1",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Root or Rooted",
+    "Personal Space (Healing)"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 38,
+   "section": "Mini boss 1",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Ebb and Flow – Knockdown",
+    "Right Back At It 2"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 38,
+   "section": "Mini boss 1",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Ebb and Flow – Knockdown",
+    "Right Back At It 2",
+    "Aggression: Prowess"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 39,
+   "section": "Mini boss 1",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Rich get Richer 2",
+    "Steady Perseverance 1"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 39,
+   "section": "Mini boss 1",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Rich get Richer 3",
+    "Steady Perseverance 2",
+    "Footloose 1"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 40,
+   "section": "Mini boss 2",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Obstinate Charge 1",
+    "Mix Master"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 40,
+   "section": "Mini boss 2",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Obstinate Charge 2",
+    "Mix Master",
+    "Ticking Soul Bomb 1"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 41,
+   "section": "Mini boss 2",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Scared Stiff 2",
+    "Power Focus 2",
+    "Bubble Shield 1"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 41,
+   "section": "Mini boss 2",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Scared Stiff 3",
+    "Power Focus 2",
+    "Bubble Shield 2"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 42,
+   "section": "Mini boss 2",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Power Snack 2",
+    "One Too Many Hits 2"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 42,
+   "section": "Mini boss 2",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Steady Buildup – Unblockable",
+    "Power Snack 3",
+    "One Too Many Hits 2"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 43,
+   "section": "Mini boss 3",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Hazard Shift – Incinerate, Shock",
+    "Empathic Lock 1"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 43,
+   "section": "Mini boss 3",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Hazard Shift – Incinerate, Shock",
+    "Empathic Lock 1",
+    "Aggression: Prowess"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 44,
+   "section": "Mini boss 3",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Hazard Shift – Incinerate, Poison",
+    "Limber 20"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 44,
+   "section": "Mini boss 3",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Hazard Shift – Poison, Rupture",
+    "Limber 20"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 45,
+   "section": "Mini boss 3",
+   "championBoost": 200,
+   "healthBoost": 100,
+   "buffs": [
+    "Hazard Shift – Shock and Bleed",
+    "Conflictor 1",
+    "Armor Break Immunity"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 45,
+   "section": "Mini boss 3",
+   "championBoost": 200,
+   "healthBoost": 150,
+   "buffs": [
+    "Hazard Shift – Coldsnap and Bleed",
+    "Conflictor 2"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 46,
+   "section": "Final boss side 1",
+   "championBoost": 150,
+   "healthBoost": 200,
+   "buffs": [
+    "Aspect of Evolution",
+    "Enhanced Special 2",
+    "Steady As She Goes 1"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 46,
+   "section": "Final boss side 1",
+   "championBoost": 150,
+   "healthBoost": 300,
+   "buffs": [
+    "Aspect of Evolution",
+    "Enhanced Special 2",
+    "Steady As She Goes 2",
+    "Improved Power Gain 50%"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 48,
+   "section": "Final boss side 1",
+   "championBoost": 150,
+   "healthBoost": 200,
+   "buffs": [
+    "Safeguard",
+    "Stunning Reflection (Poison, Incinerate)",
+    "Stunning Reflection (Bleed, Shock)"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 48,
+   "section": "Final boss side 1",
+   "championBoost": 150,
+   "healthBoost": 300,
+   "buffs": [
+    "Safeguard",
+    "Stunning Reflection (Poison, Incinerate)",
+    "Stunning Reflection (Bleed, Shock)",
+    "Bane 1"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 47,
+   "section": "Final boss side 2",
+   "championBoost": 150,
+   "healthBoost": 200,
+   "buffs": [
+    "Missing in Action 2",
+    "False Confidence 1",
+    "Fight or Flight"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 47,
+   "section": "Final boss side 2",
+   "championBoost": 150,
+   "healthBoost": 300,
+   "buffs": [
+    "Missing in Action 2",
+    "False Confidence 2",
+    "Fight or Flight"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 49,
+   "section": "Final boss side 2",
+   "championBoost": 150,
+   "healthBoost": 200,
+   "buffs": [
+    "Polka Dot Power! (Passive)",
+    "Stunning Reflection (Poison, Incinerate)"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 49,
+   "section": "Final boss side 2",
+   "championBoost": 150,
+   "healthBoost": 300,
+   "buffs": [
+    "Stunning Reflection (Poison, Incinerate)",
+    "Polka Dot Power! (Passive)",
+    "Brute Force"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "heroic",
+   "node": 50,
+   "section": "Final boss",
+   "championBoost": 150,
+   "healthBoost": 600,
+   "buffs": [
+    "Healthy Disposition",
+    "Adaptive (Passive)"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  },
+  {
+   "map": "challenger",
+   "node": 50,
+   "section": "Final boss",
+   "championBoost": 200,
+   "healthBoost": 700,
+   "buffs": [
+    "Healthy Disposition",
+    "Adaptive (Passive)"
+   ],
+   "defenders": [],
+   "summonerSelected": true
+  }
+ ]
+}

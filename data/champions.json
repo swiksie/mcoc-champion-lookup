@@ -1,0 +1,4382 @@
+[
+ {
+  "name": "Abomination",
+  "cls": "Science",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "D",
+  "def": "C",
+  "threats": [
+   "Poison"
+  ]
+ },
+ {
+  "name": "Abomination (Immortal)",
+  "cls": "Science",
+  "released": "2020-11-26",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "A"
+ },
+ {
+  "name": "Absorbing Man",
+  "cls": "Mystic",
+  "released": "2023-01-19",
+  "upcoming": false,
+  "imm": {
+   "Armor Break": true,
+   "Armor Shattered": true,
+   "Bleed": true,
+   "Coldsnap": true,
+   "Frostbite": true,
+   "Incinerate": true,
+   "Poison": "Abomination (Immortal), Hulk (Immortal)",
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Adam Warlock",
+  "cls": "Cosmic",
+  "released": "2023-05-25",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Agatha Harkness",
+  "cls": "Mystic",
+  "released": "2026-08-13",
+  "upcoming": false,
+  "imm": {
+   "Armor Break": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "C"
+ },
+ {
+  "name": "Agent Venom",
+  "cls": "Skill",
+  "released": "2016-04-14",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "purify": true
+  },
+  "atk": "D",
+  "def": "C"
+ },
+ {
+  "name": "Air-Walker",
+  "cls": "Cosmic",
+  "released": "2020-08-13",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "E",
+  "def": "B"
+ },
+ {
+  "name": "America Chavez",
+  "cls": "Mystic",
+  "released": "2021-07-29",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Angela",
+  "cls": "Cosmic",
+  "released": "2017-04-13",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "ignoreAutoBlock": "With maxed sig",
+   "purify": "Needs high sig"
+  },
+  "atk": "A",
+  "def": "D"
+ },
+ {
+  "name": "Annihilus",
+  "cls": "Cosmic",
+  "released": "2019-04-04",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueAccuracy": true
+  },
+  "atk": "C",
+  "def": "A"
+ },
+ {
+  "name": "Ant-Man",
+  "cls": "Science",
+  "released": "2015-07-09",
+  "upcoming": false,
+  "imm": {
+   "Buff": true,
+   "Poison": true,
+   "Shock": true
+  },
+  "abil": {
+   "missCounter": "While personal Unsteady is active"
+  },
+  "atk": "C",
+  "def": "D"
+ },
+ {
+  "name": "Ant-Man (Future)",
+  "cls": "Tech",
+  "released": "2023-03-02",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S+",
+  "def": "S"
+ },
+ {
+  "name": "Anti-Venom",
+  "cls": "Science",
+  "released": "2021-10-14",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true,
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "C"
+ },
+ {
+  "name": "Apocalypse",
+  "cls": "Mutant",
+  "released": "2020-09-24",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Disorient": true,
+   "Incinerate": true
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "A"
+ },
+ {
+  "name": "Arcade",
+  "cls": "Tech",
+  "released": "2024-06-13",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true,
+   "Poison": true,
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Archangel",
+  "cls": "Mutant",
+  "released": "2017-03-02",
+  "upcoming": false,
+  "imm": {
+   "Ability Accuracy Reduction": true
+  },
+  "abil": {
+   "aar": true
+  },
+  "atk": "S+",
+  "def": "D"
+ },
+ {
+  "name": "Arnim Zola",
+  "cls": "Tech",
+  "released": "2025-02-13",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "S"
+ },
+ {
+  "name": "Attuma",
+  "cls": "Skill",
+  "released": "2022-12-01",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Baron Zemo",
+  "cls": "Skill",
+  "released": "2023-01-26",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "purify": "Cleanse"
+  },
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Bastion",
+  "cls": "Tech",
+  "released": "2025-03-27",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S+",
+  "def": "D"
+ },
+ {
+  "name": "Beast",
+  "cls": "Mutant",
+  "released": "2016-07-21",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "D",
+  "def": "B"
+ },
+ {
+  "name": "Beta Ray Bill",
+  "cls": "Cosmic",
+  "released": "2024-08-15",
+  "upcoming": false,
+  "imm": {
+   "Power Drain": true,
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "C"
+ },
+ {
+  "name": "Bishop",
+  "cls": "Mutant",
+  "released": "2018-03-14",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Black Bolt",
+  "cls": "Cosmic",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "E",
+  "def": "D"
+ },
+ {
+  "name": "Black Cat",
+  "cls": "Skill",
+  "released": "2022-04-14",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "purify": "Cleanse"
+  },
+  "atk": "S",
+  "def": "C",
+  "threats": [
+   "Miss"
+  ]
+ },
+ {
+  "name": "Black Panther",
+  "cls": "Skill",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "purify": "Cleanse"
+  },
+  "atk": "B",
+  "def": "D",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Black Panther (Civil War)",
+  "cls": "Skill",
+  "released": "2016-05-26",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "purify": "Cleanse"
+  },
+  "atk": "A",
+  "def": "B",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Black Tarantula",
+  "cls": "Skill",
+  "released": "2026-07-30",
+  "upcoming": false,
+  "imm": {
+   "Nullify": "Mister Negative, White Tiger",
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Black Widow",
+  "cls": "Skill",
+  "released": "2015-05-07",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "aar": "With maxed sig"
+  },
+  "atk": "D",
+  "def": "D"
+ },
+ {
+  "name": "Black Widow (Claire Voyant)",
+  "cls": "Mystic",
+  "released": "2019-09-05",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Incinerate": true,
+   "Poison": true
+  },
+  "abil": {
+   "ignoreUnstoppable": true,
+   "staggerNullify": true
+  },
+  "atk": "B",
+  "def": "B"
+ },
+ {
+  "name": "Black Widow (Deadly Origin)",
+  "cls": "Skill",
+  "released": "2020-05-14",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "B"
+ },
+ {
+  "name": "Blade",
+  "cls": "Skill",
+  "released": "2017-10-26",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "D",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Blade (Stellar-Forged)",
+  "cls": "Mystic",
+  "released": "2026-05-04",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Blue Marvel",
+  "cls": "Science",
+  "released": "2026-02-26",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Power Steal": true
+  },
+  "abil": {
+   "missCounter": "Heavies or during Stable Release"
+  },
+  "atk": "C",
+  "def": "C"
+ },
+ {
+  "name": "Bullseye",
+  "cls": "Skill",
+  "released": "2024-01-18",
+  "upcoming": false,
+  "imm": {
+   "Fatigue": true,
+   "Precision": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "S"
+ },
+ {
+  "name": "Cable",
+  "cls": "Mutant",
+  "released": "2017-01-19",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueStrike": true
+  },
+  "atk": "C",
+  "def": "C"
+ },
+ {
+  "name": "Captain America",
+  "cls": "Science",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "E",
+  "def": "D"
+ },
+ {
+  "name": "Captain America (Infinity War)",
+  "cls": "Science",
+  "released": "2018-05-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "ignoreUnstoppable": true,
+   "purify": "High sig + Skill synergy"
+  },
+  "atk": "A",
+  "def": "C"
+ },
+ {
+  "name": "Captain America (Sam Wilson)",
+  "cls": "Tech",
+  "released": "2022-02-18",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "missCounter": "While Locked-On"
+  },
+  "atk": "B",
+  "def": "D"
+ },
+ {
+  "name": "Captain America (WWII)",
+  "cls": "Science",
+  "released": "2015-07-02",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "E",
+  "def": "D"
+ },
+ {
+  "name": "Captain Britain",
+  "cls": "Mutant",
+  "released": "2022-03-17",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "slow": true
+  },
+  "atk": "S",
+  "def": "S"
+ },
+ {
+  "name": "Captain Marvel",
+  "cls": "Cosmic",
+  "released": "2019-03-07",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "C"
+ },
+ {
+  "name": "Captain Marvel (Classic)",
+  "cls": "Cosmic",
+  "released": "2015-01-08",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "D"
+ },
+ {
+  "name": "Carina",
+  "cls": "Cosmic",
+  "released": "2026-10-14",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Carnage",
+  "cls": "Cosmic",
+  "released": "2017-06-08",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "C"
+ },
+ {
+  "name": "Cassandra Nova",
+  "cls": "Mutant",
+  "released": "2025-08-28",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Cassie Lang",
+  "cls": "Science",
+  "released": "2023-02-16",
+  "upcoming": false,
+  "imm": {
+   "Buff": true,
+   "Poison": true,
+   "Power Steal": true,
+   "Shock": true
+  },
+  "abil": {
+   "trueAccuracy": true
+  },
+  "atk": "B",
+  "def": "B"
+ },
+ {
+  "name": "Chee'ilth",
+  "cls": "Skill",
+  "released": "2023-11-30",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "missCounter": "12s after SP2 (Tranquilize)",
+   "purify": "Cleanse"
+  },
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Civil Warrior",
+  "cls": "Tech",
+  "released": "2016-06-30",
+  "upcoming": false,
+  "imm": {
+   "Nullify": true,
+   "Stagger": true
+  },
+  "abil": {},
+  "atk": "D",
+  "def": "D"
+ },
+ {
+  "name": "Colossus",
+  "cls": "Mutant",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {
+   "Armor Break": true,
+   "Armor Shattered": true,
+   "Bleed": true,
+   "Coldsnap": true,
+   "Frostbite": true,
+   "Incinerate": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "D"
+ },
+ {
+  "name": "Colossus (Age of Apocalypse)",
+  "cls": "Mutant",
+  "released": "2026-10-15",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Coldsnap": true,
+   "Disorient": true,
+   "Frostbite": true,
+   "Incinerate": true
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "A"
+ },
+ {
+  "name": "Corvus Glaive",
+  "cls": "Cosmic",
+  "released": "2018-04-26",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueStrike": "Synergy with Proxima Midnight"
+  },
+  "atk": "A",
+  "def": "C",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Cosmic Ghost Rider",
+  "cls": "Cosmic",
+  "released": "2020-10-22",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Incinerate": true
+  },
+  "abil": {},
+  "atk": "S+",
+  "def": "C"
+ },
+ {
+  "name": "Count Nefaria",
+  "cls": "Science",
+  "released": "2024-09-12",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Power Steal": true
+  },
+  "abil": {},
+  "atk": "S+",
+  "def": "B"
+ },
+ {
+  "name": "Crossbones",
+  "cls": "Skill",
+  "released": "2016-05-12",
+  "upcoming": false,
+  "imm": {
+   "Nullify": "Punisher 2099, Red Skull",
+   "Stagger": "Punisher 2099, Red Skull"
+  },
+  "abil": {
+   "aar": true,
+   "purify": "Needs high sig"
+  },
+  "atk": "S+",
+  "def": "C"
+ },
+ {
+  "name": "Cull Obsidian",
+  "cls": "Cosmic",
+  "released": "2019-05-16",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueAccuracy": true
+  },
+  "atk": "S",
+  "def": "D"
+ },
+ {
+  "name": "Cyclops (Blue Team)",
+  "cls": "Mutant",
+  "released": "2016-01-21",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueFocus": true
+  },
+  "atk": "S",
+  "def": "C"
+ },
+ {
+  "name": "Cyclops (New Xavier School)",
+  "cls": "Mutant",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "E",
+  "def": "C"
+ },
+ {
+  "name": "Dani Moonstar",
+  "cls": "Mutant",
+  "released": "2023-06-15",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "A",
+  "def": "C"
+ },
+ {
+  "name": "Daredevil (Classic)",
+  "cls": "Skill",
+  "released": "2015-04-16",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "missCounter": true
+  },
+  "atk": "E",
+  "def": "D"
+ },
+ {
+  "name": "Daredevil (Hell's Kitchen)",
+  "cls": "Skill",
+  "released": "2015-11-19",
+  "upcoming": false,
+  "imm": {
+   "Petrify": true
+  },
+  "abil": {
+   "missCounter": true
+  },
+  "atk": "C",
+  "def": "C"
+ },
+ {
+  "name": "Dark Phoenix",
+  "cls": "Cosmic",
+  "released": "2025-05-07",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true,
+   "Nova Flame": true,
+   "Power Drain": true
+  },
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Darkhawk",
+  "cls": "Tech",
+  "released": "2018-12-20",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "D",
+  "def": "A"
+ },
+ {
+  "name": "Dazzler",
+  "cls": "Mutant",
+  "released": "2024-11-28",
+  "upcoming": false,
+  "imm": {
+   "Bad Vibes": true,
+   "Incinerate": "Kitty Pryde",
+   "Nullify": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Deadpool",
+  "cls": "Mutant",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Deadpool (X-Force)",
+  "cls": "Mutant",
+  "released": "2015-09-17",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S+",
+  "def": "D"
+ },
+ {
+  "name": "Diablo",
+  "cls": "Mystic",
+  "released": "2019-01-24",
+  "upcoming": false,
+  "imm": {
+   "Armor Break": true,
+   "Stun": true
+  },
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "Doctor Bong",
+  "cls": "Skill",
+  "released": "2026-04-30",
+  "upcoming": false,
+  "imm": {
+   "Nullify": true,
+   "Power Sting": true
+  },
+  "abil": {},
+  "atk": "S+",
+  "def": "B"
+ },
+ {
+  "name": "Doctor Doom",
+  "cls": "Mystic",
+  "released": "2019-11-14",
+  "upcoming": false,
+  "imm": {
+   "Armor Break": true,
+   "Armor Shattered": true,
+   "Shock": true
+  },
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Doctor Doom (Doomsday)",
+  "cls": "Science",
+  "released": null,
+  "upcoming": true,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Doctor Doom (Stellar-Forged)",
+  "cls": "Cosmic",
+  "released": null,
+  "upcoming": true,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Doctor Octopus",
+  "cls": "Tech",
+  "released": "2017-08-17",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "C"
+ },
+ {
+  "name": "Doctor Strange",
+  "cls": "Mystic",
+  "released": "2015-03-19",
+  "upcoming": false,
+  "imm": {
+   "Coldsnap": "Dormammu"
+  },
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "S+",
+  "def": "B"
+ },
+ {
+  "name": "Doctor Voodoo",
+  "cls": "Mystic",
+  "released": "2016-11-24",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "B",
+  "def": "D"
+ },
+ {
+  "name": "Domino",
+  "cls": "Mutant",
+  "released": "2018-06-07",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueAccuracy": true
+  },
+  "atk": "A",
+  "def": "S",
+  "threats": [
+   "Miss"
+  ]
+ },
+ {
+  "name": "Dormammu",
+  "cls": "Mystic",
+  "released": "2017-02-16",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Incinerate": "Doctor Strange",
+   "Poison": true
+  },
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "E",
+  "def": "B"
+ },
+ {
+  "name": "Dracula",
+  "cls": "Mystic",
+  "released": "2025-10-16",
+  "upcoming": false,
+  "imm": {
+   "Heal Block": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "Dragon Man",
+  "cls": "Mystic",
+  "released": "2020-08-27",
+  "upcoming": false,
+  "imm": {
+   "Armor Shattered": true,
+   "Bleed": true,
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "Drax",
+  "cls": "Cosmic",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "E",
+  "def": "D"
+ },
+ {
+  "name": "Dust",
+  "cls": "Mutant",
+  "released": "2024-02-29",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Poison": true,
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Ebony Maw",
+  "cls": "Mystic",
+  "released": "2019-05-31",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "C",
+  "def": "A"
+ },
+ {
+  "name": "Electro",
+  "cls": "Science",
+  "released": "2015-02-06",
+  "upcoming": false,
+  "imm": {
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "D",
+  "def": "B",
+  "threats": [
+   "Shock"
+  ]
+ },
+ {
+  "name": "Elektra",
+  "cls": "Skill",
+  "released": "2015-10-08",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "aar": true
+  },
+  "atk": "E",
+  "def": "D",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Elsa Bloodstone",
+  "cls": "Skill",
+  "released": "2019-10-03",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "purify": true,
+   "trueAccuracy": true
+  },
+  "atk": "B",
+  "def": "C"
+ },
+ {
+  "name": "Emma Frost",
+  "cls": "Mutant",
+  "released": "2018-09-27",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Coldsnap": true,
+   "Frostbite": true,
+   "Incinerate": true,
+   "Poison": true,
+   "Shock": true,
+   "Stun": true
+  },
+  "abil": {
+   "ignoreEvade": "In Telepath (diamond) form"
+  },
+  "atk": "B",
+  "def": "A"
+ },
+ {
+  "name": "Enchantress",
+  "cls": "Mystic",
+  "released": "2024-08-29",
+  "upcoming": false,
+  "imm": {
+   "Power Lock": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "S"
+ },
+ {
+  "name": "Falcon",
+  "cls": "Skill",
+  "released": "2016-06-09",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "aar": true
+  },
+  "atk": "S",
+  "def": "D"
+ },
+ {
+  "name": "Falcon (Joaquín Torres)",
+  "cls": "Science",
+  "released": "2025-02-27",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "C"
+ },
+ {
+  "name": "Franken-Castle",
+  "cls": "Skill",
+  "released": "2025-10-31",
+  "upcoming": false,
+  "imm": {
+   "Petrify": true,
+   "Poison": true,
+   "Spectre": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Galan",
+  "cls": "Cosmic",
+  "released": "2022-08-11",
+  "upcoming": false,
+  "imm": {
+   "Fate Seal": true,
+   "Nullify": true,
+   "Power Burn": true,
+   "Power Drain": true,
+   "Power Lock": true,
+   "Special Lock": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Gambit",
+  "cls": "Mutant",
+  "released": "2016-08-18",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "D"
+ },
+ {
+  "name": "Gamora",
+  "cls": "Cosmic",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "missCounter": "At 8+ personal buffs",
+   "trueStrike": true
+  },
+  "atk": "A",
+  "def": "D"
+ },
+ {
+  "name": "Gentle",
+  "cls": "Mutant",
+  "released": "2025-01-30",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Stun": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Ghost",
+  "cls": "Tech",
+  "released": "2018-07-19",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "ignoreEvade": "Critical hits only",
+   "purify": "While phasing"
+  },
+  "atk": "S+",
+  "def": "D",
+  "threats": [
+   "Miss"
+  ]
+ },
+ {
+  "name": "Ghost Rider",
+  "cls": "Mystic",
+  "released": "2016-10-27",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Incinerate": true
+  },
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "A",
+  "def": "C"
+ },
+ {
+  "name": "Ghost Rider (Robbie Reyes)",
+  "cls": "Mystic",
+  "released": "2026-10-29",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Incinerate": true
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "C"
+ },
+ {
+  "name": "Gladiator",
+  "cls": "Cosmic",
+  "released": "2023-09-14",
+  "upcoming": false,
+  "imm": {
+   "Power Burn": true,
+   "Power Drain": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Goldpool",
+  "cls": "Mutant",
+  "released": "2018-06-06",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "E",
+  "def": "D"
+ },
+ {
+  "name": "Gorr",
+  "cls": "Cosmic",
+  "released": "2022-07-14",
+  "upcoming": false,
+  "imm": {
+   "Heal Block": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Green Goblin",
+  "cls": "Tech",
+  "released": "2017-08-03",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "E",
+  "def": "C"
+ },
+ {
+  "name": "Green Goblin (Stellar-Forged)",
+  "cls": "Science",
+  "released": "2026-09-22",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Groot",
+  "cls": "Cosmic",
+  "released": "2015-12-24",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true
+  },
+  "abil": {},
+  "atk": "E",
+  "def": "D"
+ },
+ {
+  "name": "Guardian",
+  "cls": "Tech",
+  "released": "2020-07-09",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Guillotine",
+  "cls": "Mystic",
+  "released": "2015-10-22",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "D",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Guillotine (Deathless)",
+  "cls": "Mystic",
+  "released": "2023-12-20",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Guillotine 2099",
+  "cls": "Tech",
+  "released": "2019-10-31",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "A"
+ },
+ {
+  "name": "Gwenom",
+  "cls": "Cosmic",
+  "released": "2026-09-17",
+  "upcoming": false,
+  "imm": {
+   "Power Drain": true,
+   "Special Lock": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Gwenpool",
+  "cls": "Skill",
+  "released": "2017-01-05",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "D"
+ },
+ {
+  "name": "Havok",
+  "cls": "Mutant",
+  "released": "2019-02-07",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Hawkeye",
+  "cls": "Skill",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {
+   "Poison": "Black Widow, Black Widow (Deadly Origin), Nick Fury, Quake"
+  },
+  "abil": {
+   "slow": true
+  },
+  "atk": "B",
+  "def": "D",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Heimdall",
+  "cls": "Cosmic",
+  "released": "2018-08-16",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueStrike": true
+  },
+  "atk": "A",
+  "def": "S"
+ },
+ {
+  "name": "Hela",
+  "cls": "Cosmic",
+  "released": "2017-11-23",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "D"
+ },
+ {
+  "name": "Hercules",
+  "cls": "Cosmic",
+  "released": "2021-07-15",
+  "upcoming": false,
+  "imm": {
+   "Stun": true
+  },
+  "abil": {},
+  "atk": "S+",
+  "def": "B"
+ },
+ {
+  "name": "High Evolutionary",
+  "cls": "Science",
+  "released": "2025-07-24",
+  "upcoming": false,
+  "imm": {
+   "Buff": true,
+   "Neutralize": true,
+   "Rupture": true
+  },
+  "abil": {
+   "slow": true
+  },
+  "atk": "C",
+  "def": "S"
+ },
+ {
+  "name": "Hit-Monkey",
+  "cls": "Skill",
+  "released": "2020-06-25",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S",
+  "def": "B",
+  "threats": [
+   "Evade"
+  ]
+ },
+ {
+  "name": "Hobgoblin (Phil Urich)",
+  "cls": "Tech",
+  "released": "2026-07-16",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "C"
+ },
+ {
+  "name": "Howard the Duck",
+  "cls": "Tech",
+  "released": "2016-12-22",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "C"
+ },
+ {
+  "name": "Hulk",
+  "cls": "Science",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {
+   "Buff": "Silver Surfer",
+   "Fate Seal": "Hulkbuster",
+   "Nullify": "Hulkbuster",
+   "Poison": true,
+   "Reverse Control": "The Overseer",
+   "Stagger": "Hulkbuster"
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "C"
+ },
+ {
+  "name": "Hulk (Immortal)",
+  "cls": "Science",
+  "released": "2020-11-12",
+  "upcoming": false,
+  "imm": {
+   "Poison": true,
+   "Reverse Control": "The Overseer"
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "A"
+ },
+ {
+  "name": "Hulk (Ragnarok)",
+  "cls": "Science",
+  "released": "2018-02-01",
+  "upcoming": false,
+  "imm": {
+   "Poison": true,
+   "Reverse Control": "The Overseer"
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "C"
+ },
+ {
+  "name": "Hulkbuster",
+  "cls": "Tech",
+  "released": "2015-05-21",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Hulkling",
+  "cls": "Cosmic",
+  "released": "2022-06-16",
+  "upcoming": false,
+  "imm": {
+   "Poison": true,
+   "Power Burn": true,
+   "Power Drain": true,
+   "Power Steal": true,
+   "Shock": true,
+   "Stun": "Wiccan"
+  },
+  "abil": {},
+  "atk": "S+",
+  "def": "A"
+ },
+ {
+  "name": "Human Torch",
+  "cls": "Science",
+  "released": "2019-04-18",
+  "upcoming": false,
+  "imm": {
+   "Coldsnap": true,
+   "Frostbite": true,
+   "Incinerate": true
+  },
+  "abil": {
+   "missCounter": "At 10+ Temperature"
+  },
+  "atk": "S+",
+  "def": "B",
+  "threats": [
+   "Incinerate"
+  ]
+ },
+ {
+  "name": "Human Torch (Victorious)",
+  "cls": "Science",
+  "released": "2026-11-15",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Hyperion",
+  "cls": "Cosmic",
+  "released": "2016-12-08",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Iceman",
+  "cls": "Mutant",
+  "released": "2017-03-30",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Coldsnap": true,
+   "Frostbite": true,
+   "Incinerate": true,
+   "Nova Flame": true,
+   "Poison": true
+  },
+  "abil": {
+   "ignoreEvade": "While Coldsnap is active"
+  },
+  "atk": "A",
+  "def": "B",
+  "threats": [
+   "Coldsnap",
+   "Frostbite"
+  ]
+ },
+ {
+  "name": "Ikaris",
+  "cls": "Cosmic",
+  "released": "2021-11-25",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true,
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "D",
+  "def": "A"
+ },
+ {
+  "name": "Imperiosa",
+  "cls": "Cosmic",
+  "released": "2025-12-11",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Disintegrate": true,
+   "Power Drain": true,
+   "Special Lock": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Invisible Woman",
+  "cls": "Science",
+  "released": "2019-06-27",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "D",
+  "def": "A"
+ },
+ {
+  "name": "Invisible Woman (Victorious)",
+  "cls": "Science",
+  "released": "2026-11-11",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Iron Fist",
+  "cls": "Mystic",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "E",
+  "def": "D"
+ },
+ {
+  "name": "Iron Fist (Immortal)",
+  "cls": "Mystic",
+  "released": "2015-08-20",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Iron Man",
+  "cls": "Tech",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "A",
+  "def": "C"
+ },
+ {
+  "name": "Iron Man (Infamous)",
+  "cls": "Tech",
+  "released": "2022-09-29",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true,
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "B"
+ },
+ {
+  "name": "Iron Man (Infinity War)",
+  "cls": "Tech",
+  "released": "2018-05-24",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Coldsnap": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "Iron Patriot",
+  "cls": "Tech",
+  "released": "2015-07-02",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "E",
+  "def": "D"
+ },
+ {
+  "name": "Ironheart",
+  "cls": "Tech",
+  "released": "2024-02-15",
+  "upcoming": false,
+  "imm": {
+   "Ability Accuracy Reduction": true,
+   "Coldsnap": true,
+   "Frostbite": true,
+   "Incinerate": true,
+   "Reverse Control": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Isophyne",
+  "cls": "Mystic",
+  "released": "2024-12-19",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Coldsnap": true,
+   "Frostbite": true
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "C"
+ },
+ {
+  "name": "Jabari Panther",
+  "cls": "Skill",
+  "released": "2021-04-15",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "missCounter": "While the Hunt is active",
+   "purify": "Cleanse",
+   "slow": true
+  },
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Jack O'Lantern",
+  "cls": "Tech",
+  "released": "2024-10-31",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true,
+   "Reverse Control": true
+  },
+  "abil": {},
+  "atk": "S+",
+  "def": "C"
+ },
+ {
+  "name": "Jean Grey",
+  "cls": "Mutant",
+  "released": "2025-03-13",
+  "upcoming": false,
+  "imm": {
+   "Reverse Control": true
+  },
+  "abil": {},
+  "atk": "S+",
+  "def": "S"
+ },
+ {
+  "name": "Jessica Jones",
+  "cls": "Science",
+  "released": "2022-12-22",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "D",
+  "def": "A"
+ },
+ {
+  "name": "Joe Fixit",
+  "cls": "Science",
+  "released": "2015-10-15",
+  "upcoming": false,
+  "imm": {
+   "Poison": true,
+   "Reverse Control": "The Overseer"
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "D"
+ },
+ {
+  "name": "Jubilee",
+  "cls": "Mutant",
+  "released": "2021-01-14",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "slow": true
+  },
+  "atk": "D",
+  "def": "D"
+ },
+ {
+  "name": "Juggernaut",
+  "cls": "Mystic",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {
+   "Reverse Control": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "D",
+  "threats": [
+   "Unstoppable"
+  ]
+ },
+ {
+  "name": "Kang the Conqueror",
+  "cls": "Tech",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "E",
+  "def": "D"
+ },
+ {
+  "name": "Karnak",
+  "cls": "Skill",
+  "released": "2016-09-01",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueStrike": true
+  },
+  "atk": "C",
+  "def": "D"
+ },
+ {
+  "name": "Karolina Dean",
+  "cls": "Cosmic",
+  "released": "2025-06-26",
+  "upcoming": false,
+  "imm": {
+   "Coldsnap": true,
+   "Frostbite": true,
+   "Power Lock": true,
+   "Special Lock": true
+  },
+  "abil": {},
+  "atk": "S+",
+  "def": "B"
+ },
+ {
+  "name": "Kate Bishop",
+  "cls": "Skill",
+  "released": "2023-03-30",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "missCounter": "With heavy-attack Tracking debuff"
+  },
+  "atk": "S+",
+  "def": "B"
+ },
+ {
+  "name": "Killmonger",
+  "cls": "Skill",
+  "released": "2018-02-15",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "purify": "Synergy with Void",
+   "trueStrike": true
+  },
+  "atk": "C",
+  "def": "A"
+ },
+ {
+  "name": "Kindred",
+  "cls": "Mystic",
+  "released": "2023-08-03",
+  "upcoming": false,
+  "imm": {
+   "Heal Block": true,
+   "Incinerate": true,
+   "Infuriate": true,
+   "Intimidate": true,
+   "Poison": true,
+   "Stun": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "S"
+ },
+ {
+  "name": "King Groot",
+  "cls": "Cosmic",
+  "released": "2017-04-27",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Power Burn": true,
+   "Power Drain": true
+  },
+  "abil": {
+   "purify": true
+  },
+  "atk": "D",
+  "def": "C"
+ },
+ {
+  "name": "King Groot (Deathless)",
+  "cls": "Cosmic",
+  "released": "2024-04-04",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Power Burn": true,
+   "Power Drain": true
+  },
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Kingpin",
+  "cls": "Skill",
+  "released": "2017-08-31",
+  "upcoming": false,
+  "imm": {
+   "Petrify": true
+  },
+  "abil": {
+   "purify": "Synergy with The Hood"
+  },
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Kitty Pryde",
+  "cls": "Mutant",
+  "released": "2021-09-09",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true,
+   "Reverse Control": "Emma Frost",
+   "Stun": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Knull",
+  "cls": "Cosmic",
+  "released": "2021-10-28",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueAccuracy": true
+  },
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Korg",
+  "cls": "Skill",
+  "released": "2018-08-30",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Shock": true
+  },
+  "abil": {
+   "purify": true
+  },
+  "atk": "C",
+  "def": "S"
+ },
+ {
+  "name": "Kraven",
+  "cls": "Skill",
+  "released": "2021-12-09",
+  "upcoming": false,
+  "imm": {
+   "Bleed": "Arcade"
+  },
+  "abil": {
+   "trueAccuracy": true
+  },
+  "atk": "D",
+  "def": "A"
+ },
+ {
+  "name": "Kushala",
+  "cls": "Mystic",
+  "released": "2023-11-16",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Incinerate": true
+  },
+  "abil": {},
+  "atk": "S+",
+  "def": "C"
+ },
+ {
+  "name": "Lady Deathstrike",
+  "cls": "Tech",
+  "released": "2023-06-29",
+  "upcoming": false,
+  "imm": {
+   "Ability Accuracy Reduction": true,
+   "Armor Break": true,
+   "Heal Block": true,
+   "Rupture": true
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "D"
+ },
+ {
+  "name": "Lizard",
+  "cls": "Science",
+  "released": "2025-11-13",
+  "upcoming": false,
+  "imm": {
+   "Buff": true,
+   "Heal Block": true,
+   "Poison": true
+  },
+  "abil": {
+   "missCounter": "After inflicting Tracking"
+  },
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Loki",
+  "cls": "Mystic",
+  "released": "2016-08-04",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "D",
+  "def": "D"
+ },
+ {
+  "name": "Longshot",
+  "cls": "Mystic",
+  "released": "2020-02-13",
+  "upcoming": false,
+  "imm": {
+   "Ability Accuracy Reduction": true
+  },
+  "abil": {
+   "staggerNullify": true,
+   "trueAccuracy": true
+  },
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Luke Cage",
+  "cls": "Science",
+  "released": "2015-11-26",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "D"
+ },
+ {
+  "name": "Lumatrix",
+  "cls": "Skill",
+  "released": "2025-04-09",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Rupture": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "M'Baku",
+  "cls": "Skill",
+  "released": "2026-02-12",
+  "upcoming": false,
+  "imm": {
+   "Frostbite": true
+  },
+  "abil": {
+   "purify": "Cleanse"
+  },
+  "atk": "B",
+  "def": "C"
+ },
+ {
+  "name": "M.O.D.O.K.",
+  "cls": "Science",
+  "released": "2017-12-21",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "D",
+  "def": "A"
+ },
+ {
+  "name": "Madelyne Pryor",
+  "cls": "Mystic",
+  "released": "2026-03-26",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Rupture": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Maestro",
+  "cls": "Cosmic",
+  "released": "2023-11-15",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true,
+   "Poison": true,
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "S"
+ },
+ {
+  "name": "Magik",
+  "cls": "Mystic",
+  "released": "2015-01-22",
+  "upcoming": false,
+  "imm": {
+   "Bleed": "Purgatory"
+  },
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Magneto",
+  "cls": "Mutant",
+  "released": "2015-06-18",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Magneto (House of X)",
+  "cls": "Mutant",
+  "released": "2015-08-27",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "Man-Thing",
+  "cls": "Mystic",
+  "released": "2019-10-17",
+  "upcoming": false,
+  "imm": {
+   "Armor Break": true,
+   "Armor Shattered": true,
+   "Bleed": true
+  },
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "D",
+  "def": "A"
+ },
+ {
+  "name": "Mangog",
+  "cls": "Mystic",
+  "released": "2021-03-11",
+  "upcoming": false,
+  "imm": {
+   "Armor Break": true,
+   "Bleed": true,
+   "Nullify": "Odin"
+  },
+  "abil": {},
+  "atk": "D",
+  "def": "A"
+ },
+ {
+  "name": "Mantis",
+  "cls": "Skill",
+  "released": "2022-12-15",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "purify": "Cleanse"
+  },
+  "atk": "B",
+  "def": "B"
+ },
+ {
+  "name": "Masacre",
+  "cls": "Skill",
+  "released": "2018-06-21",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "A",
+  "def": "C"
+ },
+ {
+  "name": "Medusa",
+  "cls": "Cosmic",
+  "released": "2017-09-14",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {
+   "aar": true
+  },
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Mephisto",
+  "cls": "Mystic",
+  "released": "2017-09-28",
+  "upcoming": false,
+  "imm": {
+   "Bleed": "Purgatory",
+   "Coldsnap": true,
+   "Frostbite": true,
+   "Poison": true
+  },
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "D",
+  "def": "A"
+ },
+ {
+  "name": "Mister Fantastic",
+  "cls": "Science",
+  "released": "2019-11-28",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "Mister Fantastic (Victorious)",
+  "cls": "Science",
+  "released": "2026-11-02",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Mister Negative",
+  "cls": "Science",
+  "released": "2021-05-27",
+  "upcoming": false,
+  "imm": {
+   "Fate Seal": true,
+   "Nullify": true,
+   "Stagger": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Mister Sinister",
+  "cls": "Mutant",
+  "released": "2019-02-11",
+  "upcoming": false,
+  "imm": {
+   "Reverse Control": true,
+   "Taunt": true
+  },
+  "abil": {
+   "trueStrike": "Synergy with Cyclops or Phoenix"
+  },
+  "atk": "S+",
+  "def": "A"
+ },
+ {
+  "name": "Misty Knight",
+  "cls": "Skill",
+  "released": "2022-03-03",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "purify": true
+  },
+  "atk": "D",
+  "def": "A"
+ },
+ {
+  "name": "Mojo",
+  "cls": "Mystic",
+  "released": "2020-02-27",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "A",
+  "def": "S"
+ },
+ {
+  "name": "Mole Man",
+  "cls": "Skill",
+  "released": "2020-03-12",
+  "upcoming": false,
+  "imm": {
+   "Shock": true
+  },
+  "abil": {
+   "purify": "At 5+ Monster charges",
+   "trueAccuracy": true
+  },
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Moon Knight",
+  "cls": "Skill",
+  "released": "2015-09-24",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "E",
+  "def": "D",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Moondragon",
+  "cls": "Skill",
+  "released": "2023-05-11",
+  "upcoming": false,
+  "imm": {
+   "Death": "Phyla-Vell",
+   "Reverse Control": true
+  },
+  "abil": {
+   "purify": true
+  },
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "Morbius",
+  "cls": "Science",
+  "released": "2023-10-13",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "A"
+ },
+ {
+  "name": "Mordo",
+  "cls": "Mystic",
+  "released": "2016-11-10",
+  "upcoming": false,
+  "imm": {
+   "Ability Accuracy Reduction": true,
+   "Fate Seal": "Doctor Voodoo, Sorcerer Supreme, Wiccan, Wong",
+   "Nullify": "Doctor Voodoo, Sorcerer Supreme, Wiccan, Wong"
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "A"
+ },
+ {
+  "name": "Morningstar",
+  "cls": "Mystic",
+  "released": "2017-10-12",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true
+  },
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "D",
+  "def": "C",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Mr. Knight",
+  "cls": "Skill",
+  "released": "2025-09-25",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "missCounter": "With Panic debuff",
+   "trueAccuracy": true
+  },
+  "atk": "A",
+  "def": "C"
+ },
+ {
+  "name": "Ms. Marvel",
+  "cls": "Cosmic",
+  "released": "2015-04-02",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "D"
+ },
+ {
+  "name": "Ms. Marvel (Kamala Khan)",
+  "cls": "Cosmic",
+  "released": "2016-03-31",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "E",
+  "def": "D"
+ },
+ {
+  "name": "Mysterio",
+  "cls": "Tech",
+  "released": "2019-07-25",
+  "upcoming": false,
+  "imm": {
+   "Ability Accuracy Reduction": true,
+   "Reverse Control": "Emma Frost"
+  },
+  "abil": {
+   "ignoreEvade": true
+  },
+  "atk": "B",
+  "def": "A"
+ },
+ {
+  "name": "Namor",
+  "cls": "Mutant",
+  "released": "2019-06-13",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "A",
+  "def": "C"
+ },
+ {
+  "name": "Nebula",
+  "cls": "Tech",
+  "released": "2017-05-11",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Poison": true,
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "C"
+ },
+ {
+  "name": "Negasonic Teenage Warhead",
+  "cls": "Mutant",
+  "released": "2024-05-16",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Nick Fury",
+  "cls": "Skill",
+  "released": "2019-03-12",
+  "upcoming": false,
+  "imm": {
+   "Stun": true
+  },
+  "abil": {
+   "ignoreEvade": "At 5+ Tactical Advantage charges",
+   "missCounter": "At 5+ Tactical charges",
+   "purify": "At 10+ Tactical charges"
+  },
+  "atk": "S+",
+  "def": "S"
+ },
+ {
+  "name": "Nico Minoru",
+  "cls": "Mystic",
+  "released": "2025-06-12",
+  "upcoming": false,
+  "imm": {
+   "Poison": true,
+   "Rupture": true
+  },
+  "abil": {},
+  "atk": "S+",
+  "def": "S"
+ },
+ {
+  "name": "Night Thrasher",
+  "cls": "Skill",
+  "released": "2018-12-06",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true
+  },
+  "abil": {
+   "purify": true,
+   "trueAccuracy": true
+  },
+  "atk": "C",
+  "def": "D"
+ },
+ {
+  "name": "Nightcrawler",
+  "cls": "Mutant",
+  "released": "2016-07-07",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "A",
+  "threats": [
+   "Evade"
+  ]
+ },
+ {
+  "name": "Nimrod",
+  "cls": "Tech",
+  "released": "2021-09-23",
+  "upcoming": false,
+  "imm": {
+   "Ability Accuracy Reduction": true,
+   "Bleed": true,
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Northstar",
+  "cls": "Mutant",
+  "released": "2024-06-27",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "C"
+ },
+ {
+  "name": "Nova",
+  "cls": "Cosmic",
+  "released": "2020-01-23",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueStrike": true
+  },
+  "atk": "C",
+  "def": "A"
+ },
+ {
+  "name": "Odin",
+  "cls": "Cosmic",
+  "released": "2021-03-25",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueStrike": true
+  },
+  "atk": "A",
+  "def": "D"
+ },
+ {
+  "name": "Okoye",
+  "cls": "Skill",
+  "released": "2025-01-16",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S+",
+  "def": "C"
+ },
+ {
+  "name": "Old Man Logan",
+  "cls": "Mutant",
+  "released": "2016-02-04",
+  "upcoming": false,
+  "imm": {
+   "Ability Accuracy Reduction": true
+  },
+  "abil": {},
+  "atk": "E",
+  "def": "D",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Omega Red",
+  "cls": "Mutant",
+  "released": "2018-09-13",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "C"
+ },
+ {
+  "name": "Omega Sentinel",
+  "cls": "Tech",
+  "released": "2022-03-31",
+  "upcoming": false,
+  "imm": {
+   "Fate Seal": true,
+   "Nullify": true,
+   "Stagger": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "A"
+ },
+ {
+  "name": "Onslaught",
+  "cls": "Mutant",
+  "released": "2023-12-14",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S+",
+  "def": "S"
+ },
+ {
+  "name": "Patriot",
+  "cls": "Skill",
+  "released": "2024-07-18",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "C"
+ },
+ {
+  "name": "Peni Parker",
+  "cls": "Tech",
+  "released": "2021-08-26",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true,
+   "Poison": true,
+   "Stun": "Air-Walker, Falcon"
+  },
+  "abil": {
+   "slow": true
+  },
+  "atk": "B",
+  "def": "A"
+ },
+ {
+  "name": "Phoenix",
+  "cls": "Cosmic",
+  "released": "2016-10-13",
+  "upcoming": false,
+  "imm": {
+   "Heal Block": true,
+   "Incinerate": true,
+   "Power Burn": true,
+   "Power Drain": true,
+   "Power Lock": true,
+   "Special Lock": true
+  },
+  "abil": {},
+  "atk": "D",
+  "def": "D",
+  "threats": [
+   "Incinerate"
+  ]
+ },
+ {
+  "name": "Photon",
+  "cls": "Science",
+  "released": "2023-08-17",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Neutralize": true,
+   "Power Steal": true
+  },
+  "abil": {
+   "missCounter": "Medium attacks; all attacks in Pure Light form",
+   "trueAccuracy": true
+  },
+  "atk": "S+",
+  "def": "S"
+ },
+ {
+  "name": "Phyla-Vell",
+  "cls": "Cosmic",
+  "released": "2026-06-11",
+  "upcoming": false,
+  "imm": {
+   "Poison": true,
+   "Special Lock": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Pixie",
+  "cls": "Mutant",
+  "released": "2026-03-12",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "A"
+ },
+ {
+  "name": "Platinumpool",
+  "cls": "Mutant",
+  "released": "2020-09-02",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Professor X",
+  "cls": "Mutant",
+  "released": "2020-09-10",
+  "upcoming": false,
+  "imm": {
+   "Reverse Control": true
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "B"
+ },
+ {
+  "name": "Prowler",
+  "cls": "Tech",
+  "released": "2024-04-11",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Falter": true,
+   "Incinerate": true,
+   "Reverse Control": "Spider-Punk"
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Proxima Midnight",
+  "cls": "Cosmic",
+  "released": "2018-04-12",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueAccuracy": true
+  },
+  "atk": "B",
+  "def": "D"
+ },
+ {
+  "name": "Psycho-Man",
+  "cls": "Tech",
+  "released": "2021-02-11",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "E",
+  "def": "C"
+ },
+ {
+  "name": "Psylocke",
+  "cls": "Mutant",
+  "released": "2017-03-16",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "D",
+  "def": "D"
+ },
+ {
+  "name": "Punisher",
+  "cls": "Skill",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {
+   "Wither": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "D",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Punisher 2099",
+  "cls": "Tech",
+  "released": "2017-06-29",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "Purgatory",
+  "cls": "Mystic",
+  "released": "2021-06-10",
+  "upcoming": false,
+  "imm": {
+   "Bleed": "Dormammu, Magik, Mephisto, The Hood",
+   "Incinerate": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "D"
+ },
+ {
+  "name": "Quake",
+  "cls": "Science",
+  "released": "2016-09-29",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueAccuracy": true
+  },
+  "atk": "S+",
+  "def": "B"
+ },
+ {
+  "name": "Quicksilver",
+  "cls": "Science",
+  "released": "2022-08-26",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "missCounter": "At 300+ Momentum"
+  },
+  "atk": "B",
+  "def": "A"
+ },
+ {
+  "name": "Red Goblin",
+  "cls": "Cosmic",
+  "released": "2020-10-08",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true,
+   "Power Burn": true
+  },
+  "abil": {},
+  "atk": "D",
+  "def": "C"
+ },
+ {
+  "name": "Red Guardian",
+  "cls": "Science",
+  "released": "2020-05-28",
+  "upcoming": false,
+  "imm": {
+   "Buff": true
+  },
+  "abil": {
+   "slow": true
+  },
+  "atk": "S",
+  "def": "C"
+ },
+ {
+  "name": "Red Hulk",
+  "cls": "Science",
+  "released": "2016-04-28",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true,
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "C",
+  "threats": [
+   "Incinerate"
+  ]
+ },
+ {
+  "name": "Red Skull",
+  "cls": "Tech",
+  "released": "2018-08-02",
+  "upcoming": false,
+  "imm": {
+   "Ability Accuracy Reduction": true,
+   "Fate Seal": true,
+   "Nullify": true,
+   "Stagger": true
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "S"
+ },
+ {
+  "name": "Rhino",
+  "cls": "Science",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "S",
+  "threats": [
+   "Unstoppable"
+  ]
+ },
+ {
+  "name": "Rintrah",
+  "cls": "Mystic",
+  "released": "2022-05-12",
+  "upcoming": false,
+  "imm": {
+   "Stun": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Rocket Raccoon",
+  "cls": "Tech",
+  "released": "2015-03-05",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "D"
+ },
+ {
+  "name": "Rogue",
+  "cls": "Mutant",
+  "released": "2016-09-15",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "D",
+  "def": "C"
+ },
+ {
+  "name": "Ronan",
+  "cls": "Cosmic",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "D",
+  "def": "D"
+ },
+ {
+  "name": "Ronin",
+  "cls": "Skill",
+  "released": "2019-05-02",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "purify": true
+  },
+  "atk": "C",
+  "def": "D",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Ruby Thursday",
+  "cls": "Tech",
+  "released": "2026-04-16",
+  "upcoming": false,
+  "imm": {
+   "Delirium": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "S"
+ },
+ {
+  "name": "Sabretooth",
+  "cls": "Mutant",
+  "released": "2018-03-29",
+  "upcoming": false,
+  "imm": {
+   "Coldsnap": true,
+   "Frostbite": true
+  },
+  "abil": {},
+  "atk": "D",
+  "def": "B",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Sandman",
+  "cls": "Science",
+  "released": "2023-04-27",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Poison": true,
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "C"
+ },
+ {
+  "name": "Sasquatch",
+  "cls": "Mystic",
+  "released": "2020-07-23",
+  "upcoming": false,
+  "imm": {
+   "Armor Break": true,
+   "Frostbite": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "A"
+ },
+ {
+  "name": "Sauron",
+  "cls": "Mutant",
+  "released": "2022-01-27",
+  "upcoming": false,
+  "imm": {
+   "Poison": true,
+   "Power Steal": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "A"
+ },
+ {
+  "name": "Scarlet Witch",
+  "cls": "Mystic",
+  "released": "2021-06-07",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Scarlet Witch (Classic)",
+  "cls": "Mystic",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "B",
+  "def": "C"
+ },
+ {
+  "name": "Scorpion",
+  "cls": "Science",
+  "released": "2022-04-28",
+  "upcoming": false,
+  "imm": {
+   "Poison": true,
+   "Rupture": true,
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "A",
+  "threats": [
+   "Poison"
+  ]
+ },
+ {
+  "name": "Scream",
+  "cls": "Cosmic",
+  "released": "2024-10-17",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Sentinel",
+  "cls": "Tech",
+  "released": "2018-03-01",
+  "upcoming": false,
+  "imm": {
+   "Armor Break": true,
+   "Bleed": true,
+   "Coldsnap": true,
+   "Frostbite": true,
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "S"
+ },
+ {
+  "name": "Sentry",
+  "cls": "Science",
+  "released": "2018-01-04",
+  "upcoming": false,
+  "imm": {
+   "Fate Seal": true,
+   "Incinerate": true,
+   "Nullify": true
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "D"
+ },
+ {
+  "name": "Sersi",
+  "cls": "Cosmic",
+  "released": "2021-11-11",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Shang-Chi",
+  "cls": "Skill",
+  "released": "2021-05-13",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "purify": "Cleanse",
+   "slow": true
+  },
+  "atk": "S",
+  "def": "D"
+ },
+ {
+  "name": "Shathra",
+  "cls": "Mystic",
+  "released": "2024-09-26",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Shatterstar",
+  "cls": "Mutant",
+  "released": "2026-06-25",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "A",
+  "def": "C"
+ },
+ {
+  "name": "She-Hulk",
+  "cls": "Science",
+  "released": "2016-03-03",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {
+   "slow": true
+  },
+  "atk": "A",
+  "def": "D"
+ },
+ {
+  "name": "She-Hulk (Deathless)",
+  "cls": "Science",
+  "released": "2024-12-20",
+  "upcoming": false,
+  "imm": {
+   "Poison": true,
+   "Rupture": "Thanos (Deathless)"
+  },
+  "abil": {
+   "missCounter": "While personal Fear is active"
+  },
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Shocker",
+  "cls": "Tech",
+  "released": "2023-04-13",
+  "upcoming": false,
+  "imm": {
+   "Concussion": true,
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Shuri",
+  "cls": "Tech",
+  "released": "2022-11-17",
+  "upcoming": false,
+  "imm": {
+   "Ability Accuracy Reduction": true,
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Silk",
+  "cls": "Science",
+  "released": "2023-07-20",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "slow": true
+  },
+  "atk": "S",
+  "def": "B",
+  "threats": [
+   "Evade"
+  ]
+ },
+ {
+  "name": "Silver Centurion",
+  "cls": "Tech",
+  "released": "2021-04-29",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "slow": true
+  },
+  "atk": "E",
+  "def": "C"
+ },
+ {
+  "name": "Silver Sable",
+  "cls": "Skill",
+  "released": "2024-05-30",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "missCounter": "Heavy attacks"
+  },
+  "atk": "C",
+  "def": "C"
+ },
+ {
+  "name": "Silver Samurai",
+  "cls": "Mutant",
+  "released": "2025-09-11",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "A",
+  "def": "C"
+ },
+ {
+  "name": "Silver Surfer",
+  "cls": "Cosmic",
+  "released": "2019-12-12",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "B"
+ },
+ {
+  "name": "Solvarch",
+  "cls": "Tech",
+  "released": "2025-08-14",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Crush": true,
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Sorcerer Supreme",
+  "cls": "Mystic",
+  "released": "2020-04-09",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "slow": true,
+   "staggerNullify": true
+  },
+  "atk": "B",
+  "def": "C"
+ },
+ {
+  "name": "Spider-Gwen",
+  "cls": "Science",
+  "released": "2015-11-12",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "slow": true
+  },
+  "atk": "C",
+  "def": "B",
+  "threats": [
+   "Evade"
+  ]
+ },
+ {
+  "name": "Spider-Ham",
+  "cls": "Science",
+  "released": "2020-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Spider-Man (Classic)",
+  "cls": "Science",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "B",
+  "threats": [
+   "Evade"
+  ]
+ },
+ {
+  "name": "Spider-Man (Miles Morales)",
+  "cls": "Science",
+  "released": "2016-01-07",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "B",
+  "threats": [
+   "Evade"
+  ]
+ },
+ {
+  "name": "Spider-Man (Pavitr Prabhakar)",
+  "cls": "Mystic",
+  "released": "2025-11-27",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S+",
+  "def": "B"
+ },
+ {
+  "name": "Spider-Man (Stark Enhanced)",
+  "cls": "Tech",
+  "released": "2017-07-06",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S+",
+  "def": "D",
+  "threats": [
+   "Evade"
+  ]
+ },
+ {
+  "name": "Spider-Man (Stealth Suit)",
+  "cls": "Skill",
+  "released": "2019-07-11",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "missCounter": "While opponent is Slowed",
+   "slow": true
+  },
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Spider-Man (Supreme)",
+  "cls": "Mystic",
+  "released": "2022-10-13",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "A"
+ },
+ {
+  "name": "Spider-Man (Symbiote)",
+  "cls": "Cosmic",
+  "released": "2015-09-10",
+  "upcoming": false,
+  "imm": {
+   "Heal Block": true,
+   "Power Burn": true,
+   "Power Drain": true
+  },
+  "abil": {
+   "trueStrike": "Synergy with Shocker"
+  },
+  "atk": "A",
+  "def": "C"
+ },
+ {
+  "name": "Spider-Man 2099",
+  "cls": "Science",
+  "released": "2021-08-12",
+  "upcoming": false,
+  "imm": {
+   "Buff": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "C"
+ },
+ {
+  "name": "Spider-Man Noir",
+  "cls": "Skill",
+  "released": "2026-10-01",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Spider-Punk",
+  "cls": "Science",
+  "released": "2024-04-25",
+  "upcoming": false,
+  "imm": {
+   "Concussion": true,
+   "Reverse Control": "Prowler",
+   "Rupture": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "C"
+ },
+ {
+  "name": "Spider-Slayer (J. Jonah Jameson)",
+  "cls": "Tech",
+  "released": "2026-01-15",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Poison": true
+  },
+  "abil": {
+   "slow": true
+  },
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Spider-Woman (Jessica Drew)",
+  "cls": "Science",
+  "released": "2025-04-17",
+  "upcoming": false,
+  "imm": {
+   "Neutralize": true,
+   "Poison": true,
+   "Power Steal": true
+  },
+  "abil": {},
+  "atk": "S+",
+  "def": "S"
+ },
+ {
+  "name": "Spiral",
+  "cls": "Mystic",
+  "released": "2024-11-14",
+  "upcoming": false,
+  "imm": {
+   "Falter": true,
+   "Reverse Control": "Gambit, Rogue"
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Spot",
+  "cls": "Science",
+  "released": "2022-10-27",
+  "upcoming": false,
+  "imm": {
+   "Buff": true,
+   "Stun": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Squirrel Girl",
+  "cls": "Skill",
+  "released": "2020-01-09",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueAccuracy": true
+  },
+  "atk": "C",
+  "def": "D"
+ },
+ {
+  "name": "Star-Lord",
+  "cls": "Tech",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "D",
+  "def": "D"
+ },
+ {
+  "name": "Star-Lord (Kitty Pryde)",
+  "cls": "Tech",
+  "released": "2026-11-09",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Star-Lord (Stellar-Forged)",
+  "cls": "Skill",
+  "released": "2026-01-29",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Storm",
+  "cls": "Mutant",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {
+   "Coldsnap": "Storm (Pyramid X)",
+   "Incinerate": "Storm (Pyramid X)",
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "D"
+ },
+ {
+  "name": "Storm (Pyramid X)",
+  "cls": "Mutant",
+  "released": "2020-04-23",
+  "upcoming": false,
+  "imm": {
+   "Coldsnap": true,
+   "Frostbite": true
+  },
+  "abil": {
+   "slow": true
+  },
+  "atk": "B",
+  "def": "A"
+ },
+ {
+  "name": "Stryfe",
+  "cls": "Mutant",
+  "released": "2021-01-28",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "Sunspot",
+  "cls": "Mutant",
+  "released": "2019-08-08",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "C",
+  "threats": [
+   "Incinerate"
+  ]
+ },
+ {
+  "name": "Super-Skrull",
+  "cls": "Cosmic",
+  "released": "2021-02-25",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true,
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "Superior Iron Man",
+  "cls": "Cosmic",
+  "released": "2015-02-19",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "D"
+ },
+ {
+  "name": "Symbiote Supreme",
+  "cls": "Mystic",
+  "released": "2018-10-11",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "A",
+  "def": "D"
+ },
+ {
+  "name": "Taskmaster",
+  "cls": "Skill",
+  "released": "2017-12-07",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "ignoreEvade": true
+  },
+  "atk": "D",
+  "def": "C"
+ },
+ {
+  "name": "Terrax",
+  "cls": "Cosmic",
+  "released": "2020-03-26",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Shock": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "S"
+ },
+ {
+  "name": "Thanos",
+  "cls": "Cosmic",
+  "released": "2016-08-17",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "E",
+  "def": "D"
+ },
+ {
+  "name": "Thanos (Deathless)",
+  "cls": "Cosmic",
+  "released": "2025-01-08",
+  "upcoming": false,
+  "imm": {
+   "Coldsnap": true,
+   "Frostbite": true,
+   "Poison": true,
+   "Power Burn": "Vision (Deathless)",
+   "Power Drain": "Vision (Deathless)"
+  },
+  "abil": {
+   "missCounter": "With Panic debuff"
+  },
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "The Champion",
+  "cls": "Cosmic",
+  "released": "2018-11-08",
+  "upcoming": false,
+  "imm": {
+   "Fate Seal": true,
+   "Heal Block": true,
+   "Petrify": true
+  },
+  "abil": {
+   "trueAccuracy": true
+  },
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "The Destroyer",
+  "cls": "Mystic",
+  "released": "2024-03-28",
+  "upcoming": false,
+  "imm": {
+   "Armor Break": true,
+   "Bleed": true,
+   "Infuriate": true,
+   "Intimidate": true,
+   "Poison": true,
+   "Slow": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "The Hood",
+  "cls": "Mystic",
+  "released": "2017-02-02",
+  "upcoming": false,
+  "imm": {
+   "Bleed": "Purgatory",
+   "Stun": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "C"
+ },
+ {
+  "name": "The Leader",
+  "cls": "Science",
+  "released": "2024-08-01",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "The Maker",
+  "cls": "Tech",
+  "released": "2025-07-10",
+  "upcoming": false,
+  "imm": {
+   "Neuroshock": true,
+   "Reverse Control": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "The Overseer",
+  "cls": "Science",
+  "released": "2021-06-24",
+  "upcoming": false,
+  "imm": {
+   "Fate Seal": true,
+   "Neutralize": "Spider-Man (Supreme)",
+   "Nullify": true,
+   "Poison": true,
+   "Reverse Control": "Hulk, Hulk (Immortal), Hulk (Ragnarok), Joe Fixit",
+   "Stagger": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "The Serpent",
+  "cls": "Cosmic",
+  "released": "2024-03-14",
+  "upcoming": false,
+  "imm": {
+   "Coldsnap": true,
+   "Death": true,
+   "Fate Seal": true,
+   "Heal Block": true,
+   "Power Lock": true,
+   "Special Lock": true
+  },
+  "abil": {
+   "trueFocus": true
+  },
+  "atk": "S+",
+  "def": "S"
+ },
+ {
+  "name": "Thing",
+  "cls": "Science",
+  "released": "2019-01-10",
+  "upcoming": false,
+  "imm": {
+   "Armor Break": true,
+   "Armor Shattered": true,
+   "Bleed": true,
+   "Fate Seal": true,
+   "Nullify": true,
+   "Shock": true,
+   "Stagger": true
+  },
+  "abil": {},
+  "atk": "D",
+  "def": "S"
+ },
+ {
+  "name": "Thing (Victorious)",
+  "cls": "Science",
+  "released": "2026-11-19",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Thor",
+  "cls": "Cosmic",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "D"
+ },
+ {
+  "name": "Thor (Jane Foster)",
+  "cls": "Mystic",
+  "released": "2015-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "D"
+ },
+ {
+  "name": "Thor (Ragnarok)",
+  "cls": "Skill",
+  "released": "2017-11-09",
+  "upcoming": false,
+  "imm": {
+   "Shock": true,
+   "Wither": true
+  },
+  "abil": {},
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "Tigra",
+  "cls": "Mystic",
+  "released": "2020-06-11",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueAccuracy": true
+  },
+  "atk": "S",
+  "def": "A"
+ },
+ {
+  "name": "Titania",
+  "cls": "Science",
+  "released": "2022-09-15",
+  "upcoming": false,
+  "imm": {
+   "Bleed": "Absorbing Man",
+   "Buff": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Toad",
+  "cls": "Mutant",
+  "released": "2022-01-13",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {
+   "slow": true
+  },
+  "atk": "B",
+  "def": "A"
+ },
+ {
+  "name": "Ultron",
+  "cls": "Tech",
+  "released": "2015-06-04",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Poison": true,
+   "Slow": true
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "B"
+ },
+ {
+  "name": "Ultron (Classic)",
+  "cls": "Tech",
+  "released": "2016-08-17",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Poison": true
+  },
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Unstoppable Colossus",
+  "cls": "Mystic",
+  "released": "2015-02-25",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true
+  },
+  "abil": {},
+  "atk": "E",
+  "def": "C",
+  "threats": [
+   "Unstoppable"
+  ]
+ },
+ {
+  "name": "Valkyrie",
+  "cls": "Skill",
+  "released": "2022-07-28",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "S",
+  "def": "C"
+ },
+ {
+  "name": "Venom",
+  "cls": "Cosmic",
+  "released": "2015-10-29",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "staggerNullify": true,
+   "trueStrike": true
+  },
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Venom the Duck",
+  "cls": "Cosmic",
+  "released": "2018-10-16",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "C"
+ },
+ {
+  "name": "Venompool",
+  "cls": "Cosmic",
+  "released": "2016-02-18",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": "Human Torch, Red Hulk, Sunspot",
+   "Special Lock": "Spider-Man (Supreme)"
+  },
+  "abil": {
+   "staggerNullify": true
+  },
+  "atk": "B",
+  "def": "D"
+ },
+ {
+  "name": "Vision",
+  "cls": "Tech",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "D",
+  "def": "C"
+ },
+ {
+  "name": "Vision (Aarkus)",
+  "cls": "Cosmic",
+  "released": "2019-09-19",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "aar": true
+  },
+  "atk": "C",
+  "def": "A"
+ },
+ {
+  "name": "Vision (Age of Ultron)",
+  "cls": "Tech",
+  "released": "2015-05-14",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "D",
+  "def": "D"
+ },
+ {
+  "name": "Vision (Deathless)",
+  "cls": "Tech",
+  "released": "2024-07-20",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Coldsnap": true,
+   "Frostbite": true,
+   "Poison": true,
+   "Reverse Control": "Thanos (Deathless)"
+  },
+  "abil": {},
+  "atk": null,
+  "def": null
+ },
+ {
+  "name": "Viv Vision",
+  "cls": "Tech",
+  "released": "2023-03-16",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Fate Seal": true,
+   "Nullify": true,
+   "Poison": true,
+   "Reverse Control": true,
+   "Stun": true
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "A"
+ },
+ {
+  "name": "Void",
+  "cls": "Science",
+  "released": "2018-01-18",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Vox",
+  "cls": "Cosmic",
+  "released": "2023-08-31",
+  "upcoming": false,
+  "imm": {
+   "Poison": true,
+   "Power Burn": true,
+   "Power Drain": true,
+   "Power Lock": true,
+   "Special Lock": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "C"
+ },
+ {
+  "name": "Vulture",
+  "cls": "Tech",
+  "released": "2017-07-20",
+  "upcoming": false,
+  "imm": {
+   "Incinerate": true,
+   "Nullify": "Prowler",
+   "Poison": "Sentry, Ultron, War Machine",
+   "Shock": "Kingpin, Masacre, Yellow Jacket"
+  },
+  "abil": {},
+  "atk": "D",
+  "def": "C"
+ },
+ {
+  "name": "War Machine",
+  "cls": "Tech",
+  "released": "2015-08-13",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "D"
+ },
+ {
+  "name": "Warlock",
+  "cls": "Tech",
+  "released": "2019-08-22",
+  "upcoming": false,
+  "imm": {
+   "Bleed": true,
+   "Coldsnap": true,
+   "Frostbite": true,
+   "Poison": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Wasp",
+  "cls": "Science",
+  "released": "2018-07-05",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "Wave",
+  "cls": "Science",
+  "released": "2026-05-28",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "A",
+  "def": "A"
+ },
+ {
+  "name": "Werewolf By Night",
+  "cls": "Mystic",
+  "released": "2023-10-27",
+  "upcoming": false,
+  "imm": {
+   "Heal Block": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "White Tiger",
+  "cls": "Mystic",
+  "released": "2024-02-01",
+  "upcoming": false,
+  "imm": {
+   "Nullify": true
+  },
+  "abil": {},
+  "atk": "A",
+  "def": "B"
+ },
+ {
+  "name": "Wiccan",
+  "cls": "Mystic",
+  "released": "2022-06-30",
+  "upcoming": false,
+  "imm": {
+   "Armor Break": true,
+   "Reverse Control": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Winter Soldier",
+  "cls": "Skill",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "trueStrike": "Synergy with Captain America (Sam Wilson)"
+  },
+  "atk": "D",
+  "def": "D",
+  "threats": [
+   "Shock"
+  ]
+ },
+ {
+  "name": "Wolverine",
+  "cls": "Mutant",
+  "released": "2014-12-10",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "D",
+  "def": "D",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Wolverine (Weapon X)",
+  "cls": "Mutant",
+  "released": "2020-03-11",
+  "upcoming": false,
+  "imm": {
+   "Petrify": true
+  },
+  "abil": {},
+  "atk": "B",
+  "def": "S",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Wolverine (X-23)",
+  "cls": "Mutant",
+  "released": "2016-03-17",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "C",
+  "def": "D",
+  "threats": [
+   "Bleed"
+  ]
+ },
+ {
+  "name": "Wong",
+  "cls": "Mystic",
+  "released": "2022-05-26",
+  "upcoming": false,
+  "imm": {},
+  "abil": {},
+  "atk": "B",
+  "def": "B"
+ },
+ {
+  "name": "Yelena Belova",
+  "cls": "Skill",
+  "released": "2025-05-18",
+  "upcoming": false,
+  "imm": {
+   "Poison": true
+  },
+  "abil": {
+   "missCounter": "In Elimination Mode"
+  },
+  "atk": "S",
+  "def": "S"
+ },
+ {
+  "name": "Yellowjacket",
+  "cls": "Science",
+  "released": "2015-07-30",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "slow": true
+  },
+  "atk": "C",
+  "def": "B"
+ },
+ {
+  "name": "Yondu",
+  "cls": "Tech",
+  "released": "2017-05-25",
+  "upcoming": false,
+  "imm": {
+   "Concussion": true
+  },
+  "abil": {},
+  "atk": "S",
+  "def": "B"
+ },
+ {
+  "name": "Ægon",
+  "cls": "Skill",
+  "released": "2018-11-22",
+  "upcoming": false,
+  "imm": {},
+  "abil": {
+   "purify": "After 100-hit combo",
+   "trueAccuracy": "After 150-hit combo"
+  },
+  "atk": "A",
+  "def": "D"
+ }
+]

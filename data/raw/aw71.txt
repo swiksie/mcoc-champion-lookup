@@ -1,0 +1,201 @@
+# map|node|section|boost|buffs (;)|defenders (;)
+easy|1|Path 1|75/25|Life Transfer|Namor;Phoenix;War Machine
+easy|7|Path 1|75/25|Enhanced Abilities|Cable;Ultron;Anti-Venom
+easy|13|Path 1|75/25|Life Transfer|Sabretooth;Nebula;Angela
+easy|19|Path 1|100/50|Recovery 50|Scarlet Witch (Classic);Toad;King Groot
+easy|25|Path 1|100/50|Indomitable|Black Widow (Claire Voyant);Kushala;Mangog
+easy|31|Path 1|100/50|Recovery 50|Loki;Wong;Symbiote Supreme
+easy|2|Path 2|75/25|Physical Resistance 20|Sasquatch;Man-Thing;Sorcerer Supreme
+easy|8|Path 2|75/25|Energy Resistance 10|The Destroyer;America Chavez;Tigra
+easy|14|Path 2|75/25|Armor 20|Warlock;Guardian;Iron Man (Infamous)
+easy|20|Path 2|100/50|Breakthrough|Punisher 2099;Ironheart;Howard the Duck
+easy|26|Path 2|100/50|Energy Resistance 20|Bastion;Silver Centurion;Psycho-Man
+easy|29|Path 2|100/50|Breakthrough|Green Goblin;Hulkbuster;Iron Man
+easy|3|Path 3|75/25|Cornered 1|Ant-Man;She-Hulk (Deathless);Abomination
+easy|9|Path 3|75/25|Sadist 1|Hulk (Ragnarok);Spider-Man (Miles Morales);Yellowjacket
+easy|15|Path 3|75/25|Tranquility 2|Spider-Man (Classic);Mister Fantastic;Spider-Gwen
+easy|21|Path 3|100/50|Cornered 2|Invisible Woman;Joe Fixit;Hulk (Immortal)
+easy|27|Path 3|100/50|Sadist 2|Wasp;Doctor Octopus;Dragon Man
+easy|30|Path 3|100/50|Redoubled Determination 1|Rintrah;Void;Galan
+easy|4|Path 4|75/25|Enhanced Energy Attacks|Unstoppable Colossus;Silver Sable;Spider-Man (Stark Enhanced)
+easy|10|Path 4|75/25|Enhanced Critical Buffs|Jabari Panther;Ikaris;Nimrod
+easy|16|Path 4|75/25|Enhanced Fury|Silver Samurai;Dazzler;Dani Moonstar
+easy|22|Path 4|100/50|Enhanced Special 1|Sauron;Deadpool (X-Force);Cyclops (Blue Team)
+easy|28|Path 4|100/50|Opportunist 2|Storm;Stryfe;Professor X
+easy|34|Path 4|100/50|Aggression: Fury|Nightcrawler;Jubilee;Magneto (House of X)
+easy|5|Path 5|75/25|Energized 1|Agent Venom;Night Thrasher;Elsa Bloodstone
+easy|11|Path 5|75/25|Plagued Mind 1|Kate Bishop;Mantis;Mr. Knight
+easy|17|Path 5|75/25|Kinetic Reactor|Masacre;Valkyrie;Moondragon
+easy|23|Path 5|100/50|Special 2 Bias|Daredevil (Hell's Kitchen);Mole Man;Black Cat
+easy|29|Path 5|100/50|Improved Power Gain 1|King Groot (Deathless);Venom the Duck;Thanos
+easy|35|Path 5|100/50|Kinetic Transference 1|Venom;Hela;Odin
+easy|6|Path 6|75/25|Poison Immunity|Silver Surfer;Beta Ray Bill;Vox
+easy|12|Path 6|75/25|Armor Break Immunity|Captain Marvel;Hyperion;Red Goblin
+easy|18|Path 6|75/25|Bleed Immunity|Guillotine;Guillotine (Deathless);Morningstar
+easy|24|Path 6|100/50|Limited Immunity 1|Silk;Spider-Man (Classic);Spider-Man 2099
+easy|30|Path 6|100/50|Force of Will|Archangel;Omega Red;Psylocke
+easy|36|Path 6|100/50|Mighty-Charge 1|Cull Obsidian;Corvus Glaive;Proxima Midnight
+easy|37|Mini boss 1|100/100|Cornered 2;Enhanced Special 1|Kraven;Spider-Man (Supreme);Cassandra Nova
+easy|38|Mini boss 1|100/100|Kinetic Reactor;Opportunist 2|Thor (Ragnarok);M.O.D.O.K.;Mordo
+easy|39|Mini boss 1|100/100|Plagued Mind 1;Bleed Immunity|Nova;Cosmic Ghost Rider;Spider-Man (Symbiote)
+easy|40|Mini boss 2|100/100|Life Transfer;Armor 20|Wave;Hobgoblin (Phil Urich);Ghost Rider
+easy|41|Mini boss 2|100/100|Recovery 50;Physical Resistance 20|The Hood;Spot;Shuri
+easy|42|Mini boss 2|100/100|Kinetic Transference 1;Limited Immunity 1|Storm (Pyramid X);Doctor Bong;Spider-Punk
+easy|43|Mini boss 3|100/100|Bleed Immunity;Empowered Immunity|The Leader;The Overseer;Mister Negative
+easy|44|Mini boss 3|100/100|Immunity (All)|Captain America (Sam Wilson);Viv Vision;Omega Sentinel
+easy|45|Mini boss 3|100/100|Poison Immunity;Empowered Immunity|M'Baku;Taskmaster;Black Widow (Deadly Origin)
+easy|46|Final boss side 1|100/150|Redoubled Determination 2|White Tiger;Werewolf By Night;Purgatory
+easy|48|Final boss side 1|100/150|Enhanced Special 2;Power Focus 2|Lizard;Franken-Castle;Phyla-Vell
+easy|47|Final boss side 2|100/150|Electric Fluctuations 2;Enhanced Special 2|Scream;Hercules;Gladiator
+easy|49|Final boss side 2|100/150|Enhanced Special 1;Power Focus 1|Shatterstar;Blue Marvel;Madelyne Pryor
+easy|50|Final boss|100/300|Healthy Disposition;Physical Resistance 20|Doctor Doom
+inter|1|Path 1|100/50|Personal Space (Healing);Always Forward|Namor;Phoenix;War Machine
+inter|10|Path 1|100/75|Masochism Over Time 1;Indomitable|Cable;Ultron;Anti-Venom
+inter|19|Path 1|125/75|High Energy Diet 1;Indomitable|Sabretooth;Nebula;Angela
+inter|28|Path 1|125/100|Buffet Over Time 1;Indomitable|Scarlet Witch (Classic);Toad;King Groot
+inter|2|Path 2|100/50|Combat Déjà vu – Placebo 1;Prey on the Feeble 1|Black Widow (Claire Voyant);Kushala;Mangog
+inter|11|Path 2|100/75|Strike Counter – Amplify|Loki;Wong;Symbiote Supreme
+inter|20|Path 2|125/75|Strike Counter – Vitality;Never Back Down 1;Always Forward|Sasquatch;Man-Thing;Sorcerer Supreme
+inter|29|Path 2|125/100|Personal Space (Placebo);Prey on the Weak 2;Limber 10|The Destroyer;America Chavez;Tigra
+inter|3|Path 3|100/50|Sloped Armor 1;Chitinous Thorns|Warlock;Guardian;Iron Man (Infamous)
+inter|12|Path 3|100/75|Strike Counter – Combat Power Rate|Punisher 2099;Ironheart;Howard the Duck
+inter|21|Path 3|125/75|Encroaching Stun 1;Reluctant Retaliation 1|Bastion;Silver Centurion;Psycho-Man
+inter|30|Path 3|125/100|Combat Déjà vu – Disintegration|Green Goblin;Hulkbuster;Iron Man
+inter|4|Path 4|100/50|Steady Buildup – Reverse Controls|Ant-Man;She-Hulk (Deathless);Abomination
+inter|13|Path 4|100/75|Steady Now (Severe Unsteady) 1|Hulk (Ragnarok);Spider-Man (Miles Morales);Yellowjacket
+inter|22|Path 4|125/75|Steady Buildup – Fury;Special Burst Trauma (Severe) 1|Spider-Man (Classic);Mister Fantastic;Spider-Gwen
+inter|31|Path 4|125/100|Painful Retreat 1;Heal Block (Debuff)|Invisible Woman;Joe Fixit;Hulk (Immortal)
+inter|5|Path 5|100/50|Ebb and Flow – Knockdown;Obstinate Charge 1;Bolster Energy 1|Wasp;Doctor Octopus;Dragon Man
+inter|14|Path 5|100/75|Ebb and Flow – Knockdown|Rintrah;Void;Galan
+inter|23|Path 5|125/75|Ebb and Flow – Intercept;Now You See Me 1|Unstoppable Colossus;Silver Sable;Spider-Man (Stark Enhanced)
+inter|32|Path 5|125/100|Ebb and Flow – Intercept;Mighty-Charge 1|Jabari Panther;Ikaris;Nimrod
+inter|6|Path 6|100/50|Arrogance 1;Power Thief – Power Efficiency|Silver Samurai;Dazzler;Dani Moonstar
+inter|15|Path 6|100/75|Spinning Wheels (Exhaustion) 1;Dirty Work 1|Sauron;Deadpool (X-Force);Cyclops (Blue Team)
+inter|24|Path 6|125/75|Daunting Doom 1;Critical Setup|Storm;Stryfe;Professor X
+inter|33|Path 6|125/100|Combat Déjà vu – Prowess;Prowess Puncture 1|Nightcrawler;Jubilee;Magneto (House of X)
+inter|7|Path 7|100/50|Second Wind (Damage Reflection) 1|Agent Venom;Night Thrasher;Elsa Bloodstone
+inter|16|Path 7|100/75|Special Burst Tranquilize 1;Physical Resistance 20|Kate Bishop;Mantis;Mr. Knight
+inter|25|Path 7|125/75|Thorns (Physical) 1|Masacre;Valkyrie;Moondragon
+inter|34|Path 7|125/100|Second Wind (Unblockable) 1;Power Creep 1|Daredevil (Hell's Kitchen);Mole Man;Black Cat
+inter|8|Path 8|100/50|Rage (Glance) 1|King Groot (Deathless);Venom the Duck;Thanos
+inter|17|Path 8|100/75|Energetic Exercise 1;Limber 10;Gifted (Ability Accuracy) 1|Venom;Hela;Odin
+inter|26|Path 8|125/75|Combat Déjà vu – Intensify;Supercharge 1|Silver Surfer;Beta Ray Bill;Vox
+inter|35|Path 8|125/100|Inevitable Power (Power Efficiency) 3;Make A Stand 1|Captain Marvel;Hyperion;Red Goblin
+inter|9|Path 9|100/50|Biohazard;Blood in the Water 1|Guillotine;Guillotine (Deathless);Morningstar
+inter|18|Path 9|100/75|Biohazard;Power Focus 1|Silk;Spider-Man (Classic);Spider-Man 2099
+inter|27|Path 9|125/75|Hazard Shift – Shock and Bleed|Archangel;Omega Red;Psylocke
+inter|36|Path 9|125/100|Hazard Shift – Shock and Bleed|Cull Obsidian;Corvus Glaive;Proxima Midnight
+inter|37|Mini boss 1|150/75|Root or Rooted|Kraven;Spider-Man (Supreme);Cassandra Nova
+inter|38|Mini boss 1|150/75|Ebb and Flow – Knockdown;Right Back At It 1|Thor (Ragnarok);M.O.D.O.K.;Mordo
+inter|39|Mini boss 1|150/75|Rich get Richer 1;Steady Perseverance 1|Nova;Cosmic Ghost Rider;Spider-Man (Symbiote)
+inter|40|Mini boss 2|150/75|Mix Master|Wave;Hobgoblin (Phil Urich);Ghost Rider
+inter|41|Mini boss 2|150/75|Scared Stiff 1;Power Focus 2|The Hood;Spot;Shuri
+inter|42|Mini boss 2|150/75|Power Snack 1;One Too Many Hits 1|Storm (Pyramid X);Doctor Bong;Spider-Punk
+inter|43|Mini boss 3|150/75|Hazard Shift – Incinerate, Shock;Empathic Lock 1|The Leader;The Overseer;Mister Negative
+inter|44|Mini boss 3|150/75|Hazard Shift – Incinerate, Poison;Limber 10|Captain America (Sam Wilson);Viv Vision;Omega Sentinel
+inter|45|Mini boss 3|150/75|Hazard Shift – Shock and Bleed;Conflictor 1|M'Baku;Taskmaster;Black Widow (Deadly Origin)
+inter|46|Final boss side 1|100/200|Aspect of Evolution;Enhanced Special 2|White Tiger;Werewolf By Night;Purgatory
+inter|48|Final boss side 1|100/200|Safeguard;Stunning Reflection (Bleed, Shock)|Lizard;Franken-Castle;Phyla-Vell
+inter|47|Final boss side 2|100/200|Missing in Action 1;Fight or Flight|Scream;Hercules;Gladiator
+inter|49|Final boss side 2|100/200|Polka Dot Power! (Passive);Stunning Reflection (Poison, Incinerate)|Shatterstar;Blue Marvel;Madelyne Pryor
+inter|50|Final boss|100/500|Healthy Disposition;Adaptive (Passive)|Doctor Doom
+heroic|1|Path 1|150/75|Drip Feed 1;Resistance is Futile 1;Personal Space (Healing);Always Forward|Hulk (Immortal);Sasquatch;Sauron
+challenger|1|Path 1|150/75|Drip Feed 2;Resistance is Futile 2;Personal Space (Healing)|Hulk (Immortal);Sasquatch;Sauron
+heroic|10|Path 1|150/75|Reinvigorated (Fury) 1;Masochism Over Time 2;Indomitable|Bishop;Sersi;Wiccan
+challenger|10|Path 1|150/100|Reinvigorated (Fury) 2;Masochism Over Time 2;Indomitable|Bishop;Sersi;Wiccan
+heroic|19|Path 1|150/100|High Energy Diet 1;Indomitable|Anti-Venom;Sabretooth;Green Goblin
+challenger|19|Path 1|200/100|Reinvigorated (Unblockable) 1;High Energy Diet 1;Indomitable|Anti-Venom;Sabretooth;Green Goblin
+heroic|28|Path 1|150/125|Reinvigorated (Unblockable) 1;Buffet Over Time 2;Indomitable|Lady Deathstrike;Wolverine (Weapon X);Werewolf By Night
+challenger|28|Path 1|200/150|Reinvigorated (Unblockable) 1;Buffet Over Time 2;Arc Overload 2.0;Indomitable|Lady Deathstrike;Wolverine (Weapon X);Werewolf By Night
+heroic|2|Path 2|150/50|Combat Déjà vu – Placebo 2;Prey on the Feeble 1|Doctor Strange;Wong;Mordo
+challenger|2|Path 2|150/75|Special Burst (Neutralize) (AVA) 1;Combat Déjà vu – Placebo 2;Prey on the Feeble 1|Doctor Strange;Wong;Mordo
+heroic|11|Path 2|150/75|Strike Counter – Amplify;Encroaching Root 1|Hyperion;Thor (Ragnarok);Havok
+challenger|11|Path 2|150/100|Strike Counter – Amplify;Encroaching Root 2|Hyperion;Thor (Ragnarok);Havok
+heroic|20|Path 2|150/100|Strike Counter – Vitality;Never Back Down 1;Use it, or Lose It 1|Man-Thing;Absorbing Man;Mephisto
+challenger|20|Path 2|200/100|Strike Counter – Vitality;Never Back Down 2;Use it, or Lose It 1;Always Forward|Man-Thing;Absorbing Man;Mephisto
+heroic|29|Path 2|150/125|Personal Space (Placebo);Prey on the Weak 3;Limber 10;Subterfuge – Special|*
+challenger|29|Path 2|200/150|Combat Déjà vu – Disintegration;Personal Space (Placebo);Prey on the Weak 4;Limber 20;E.M.P. Modification|*
+heroic|3|Path 3|150/50|Sloped Armor 2;Chitinous Thorns|Captain America (Sam Wilson);Ant-Man (Future);Red Skull
+challenger|3|Path 3|150/75|Sloped Armor 2;Chitinous Thorns;Enhanced Bleed (40)|Captain America (Sam Wilson);Ant-Man (Future);Red Skull
+heroic|12|Path 3|150/75|Strike Counter – Combat Power Rate;Sixth Sense 1|Dust;Korg;Knull
+challenger|12|Path 3|150/100|Strike Counter – Combat Power Rate;Sixth Sense 2|Dust;Korg;Knull
+heroic|21|Path 3|150/100|Encroaching Stun 2;Reluctant Retaliation 2;Overwhelming Odds 1|Iron Man;Viv Vision;Omega Sentinel
+challenger|21|Path 3|200/100|Encroaching Stun 3;Reluctant Retaliation 2;Overwhelming Odds 2|Iron Man;Viv Vision;Omega Sentinel
+heroic|30|Path 3|150/125|Combat Déjà vu – Disintegration;Safeguard|*
+challenger|30|Path 3|200/150|Combat Déjà vu – Disintegration;Cold Turkey 2;Safeguard|*
+heroic|4|Path 4|150/50|Steady Buildup – Reverse Controls;Calcify 1|The Leader;Abomination (Immortal);Quicksilver
+challenger|4|Path 4|150/75|Steady Buildup – Reverse Controls;Calcify 2|The Leader;Abomination (Immortal);Quicksilver
+heroic|13|Path 4|150/75|Steady Now (Severe Unsteady) 2|Gentle;Arcade;Spiral
+challenger|13|Path 4|150/100|Steady Now (Severe Unsteady) 2;Intercept (Suppression) 1|Gentle;Arcade;Spiral
+heroic|22|Path 4|150/100|Steady Buildup – Fury;Special Burst Trauma (Severe) 1;Daunting Taunting 1|Joe Fixit;Count Nefaria;Mister Fantastic
+challenger|22|Path 4|200/100|Steady Buildup – Fury;Special Burst Trauma (Severe) 1;Daunting Taunting 1|Joe Fixit;Count Nefaria;Mister Fantastic
+heroic|31|Path 4|150/125|Painful Retreat 2;Heal Block (Debuff)|*
+challenger|31|Path 4|200/150|Steady Buildup – Unblockable;Painful Retreat 2;Heal Block (Debuff)|*
+heroic|5|Path 5|150/50|Ebb and Flow – Knockdown;Obstinate Charge 1;Bolster Energy 2|Iron Man (Infinity War);Hit-Monkey;Hercules
+challenger|5|Path 5|150/75|Ebb and Flow – Knockdown;Obstinate Charge 2;Bolster Energy 2|Iron Man (Infinity War);Hit-Monkey;Hercules
+heroic|14|Path 5|150/75|Ebb and Flow – Knockdown;Aggression (Precision)|Darkhawk;Professor X;Nick Fury
+challenger|14|Path 5|150/100|Ebb and Flow – Knockdown;Aggression (Precision);Heavy-Hitter|Darkhawk;Professor X;Nick Fury
+heroic|23|Path 5|150/100|Ebb and Flow – Intercept;Now You See Me 2|Black Cat;Spider-Punk;Dazzler
+challenger|23|Path 5|200/100|Ebb and Flow – Intercept;Now You See Me 2|Black Cat;Spider-Punk;Dazzler
+heroic|32|Path 5|150/125|Ebb and Flow – Intercept;Mighty-Charge 1|Killmonger;Nova;Agatha Harkness
+challenger|32|Path 5|200/150|Ebb and Flow – Intercept;Mighty-Charge 1|Killmonger;Nova;Agatha Harkness
+heroic|6|Path 6|150/75|Arrogance 2;Power Thief – Power Efficiency|Mister Sinister;Sauron;Toad
+challenger|6|Path 6|150/75|Arrogance 2;Power Thief – Power Efficiency|Mister Sinister;Sauron;Toad
+heroic|15|Path 6|150/75|Spinning Wheels (Exhaustion) 2;Dirty Work 2|Baron Zemo;Gorr;Madelyne Pryor
+challenger|15|Path 6|200/100|Spinning Wheels (Exhaustion) 2;Dirty Work 2;Phantom Pain 1|Baron Zemo;Gorr;Madelyne Pryor
+heroic|24|Path 6|150/100|Daunting Doom 1;Fisticuffs 2;Critical Setup|Emma Frost;Cassandra Nova;Stryfe
+challenger|24|Path 6|200/100|Daunting Doom 2;Fisticuffs 2;Critical Setup|Emma Frost;Cassandra Nova;Stryfe
+heroic|33|Path 6|150/125|Combat Déjà vu – Prowess;Prowess Puncture 1;Conflictor 1|*
+challenger|33|Path 6|200/150|Combat Déjà vu – Prowess;Prowess Puncture 2;Conflictor 2|*
+heroic|7|Path 7|150/50|Second Wind (Damage Reflection) 2;Attacker Special Burst Lock Down 1|Chee'ilth;Doctor Bong;Jabari Panther
+challenger|7|Path 7|150/75|Second Wind (Damage Reflection) 2;Attacker Special Burst Lock Down 2|Chee'ilth;Doctor Bong;Jabari Panther
+heroic|16|Path 7|150/75|Special Burst Tranquilize 2;Physical Resistance 20|Scorpion;Mojo;Pixie
+challenger|16|Path 7|150/100|Special Burst Tranquilize 3;Blood in the Water 1;Physical Resistance 40|Scorpion;Mojo;Pixie
+heroic|25|Path 7|150/100|Thorns (Physical) 2;Be Like Water 1|Kingpin;Franken-Castle;Daredevil (Hell's Kitchen)
+challenger|25|Path 7|200/100|Thorns (Physical) 2;Be Like Water 2|Kingpin;Franken-Castle;Daredevil (Hell's Kitchen)
+heroic|34|Path 7|150/125|Second Wind (Unblockable) 2;Power Creep 1|*
+challenger|34|Path 7|200/150|Second Wind (Unblockable) 3;Power Creep 2|*
+heroic|8|Path 8|150/50|Rage (Glance) 1;Rise to Power 1|Phyla-Vell;Annihilus;Adam Warlock
+challenger|8|Path 8|150/75|Rage (Glance) 2;Rise to Power 2|Phyla-Vell;Annihilus;Adam Warlock
+heroic|17|Path 8|150/75|Energetic Exercise 2;Limber 20;Gifted (Ability Accuracy) 1|Northstar;Misty Knight;Nimrod
+challenger|17|Path 8|200/100|Energetic Exercise 3;Stun Immunity;Gifted (Ability Accuracy) 2|Northstar;Misty Knight;Nimrod
+heroic|26|Path 8|150/100|Combat Déjà vu – Intensify;Supercharge 2;Force of Will|Heimdall;Imperiosa;Super-Skrull
+challenger|26|Path 8|200/100|Combat Déjà vu – Intensify;Supercharge 2;Force of Will|Heimdall;Imperiosa;Super-Skrull
+heroic|35|Path 8|150/125|Inevitable Power (Power Efficiency) 3;Make A Stand 2;One Eye Open|*
+challenger|35|Path 8|200/150|Inevitable Power (Power Efficiency) 3;Make A Stand 2;One Eye Open;Overwhelming Odds 1|*
+heroic|9|Path 9|150/50|Hazard Shift – Incinerate and Poison;Feat of Indestructible 1|Spot;Mysterio;Ebony Maw
+challenger|9|Path 9|150/75|Hazard Shift – Rupture and Bleed;Power Efficiency|Spot;Mysterio;Ebony Maw
+heroic|18|Path 9|150/75|Hazard Shift – Incinerate and Poison;Power Focus 1|Iron Man (Infamous);Doctor Doom;Gladiator
+challenger|18|Path 9|150/100|Hazard Shift – Shock and Poison;Power Focus 1|Iron Man (Infamous);Doctor Doom;Gladiator
+heroic|27|Path 9|150/100|Hazard Shift – Shock and Bleed;Special 2 Bias|Spider-Man (Pavitr Prabhakar);Nightcrawler;Spider-Gwen
+challenger|27|Path 9|150/125|Hazard Shift – Shock and Bleed;Limber 10|Spider-Man (Pavitr Prabhakar);Nightcrawler;Spider-Gwen
+heroic|36|Path 9|200/100|Hazard Shift – Poison and Coldsnap;Power Focus 2|Wong;M.O.D.O.K.;Terrax
+challenger|36|Path 9|200/150|Hazard Shift – Incinerate and Bleed;One Eye Open|Wong;M.O.D.O.K.;Terrax
+heroic|37|Mini boss 1|200/100|Root or Rooted;Personal Space (Healing)|*
+challenger|37|Mini boss 1|200/150|Root or Rooted;Personal Space (Healing)|*
+heroic|38|Mini boss 1|200/100|Ebb and Flow – Knockdown;Right Back At It 2|*
+challenger|38|Mini boss 1|200/150|Ebb and Flow – Knockdown;Right Back At It 2;Aggression: Prowess|*
+heroic|39|Mini boss 1|200/100|Rich get Richer 2;Steady Perseverance 1|*
+challenger|39|Mini boss 1|200/150|Rich get Richer 3;Steady Perseverance 2;Footloose 1|*
+heroic|40|Mini boss 2|200/100|Obstinate Charge 1;Mix Master|*
+challenger|40|Mini boss 2|200/150|Obstinate Charge 2;Mix Master;Ticking Soul Bomb 1|*
+heroic|41|Mini boss 2|200/100|Scared Stiff 2;Power Focus 2;Bubble Shield 1|*
+challenger|41|Mini boss 2|200/150|Scared Stiff 3;Power Focus 2;Bubble Shield 2|*
+heroic|42|Mini boss 2|200/100|Power Snack 2;One Too Many Hits 2|*
+challenger|42|Mini boss 2|200/150|Steady Buildup – Unblockable;Power Snack 3;One Too Many Hits 2|*
+heroic|43|Mini boss 3|200/100|Hazard Shift – Incinerate, Shock;Empathic Lock 1|*
+challenger|43|Mini boss 3|200/150|Hazard Shift – Incinerate, Shock;Empathic Lock 1;Aggression: Prowess|*
+heroic|44|Mini boss 3|200/100|Hazard Shift – Incinerate, Poison;Limber 20|*
+challenger|44|Mini boss 3|200/150|Hazard Shift – Poison, Rupture;Limber 20|*
+heroic|45|Mini boss 3|200/100|Hazard Shift – Shock and Bleed;Conflictor 1;Armor Break Immunity|*
+challenger|45|Mini boss 3|200/150|Hazard Shift – Coldsnap and Bleed;Conflictor 2|*
+heroic|46|Final boss side 1|150/200|Aspect of Evolution;Enhanced Special 2;Steady As She Goes 1|*
+challenger|46|Final boss side 1|150/300|Aspect of Evolution;Enhanced Special 2;Steady As She Goes 2;Improved Power Gain 50%|*
+heroic|48|Final boss side 1|150/200|Safeguard;Stunning Reflection (Poison, Incinerate);Stunning Reflection (Bleed, Shock)|*
+challenger|48|Final boss side 1|150/300|Safeguard;Stunning Reflection (Poison, Incinerate);Stunning Reflection (Bleed, Shock);Bane 1|*
+heroic|47|Final boss side 2|150/200|Missing in Action 2;False Confidence 1;Fight or Flight|*
+challenger|47|Final boss side 2|150/300|Missing in Action 2;False Confidence 2;Fight or Flight|*
+heroic|49|Final boss side 2|150/200|Polka Dot Power! (Passive);Stunning Reflection (Poison, Incinerate)|*
+challenger|49|Final boss side 2|150/300|Stunning Reflection (Poison, Incinerate);Polka Dot Power! (Passive);Brute Force|*
+heroic|50|Final boss|150/600|Healthy Disposition;Adaptive (Passive)|*
+challenger|50|Final boss|200/700|Healthy Disposition;Adaptive (Passive)|*
