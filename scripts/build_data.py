@@ -111,11 +111,18 @@ for line in (RAW / "aw71.txt").read_text(encoding="utf-8").splitlines():
     dl = [] if defs == "*" else [find(d)["name"] for d in defs.split(";") if find(d)]
     nodes.append({"map": mp, "node": int(node), "section": sec, "championBoost": int(cb), "healthBoost": int(hb),
                   "buffs": buffs.split(";"), "defenders": dl, "summonerSelected": defs == "*"})
+node_text = {}
+for line in (RAW / "node-descriptions.tsv").read_text(encoding="utf-8").splitlines():
+    if not line.strip() or line.startswith("#"):
+        continue
+    name, desc = line.split("\t", 1)
+    node_text[name] = {"text": desc.lstrip("~"), "approx": desc.startswith("~")}
 aw = {"season": 71, "defenseTactic": "Genesis 2026", "attackTactic": "Coda 2026",
       "preSeasonStart": "2026-11-04", "seasonStart": "2026-11-18",
       "source": "https://playcontestofchampions.com/news/alliance-war-season-71/", "checked": "2026-12-08",
       "defenseTacticChampions": ["Sersi", "Vision (Aarkus)", "Gorr", "Captain Marvel", "Super-Skrull", "Gwenom", "Hyperion", "Terrax", "Galan", "Imperiosa", "Silver Surfer", "Onslaught", "Professor X", "Jean Grey", "Magneto (House of X)", "Bishop", "Colossus (Age of Apocalypse)", "Beast", "Colossus", "Domino", "Iceman", "Storm", "Cyclops (Blue Team)"],
       "attackTacticChampions": ["Doctor Doom", "Ghost Rider (Robbie Reyes)", "Kushala", "Purgatory", "Magik", "Agatha Harkness", "Scarlet Witch", "Diablo", "Dragon Man", "Mephisto", "White Tiger", "Wong", "Iron Man (Infamous)", "Star-Lord (Kitty Pryde)", "Jack O'Lantern", "Omega Sentinel", "Shuri", "Peni Parker", "Mysterio", "Lady Deathstrike", "Iron Man (Infinity War)", "Iron Man", "The Maker", "Sentinel"],
-      "nodes": nodes}
+      "nodes": nodes, "nodeText": node_text,
+      "nodeTextSource": "https://marvel-contestofchampions.fandom.com/wiki/Node"}
 (ROOT / "data" / "aw-season-71.json").write_text(json.dumps(aw, ensure_ascii=False, indent=1), encoding="utf-8")
 print(len(champs), "champions,", len(nodes), "AW nodes")
