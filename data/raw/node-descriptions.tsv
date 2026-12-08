@@ -140,3 +140,41 @@ Tranquility 2	Every 20 seconds, all Buffs and Debuffs are removed from both Cham
 Arc Overload 2.0	~At the start of the fight and then every 15 seconds, the Defender gains a short Armor Up and a large Regeneration buff.
 E.M.P. Modification	The Defender takes 90% less damage unless it is Poisoned, and Poison hurts it more. Both fighters' hits can apply Poison.
 Electric Fluctuations 2	~Shortens the Attacker's buffs, and Robot attackers lose Ability Accuracy.
+
+# Additional node effects paraphrased from historical references; ~ means a different level or variant.
+# https://forums.playcontestofchampions.com/en/discussion/317635/alliance-wars-season-38-changelog
+# https://forums.playcontestofchampions.com/en/discussion/289926/alliance-war-season-31-updated-jan-4-2022
+# https://forums.playcontestofchampions.com/en/discussion/comment/2070553
+# https://forums.playcontestofchampions.com/en/discussion/406091/alliance-war-season-62
+# https://forums.playcontestofchampions.com/en/discussion/comment/2421385
+# https://forums.playcontestofchampions.com/en/discussion/271193/sop-mysterio
+# https://www.mcoc-guide.com/shadow-base-raids-map-defenders-and-nodes/
+# https://www.gameslearningsociety.org/mcoc-winter-of-woe-gauntlet/
+# https://cerebro-bot.com/quests/towers/challenge_saga?block=3
+Attacker Special Burst Lock Down 1	~Using a special attack applies Heal Block and Armor Break to the defender. The duration and strength depend on the node level.
+Attacker Special Burst Lock Down 2	~Using a special attack applies Heal Block and Armor Break to the defender. The duration and strength depend on the node level.
+Combat Déjà vu – Placebo 1	~Landing the same basic attack type back to back gives the attacker a Placebo buff.
+Combat Déjà vu – Placebo 2	~Landing the same basic attack type back to back gives the attacker a Placebo buff.
+Encroaching Root 1	~A repeating timer Roots the attacker briefly, restricting movement.
+Encroaching Root 2	~A repeating timer Roots the attacker briefly, restricting movement.
+False Confidence 1	The defender periodically gains Fury. Those buffs start paused and begin to expire when the defender is intercepted.
+False Confidence 2	~The defender periodically gains Fury. Intercept the defender to start those buffs expiring.
+One Too Many Hits 1	~Crossing a bar of power applies Power Sting to the attacker.
+One Too Many Hits 2	~Crossing a bar of power applies Power Sting to the attacker.
+Personal Space (Healing)	Staying close gives the defender Regeneration buffs. Back away to let the healing buffs fall off.
+Personal Space (Placebo)	Staying close gives the attacker Placebo buffs. Moving away stops new ones and lets existing ones expire.
+Polka Dot Power! (Passive)	Normal hits do not generate power for the attacker. Keep a damaging effect on the defender to earn power. Damaging passives can count.
+Prey on the Feeble 1	~Losing or failing to gain a buff can give the defender Prowess for their next special attack.
+Prowess Puncture 1	~When the defender gains Prowess, they also gain a brief Impact passive that increases Block Penetration.
+Prowess Puncture 2	~When the defender gains Prowess, they also gain a brief Impact passive that increases Block Penetration.
+Reinvigorated (Fury) 1	~Regeneration adds Vigor charges if the defender is not Heal Blocked. Enough charges give the defender a Fury passive.
+Reinvigorated (Fury) 2	~Regeneration adds Vigor charges if the defender is not Heal Blocked. Enough charges give the defender a Fury passive.
+Reinvigorated (Unblockable) 1	~Regeneration builds Vigor charges if the defender is not Heal Blocked. Enough charges make the defender briefly Unblockable.
+Resistance is Futile 1	~When attacker immunity prevents an effect, the defender gains power.
+Resistance is Futile 2	~When attacker immunity prevents an effect, the defender gains power.
+Scared Stiff 1	~A repeating timer temporarily Roots the attacker.
+Scared Stiff 2	A repeating timer temporarily Roots the attacker.
+Scared Stiff 3	~A repeating timer temporarily Roots the attacker.
+Special Burst Tranquilize 1	When the defender launches a special, the attacker receives Tranquilize, which reduces the chance of applying debuffs.
+Special Burst Tranquilize 2	When the defender launches a special, the attacker receives Tranquilize, which reduces the chance of applying debuffs.
+Special Burst Tranquilize 3	When the defender launches a special, the attacker receives Tranquilize, which reduces the chance of applying debuffs.

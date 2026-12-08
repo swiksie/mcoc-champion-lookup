@@ -3865,6 +3865,114 @@
   "Electric Fluctuations 2": {
    "text": "Shortens the Attacker's buffs, and Robot attackers lose Ability Accuracy.",
    "approx": true
+  },
+  "Attacker Special Burst Lock Down 1": {
+   "text": "Using a special attack applies Heal Block and Armor Break to the defender. The duration and strength depend on the node level.",
+   "approx": true
+  },
+  "Attacker Special Burst Lock Down 2": {
+   "text": "Using a special attack applies Heal Block and Armor Break to the defender. The duration and strength depend on the node level.",
+   "approx": true
+  },
+  "Combat Déjà vu – Placebo 1": {
+   "text": "Landing the same basic attack type back to back gives the attacker a Placebo buff.",
+   "approx": true
+  },
+  "Combat Déjà vu – Placebo 2": {
+   "text": "Landing the same basic attack type back to back gives the attacker a Placebo buff.",
+   "approx": true
+  },
+  "Encroaching Root 1": {
+   "text": "A repeating timer Roots the attacker briefly, restricting movement.",
+   "approx": true
+  },
+  "Encroaching Root 2": {
+   "text": "A repeating timer Roots the attacker briefly, restricting movement.",
+   "approx": true
+  },
+  "False Confidence 1": {
+   "text": "The defender periodically gains Fury. Those buffs start paused and begin to expire when the defender is intercepted.",
+   "approx": false
+  },
+  "False Confidence 2": {
+   "text": "The defender periodically gains Fury. Intercept the defender to start those buffs expiring.",
+   "approx": true
+  },
+  "One Too Many Hits 1": {
+   "text": "Crossing a bar of power applies Power Sting to the attacker.",
+   "approx": true
+  },
+  "One Too Many Hits 2": {
+   "text": "Crossing a bar of power applies Power Sting to the attacker.",
+   "approx": true
+  },
+  "Personal Space (Healing)": {
+   "text": "Staying close gives the defender Regeneration buffs. Back away to let the healing buffs fall off.",
+   "approx": false
+  },
+  "Personal Space (Placebo)": {
+   "text": "Staying close gives the attacker Placebo buffs. Moving away stops new ones and lets existing ones expire.",
+   "approx": false
+  },
+  "Polka Dot Power! (Passive)": {
+   "text": "Normal hits do not generate power for the attacker. Keep a damaging effect on the defender to earn power. Damaging passives can count.",
+   "approx": false
+  },
+  "Prey on the Feeble 1": {
+   "text": "Losing or failing to gain a buff can give the defender Prowess for their next special attack.",
+   "approx": true
+  },
+  "Prowess Puncture 1": {
+   "text": "When the defender gains Prowess, they also gain a brief Impact passive that increases Block Penetration.",
+   "approx": true
+  },
+  "Prowess Puncture 2": {
+   "text": "When the defender gains Prowess, they also gain a brief Impact passive that increases Block Penetration.",
+   "approx": true
+  },
+  "Reinvigorated (Fury) 1": {
+   "text": "Regeneration adds Vigor charges if the defender is not Heal Blocked. Enough charges give the defender a Fury passive.",
+   "approx": true
+  },
+  "Reinvigorated (Fury) 2": {
+   "text": "Regeneration adds Vigor charges if the defender is not Heal Blocked. Enough charges give the defender a Fury passive.",
+   "approx": true
+  },
+  "Reinvigorated (Unblockable) 1": {
+   "text": "Regeneration builds Vigor charges if the defender is not Heal Blocked. Enough charges make the defender briefly Unblockable.",
+   "approx": true
+  },
+  "Resistance is Futile 1": {
+   "text": "When attacker immunity prevents an effect, the defender gains power.",
+   "approx": true
+  },
+  "Resistance is Futile 2": {
+   "text": "When attacker immunity prevents an effect, the defender gains power.",
+   "approx": true
+  },
+  "Scared Stiff 1": {
+   "text": "A repeating timer temporarily Roots the attacker.",
+   "approx": true
+  },
+  "Scared Stiff 2": {
+   "text": "A repeating timer temporarily Roots the attacker.",
+   "approx": false
+  },
+  "Scared Stiff 3": {
+   "text": "A repeating timer temporarily Roots the attacker.",
+   "approx": true
+  },
+  "Special Burst Tranquilize 1": {
+   "text": "When the defender launches a special, the attacker receives Tranquilize, which reduces the chance of applying debuffs.",
+   "approx": false
+  },
+  "Special Burst Tranquilize 2": {
+   "text": "When the defender launches a special, the attacker receives Tranquilize, which reduces the chance of applying debuffs.",
+   "approx": false
+  },
+  "Special Burst Tranquilize 3": {
+   "text": "When the defender launches a special, the attacker receives Tranquilize, which reduces the chance of applying debuffs.",
+   "approx": false
   }
  },
  "nodeTextSource": "https://marvel-contestofchampions.fandom.com/wiki/Node"
