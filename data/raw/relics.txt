@@ -1,53 +1,174 @@
-# Relics: name|family|class|effect
-# Names, families and classes from the MCOC Guide Blog relic chart (updated 4 Nov 2026), https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html
-# Battlecast relics trigger mid-fight and summon a champion briefly; Statcast relics give a passive stat bonus that also works on defence.
-# No source shows relics granting immunities. Effects are still to be filled in (MCOC-33).
-Ant-Man Relic|Battlecast|Science|
-Black Panther Relic|Battlecast|Skill|
-Black Widow Relic|Battlecast|Skill|
-Captain America (WWII) Relic|Battlecast|Science|
-Gambit Relic|Battlecast|Mutant|
-Gamora Relic|Battlecast|Cosmic|
-Ghost Rider Relic|Battlecast|Mystic|
-Green Goblin Relic|Battlecast|Tech|
-Hulkbuster Relic|Battlecast|Tech|
-Iron Fist Relic|Battlecast|Mystic|
-Juggernaut Relic|Battlecast|Mystic|
-Mister Sinister Relic|Battlecast|Mutant|
-Ms. Marvel Relic|Battlecast|Cosmic|
-Red Hulk Relic|Battlecast|Science|
-Scarlet Witch Relic|Battlecast|Mystic|
-Sentinel Relic|Battlecast|Tech|
-Spider-Man 2099 Relic|Battlecast|Science|
-Storm Relic|Battlecast|Mutant|
-The Cosmic Egg Relic|Battlecast|Cosmic|
-Thor Relic|Battlecast|Cosmic|
-Valkyrie Relic|Battlecast|Skill|
-Venom Relic|Battlecast|Cosmic|
-Vision Relic|Battlecast|Tech|
-Winter Soldier Relic|Battlecast|Skill|
-Wolverine Relic|Battlecast|Mutant|
-Apocalypse Relic|Statcast|Mutant|
-Bullseye Relic|Statcast|Skill|
-Captain America (Infinity War) Relic|Statcast|Science|
-Colossus Relic|Statcast|Mutant|
-Doctor Doom Relic|Statcast|Mystic|
-Domino Relic|Statcast|Mutant|
-Heimdall Relic|Statcast|Cosmic|
-Hulkling Relic|Statcast|Cosmic|
-Human Torch Relic|Statcast|Science|
-Iron Man Relic|Statcast|Tech|
-Karnak Relic|Statcast|Skill|
-Kushala Relic|Statcast|Mystic|
-Magneto Relic|Statcast|Mutant|
-Moondragon Relic|Statcast|Skill|
-Morbius Relic|Statcast|Science|
-Prowler Relic|Statcast|Tech|
-Punisher Relic|Statcast|Skill|
-Red Skull Relic|Statcast|Tech|
-Spider-Man (Stark Enhanced) Relic|Statcast|Tech|
-Superior Iron Man Relic|Statcast|Cosmic|
-Terrax Relic|Statcast|Cosmic|
-The Destroyer Relic|Statcast|Mystic|
-Thing Relic|Statcast|Science|
-Unstoppable Colossus Relic|Statcast|Mystic|
+# name|family|class|effect|immunities|ability counters (tag~condition)
+# Family rows summarize variants. An empty immunity or counter field means none verified.
+# Sources checked 8 Dec 2026: effect references https://mcocchampguides.com/relics
+# Exact names and variant coverage https://www.mcocvault.com/relics
+# Statcast behavior https://forums.playcontestofchampions.com/en/discussion/401121/statcast-relics-launching-tomorrow
+Ant-Man Relic|Battlecast|Science|The Striker applies Power Sting, and runes can add a second sting or Taunt.||
+Black Panther Relic|Battlecast|Skill|The Striker grants Cruelty and guaranteed critical hits build Critical Damage Rating.||
+Black Widow Relic|Battlecast|Skill|Ability Accuracy failures can grant extra hit damage and Precision.||aar~Only with the applicable stat attribute
+Captain America (WWII) Relic|Battlecast|Science|The Striker grants Bulwark, and blocking can build retaliatory physical damage.||
+Gambit Relic|Battlecast|Mutant|The Striker grants Physical Resistance, and runes reward specials that deal physical damage.||
+Gamora Relic|Battlecast|Cosmic|The Striker improves buff reliability, and runes strengthen Fury and Cruelty.||
+Ghost Rider Relic|Battlecast|Mystic|The Striker increases the opponent’s vulnerability to Degeneration, and the relic supports Stagger and Degeneration effects.||
+Green Goblin Relic|Battlecast|Tech|The Striker discounts specials briefly, and attacks that drain power can also apply Weakness.||
+Hulkbuster Relic|Battlecast|Tech|The Striker applies Shock Vulnerability, and runes extend or strengthen Shock.||
+Iron Fist Relic|Battlecast|Mystic|The Striker weakens incoming buffs on the opponent, and heavies deal more energy damage against buff-heavy opponents.||
+Juggernaut Relic|Battlecast|Mystic|The Striker boosts attack while Unstoppable, and Unstoppable hits build additional benefits.||
+Mister Sinister Relic|Battlecast|Mutant|The Striker applies a harmless Bleed to the wearer, and runes reward being Bleeding or Bleed immune.||
+Ms. Marvel Relic|Battlecast|Cosmic|The Striker grants Precision, and True Strike or True Damage can generate more Spirit and critical rating.||
+Hulk Relic|Battlecast|Science|The Striker applies Physical Vulnerability, and runes reward physical burst damage and Regeneration.||
+Scarlet Witch Relic|Battlecast|Mystic|The Striker boosts ability power rate, and building power can increase special damage.||
+Sentinel Relic|Battlecast|Tech|The Striker applies Incinerate Vulnerability, and attacks on Incinerated opponents build Spirit.||
+Spider-Man 2099 Relic|Battlecast|Science|The Striker applies Physical Vulnerability, and a rune can turn Dexterity’s Precision into Wither.||
+Storm Relic|Battlecast|Mutant|The Striker boosts damage while Unblockable, and Unblockable hits build Prowess potency.||
+The Cosmic Egg Relic|Battlecast|Cosmic|The Striker triggers the Symbiote buffs stored in the wearer’s RNA Bank.||
+Thor Relic|Battlecast|Cosmic|The Striker strengthens Fury, Armor Up and Precision, and runes add damage or protection when gaining buffs.||
+Valkyrie Relic|Battlecast|Skill|The Striker grants Pierce through block, and blocked hits can build Fury or lower defensive Ability Accuracy.||aar~With the matching rune while hitting Block
+Venom Relic|Battlecast|Cosmic|The Striker increases Bleed damage taken by the opponent, and runes reward hitting targets already Bleeding.||
+Vision Relic|Battlecast|Tech|The Striker applies Smother, which punishes attempts to heal while Heal Blocked.||
+Winter Soldier Relic|Battlecast|Skill|The Striker lowers Energy Resistance, while applying Incinerate or Coldsnap can generate critical bonuses.||
+Wolverine Relic|Battlecast|Mutant|The Striker improves healing, and an optional rune can turn one Heal Block into Fury.||purify~With the matching rune, one Heal Block per fight
+Apocalypse Relic|Statcast family|Mutant|Increases Critical Resistance and adds a second stat based on the variant.||
+Bullseye Relic|Statcast family|Skill|Increases Critical Rating and adds a second stat based on the variant.||
+Captain America (Infinity War) Relic|Statcast family|Science|Increases Block Proficiency and adds a second stat based on the variant.||
+Colossus Relic|Statcast family|Mutant|Increases Armor and adds a second stat based on the variant.||
+Doctor Doom Relic|Statcast family|Mystic|Increases Energy Penetration and adds a second stat based on the variant.||
+Domino Relic|Statcast family|Mutant|Increases Energy Penetration and adds a second stat based on the variant.||
+Heimdall Relic|Statcast family|Cosmic|Increases Block Proficiency and adds a second stat based on the variant.||
+Hulkling Relic|Statcast family|Cosmic|Increases Armor Penetration and adds a second stat based on the variant.||
+Human Torch Relic|Statcast family|Science|Increases Energy Resistance and adds a second stat based on the variant.||
+Iron Man (Infinity War) Relic|Statcast family|Tech|Increases Critical Resistance and adds a second stat based on the variant.||
+Karnak Relic|Statcast family|Skill|Increases Critical Damage Rating and adds a second stat based on the variant.||
+Kushala Relic|Statcast family|Mystic|Increases Energy Resistance and adds a second stat based on the variant.||
+Magneto Relic|Statcast family|Mutant|Increases Special Damage and adds a second stat based on the variant.||
+Moondragon Relic|Statcast family|Skill|Increases Energy Resistance and adds a second stat based on the variant.||
+Morbius Relic|Statcast family|Science|Increases Physical Penetration and adds a second stat based on the variant.||
+Prowler Relic|Statcast family|Tech|Increases Critical Damage Rating and adds a second stat based on the variant.||
+Punisher Relic|Statcast family|Skill|Increases Physical Resistance and adds a second stat based on the variant.||
+Red Skull Relic|Statcast family|Tech|Increases Energy Resistance and adds a second stat based on the variant.||
+Spider-Man (Stark Enhanced) Relic|Statcast family|Tech|Increases Physical Penetration and adds a second stat based on the variant.||
+Superior Iron Man Relic|Statcast family|Cosmic|Increases Armor and adds a second stat based on the variant.||
+Terrax Relic|Statcast family|Cosmic|Increases Critical Resistance and adds a second stat based on the variant.||
+The Destroyer Relic|Statcast family|Mystic|Increases Block Proficiency and adds a second stat based on the variant.||
+Thing Relic|Statcast family|Science|Increases Physical Resistance and adds a second stat based on the variant.||
+Unstoppable Colossus Relic|Statcast family|Mystic|Increases Armor and adds a second stat based on the variant.||
+Armoured Cosmic Relic of Blocking|Statcast|Cosmic|Increases Armor and Block Proficiency.||
+Armoured Cosmic Relic of Ferocity|Statcast|Cosmic|Increases Armor and Critical Damage Rating.||
+Armoured Cosmic Relic of Finesse|Statcast|Cosmic|Increases Armor and Critical Rating.||
+Armoured Cosmic Relic of Insulation|Statcast|Cosmic|Increases Armor and Energy Resistance.||
+Armoured Cosmic Relic of Talent|Statcast|Cosmic|Increases Armor and Special Damage.||
+Armoured Mutant Relic of Blocking|Statcast|Mutant|Increases Armor and Block Proficiency.||
+Armoured Mutant Relic of Ferocity|Statcast|Mutant|Increases Armor and Critical Damage Rating.||
+Armoured Mutant Relic of Insulation|Statcast|Mutant|Increases Armor and Energy Resistance.||
+Armoured Mutant Relic of Penetration|Statcast|Mutant|Increases Armor and Armor Penetration.||
+Armoured Mutant Relic of Toughness|Statcast|Mutant|Increases Armor and Physical Resistance.||
+Armoured Mystic Relic of Blocking|Statcast|Mystic|Increases Armor and Block Proficiency.||
+Armoured Mystic Relic of Blunting|Statcast|Mystic|Increases Armor and Critical Resistance.||
+Armoured Mystic Relic of Ferocity|Statcast|Mystic|Increases Armor and Critical Damage Rating.||
+Armoured Mystic Relic of Impact|Statcast|Mystic|Increases Armor and Physical Penetration.||
+Armoured Mystic Relic of Talent|Statcast|Mystic|Increases Armor and Special Damage.||
+Conductive Mutant Relic of Ferocity|Statcast|Mutant|Increases Energy Penetration and Critical Damage Rating.||
+Conductive Mutant Relic of Impact|Statcast|Mutant|Increases Energy Penetration and Physical Penetration.||
+Conductive Mutant Relic of Insulation|Statcast|Mutant|Increases Energy Penetration and Energy Resistance.||
+Conductive Mutant Relic of Protection|Statcast|Mutant|Increases Energy Penetration and Armor.||
+Conductive Mutant Relic of Toughness|Statcast|Mutant|Increases Energy Penetration and Physical Resistance.||
+Conductive Mystic Relic of Blocking|Statcast|Mystic|Increases Energy Penetration and Block Proficiency.||
+Conductive Mystic Relic of Blunting|Statcast|Mystic|Increases Energy Penetration and Critical Resistance.||
+Conductive Mystic Relic of Ferocity|Statcast|Mystic|Increases Energy Penetration and Critical Damage Rating.||
+Conductive Mystic Relic of Impact|Statcast|Mystic|Increases Energy Penetration and Physical Penetration.||
+Conductive Mystic Relic of Talent|Statcast|Mystic|Increases Energy Penetration and Special Damage.||
+Cruel Skill Relic of Conduction|Statcast|Skill|Increases Critical Damage Rating and Energy Penetration.||
+Cruel Skill Relic of Finesse|Statcast|Skill|Increases Critical Damage Rating and Critical Rating.||
+Cruel Skill Relic of Impact|Statcast|Skill|Increases Critical Damage Rating and Physical Penetration.||
+Cruel Skill Relic of Protection|Statcast|Skill|Increases Critical Damage Rating and Armor.||
+Cruel Skill Relic of Toughness|Statcast|Skill|Increases Critical Damage Rating and Physical Resistance.||
+Cruel Tech Relic of Finesse|Statcast|Tech|Increases Critical Damage Rating and Critical Rating.||
+Cruel Tech Relic of Insulation|Statcast|Tech|Increases Critical Damage Rating and Energy Resistance.||
+Cruel Tech Relic of Protection|Statcast|Tech|Increases Critical Damage Rating and Armor.||
+Cruel Tech Relic of Talent|Statcast|Tech|Increases Critical Damage Rating and Special Damage.||
+Cruel Tech Relic of Toughness|Statcast|Tech|Increases Critical Damage Rating and Physical Resistance.||
+Expert Mutant Relic of Blocking|Statcast|Mutant|Increases Special Damage and Block Proficiency.||
+Expert Mutant Relic of Ferocity|Statcast|Mutant|Increases Special Damage and Critical Damage Rating.||
+Expert Mutant Relic of Insulation|Statcast|Mutant|Increases Special Damage and Energy Resistance.||
+Expert Mutant Relic of Penetration|Statcast|Mutant|Increases Special Damage and Armor Penetration.||
+Expert Mutant Relic of Toughness|Statcast|Mutant|Increases Special Damage and Physical Resistance.||
+Impactful Science Relic of Blocking|Statcast|Science|Increases Physical Penetration and Block Proficiency.||
+Impactful Science Relic of Blunting|Statcast|Science|Increases Physical Penetration and Critical Resistance.||
+Impactful Science Relic of Conduction|Statcast|Science|Increases Physical Penetration and Energy Penetration.||
+Impactful Science Relic of Protection|Statcast|Science|Increases Physical Penetration and Armor.||
+Impactful Science Relic of Toughness|Statcast|Science|Increases Physical Penetration and Physical Resistance.||
+Impactful Tech Relic of Blunting|Statcast|Tech|Increases Physical Penetration and Critical Resistance.||
+Impactful Tech Relic of Conduction|Statcast|Tech|Increases Physical Penetration and Energy Penetration.||
+Impactful Tech Relic of Penetration|Statcast|Tech|Increases Physical Penetration and Armor Penetration.||
+Impactful Tech Relic of Protection|Statcast|Tech|Increases Physical Penetration and Armor.||
+Impactful Tech Relic of Toughness|Statcast|Tech|Increases Physical Penetration and Physical Resistance.||
+Insulated Mystic Relic of Blunting|Statcast|Mystic|Increases Energy Resistance and Critical Resistance.||
+Insulated Mystic Relic of Ferocity|Statcast|Mystic|Increases Energy Resistance and Critical Damage Rating.||
+Insulated Mystic Relic of Finesse|Statcast|Mystic|Increases Energy Resistance and Critical Rating.||
+Insulated Mystic Relic of Protection|Statcast|Mystic|Increases Energy Resistance and Armor.||
+Insulated Mystic Relic of Toughness|Statcast|Mystic|Increases Energy Resistance and Physical Resistance.||
+Insulated Science Relic of Blocking|Statcast|Science|Increases Energy Resistance and Block Proficiency.||
+Insulated Science Relic of Blunting|Statcast|Science|Increases Energy Resistance and Critical Resistance.||
+Insulated Science Relic of Conduction|Statcast|Science|Increases Energy Resistance and Energy Penetration.||
+Insulated Science Relic of Protection|Statcast|Science|Increases Energy Resistance and Armor.||
+Insulated Science Relic of Toughness|Statcast|Science|Increases Energy Resistance and Physical Resistance.||
+Insulated Skill Relic of Conduction|Statcast|Skill|Increases Energy Resistance and Energy Penetration.||
+Insulated Skill Relic of Finesse|Statcast|Skill|Increases Energy Resistance and Critical Rating.||
+Insulated Skill Relic of Impact|Statcast|Skill|Increases Energy Resistance and Physical Penetration.||
+Insulated Skill Relic of Protection|Statcast|Skill|Increases Energy Resistance and Armor.||
+Insulated Skill Relic of Toughness|Statcast|Skill|Increases Energy Resistance and Physical Resistance.||
+Insulated Tech Relic of Blunting|Statcast|Tech|Increases Energy Resistance and Critical Resistance.||
+Insulated Tech Relic of Conduction|Statcast|Tech|Increases Energy Resistance and Energy Penetration.||
+Insulated Tech Relic of Penetration|Statcast|Tech|Increases Energy Resistance and Armor Penetration.||
+Insulated Tech Relic of Protection|Statcast|Tech|Increases Energy Resistance and Armor.||
+Insulated Tech Relic of Toughness|Statcast|Tech|Increases Energy Resistance and Physical Resistance.||
+Piercing Cosmic Relic of Blocking|Statcast|Cosmic|Increases Armor Penetration and Block Proficiency.||
+Piercing Cosmic Relic of Ferocity|Statcast|Cosmic|Increases Armor Penetration and Critical Damage Rating.||
+Piercing Cosmic Relic of Finesse|Statcast|Cosmic|Increases Armor Penetration and Critical Rating.||
+Piercing Cosmic Relic of Insulation|Statcast|Cosmic|Increases Armor Penetration and Energy Resistance.||
+Piercing Cosmic Relic of Talent|Statcast|Cosmic|Increases Armor Penetration and Special Damage.||
+Precise Skill Relic of Blunting|Statcast|Skill|Increases Critical Rating and Critical Resistance.||
+Precise Skill Relic of Ferocity|Statcast|Skill|Increases Critical Rating and Critical Damage Rating.||
+Precise Skill Relic of Insulation|Statcast|Skill|Increases Critical Rating and Energy Resistance.||
+Precise Skill Relic of Protection|Statcast|Skill|Increases Critical Rating and Armor.||
+Precise Skill Relic of Talent|Statcast|Skill|Increases Critical Rating and Special Damage.||
+Shielded Cosmic Relic of Conduction|Statcast|Cosmic|Increases Block Proficiency and Energy Penetration.||
+Shielded Cosmic Relic of Ferocity|Statcast|Cosmic|Increases Block Proficiency and Critical Damage Rating.||
+Shielded Cosmic Relic of Impact|Statcast|Cosmic|Increases Block Proficiency and Physical Penetration.||
+Shielded Cosmic Relic of Penetration|Statcast|Cosmic|Increases Block Proficiency and Armor Penetration.||
+Shielded Cosmic Relic of Protection|Statcast|Cosmic|Increases Block Proficiency and Armor.||
+Shielded Mystic Relic of Blunting|Statcast|Mystic|Increases Block Proficiency and Critical Resistance.||
+Shielded Mystic Relic of Ferocity|Statcast|Mystic|Increases Block Proficiency and Critical Damage Rating.||
+Shielded Mystic Relic of Finesse|Statcast|Mystic|Increases Block Proficiency and Critical Rating.||
+Shielded Mystic Relic of Insulation|Statcast|Mystic|Increases Block Proficiency and Energy Resistance.||
+Shielded Mystic Relic of Protection|Statcast|Mystic|Increases Block Proficiency and Armor.||
+Shielded Science Relic of Blunting|Statcast|Science|Increases Block Proficiency and Critical Resistance.||
+Shielded Science Relic of Ferocity|Statcast|Science|Increases Block Proficiency and Critical Damage Rating.||
+Shielded Science Relic of Finesse|Statcast|Science|Increases Block Proficiency and Critical Rating.||
+Shielded Science Relic of Insulation|Statcast|Science|Increases Block Proficiency and Energy Resistance.||
+Shielded Science Relic of Protection|Statcast|Science|Increases Block Proficiency and Armor.||
+Sturdy Cosmic Relic of Conduction|Statcast|Cosmic|Increases Critical Resistance and Energy Penetration.||
+Sturdy Cosmic Relic of Ferocity|Statcast|Cosmic|Increases Critical Resistance and Critical Damage Rating.||
+Sturdy Cosmic Relic of Impact|Statcast|Cosmic|Increases Critical Resistance and Physical Penetration.||
+Sturdy Cosmic Relic of Penetration|Statcast|Cosmic|Increases Critical Resistance and Armor Penetration.||
+Sturdy Cosmic Relic of Protection|Statcast|Cosmic|Increases Critical Resistance and Armor.||
+Sturdy Mutant Relic of Ferocity|Statcast|Mutant|Increases Critical Resistance and Critical Damage Rating.||
+Sturdy Mutant Relic of Impact|Statcast|Mutant|Increases Critical Resistance and Physical Penetration.||
+Sturdy Mutant Relic of Insulation|Statcast|Mutant|Increases Critical Resistance and Energy Resistance.||
+Sturdy Mutant Relic of Protection|Statcast|Mutant|Increases Critical Resistance and Armor.||
+Sturdy Mutant Relic of Toughness|Statcast|Mutant|Increases Critical Resistance and Physical Resistance.||
+Sturdy Tech Relic of Finesse|Statcast|Tech|Increases Critical Resistance and Critical Rating.||
+Sturdy Tech Relic of Insulation|Statcast|Tech|Increases Critical Resistance and Energy Resistance.||
+Sturdy Tech Relic of Protection|Statcast|Tech|Increases Critical Resistance and Armor.||
+Sturdy Tech Relic of Talent|Statcast|Tech|Increases Critical Resistance and Special Damage.||
+Sturdy Tech Relic of Toughness|Statcast|Tech|Increases Critical Resistance and Physical Resistance.||
+Tough Science Relic of Blunting|Statcast|Science|Increases Physical Resistance and Critical Resistance.||
+Tough Science Relic of Ferocity|Statcast|Science|Increases Physical Resistance and Critical Damage Rating.||
+Tough Science Relic of Finesse|Statcast|Science|Increases Physical Resistance and Critical Rating.||
+Tough Science Relic of Insulation|Statcast|Science|Increases Physical Resistance and Energy Resistance.||
+Tough Science Relic of Protection|Statcast|Science|Increases Physical Resistance and Armor.||
+Tough Skill Relic of Blunting|Statcast|Skill|Increases Physical Resistance and Critical Resistance.||
+Tough Skill Relic of Ferocity|Statcast|Skill|Increases Physical Resistance and Critical Damage Rating.||
+Tough Skill Relic of Insulation|Statcast|Skill|Increases Physical Resistance and Energy Resistance.||
+Tough Skill Relic of Protection|Statcast|Skill|Increases Physical Resistance and Armor.||
+Tough Skill Relic of Talent|Statcast|Skill|Increases Physical Resistance and Special Damage.||
