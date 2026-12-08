@@ -180,6 +180,38 @@ for name, (threats, note, source) in VERIFIED_PROFILES.items():
         champion["threats"] = threats
         champion["profile"] = {"note": note, "source": source}
 
+
+CATALOG_SOURCE = "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions"
+KIT_SOURCE = "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+VERIFIED_KITS = {
+    "Bastion": "https://www.mcocvault.com/champions/bastion",
+    "Blade (Stellar-Forged)": "https://www.mcocvault.com/champions/blade_stellar",
+    "Carina": "https://www.mcocvault.com/champions/carina_white",
+    "Cassandra Nova": "https://www.mcocvault.com/champions/cassandranova",
+    "Falcon (Joaquín Torres)": "https://www.mcocvault.com/champions/falcon_joaquintorres",
+    "Green Goblin (Stellar-Forged)": "https://www.mcocvault.com/champions/green_goblin_stellar",
+    "Human Torch (Victorious)": "https://www.mcocvault.com/champions/humantorch_victorious",
+    "Invisible Woman (Victorious)": "https://www.mcocvault.com/champions/invisiblewoman_victorious",
+    "Mister Fantastic (Victorious)": "https://www.mcocvault.com/champions/mrfantastic_victorious",
+    "Okoye": "https://www.mcocvault.com/champions/okoye",
+    "Pixie": "https://www.mcocvault.com/champions/pixie",
+    "Shatterstar": "https://www.mcocvault.com/champions/shatterstar",
+    "Silver Samurai": "https://www.mcocvault.com/champions/silversamurai",
+    "Spider-Man (Pavitr Prabhakar)": "https://www.mcocvault.com/champions/spiderman_pavitr",
+    "Spider-Man Noir": "https://www.mcocvault.com/champions/spiderman_noir",
+    "Star-Lord (Kitty Pryde)": "https://www.mcocvault.com/champions/starlord_kittypryde",
+    "Star-Lord (Stellar-Forged)": "https://www.mcocvault.com/champions/starlord_stellar",
+    "Thing (Victorious)": "https://www.mcocvault.com/champions/thing_victorious",
+    "Wave": "https://www.mcocvault.com/champions/wave"
+}
+
+for champion in champs:
+    champion["source"] = {"catalog": CATALOG_SOURCE, "kit": VERIFIED_KITS.get(champion["name"], KIT_SOURCE)}
+    champion["dataGaps"] = []
+    for key, label in (("released", "release date"), ("imm", "immunities"), ("abil", "ability counters")):
+        if not champion[key]:
+            champion["dataGaps"].append(label)
+
 (ROOT / "data" / "champions.json").write_text(json.dumps(champs, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
 
 # Alliance War Season 71
