@@ -34,6 +34,7 @@ a{color:var(--acc)}
 nav{display:flex;gap:4px;max-width:1240px;margin:14px auto 0;overflow-x:auto}
 nav a{flex:none;padding:12px 16px;color:#d8d2e2;text-decoration:none;font-weight:600;border-radius:8px 8px 0 0}
 nav a:hover{background:#ffffff14}
+@media(min-width:821px){nav{flex-wrap:wrap;row-gap:2px}nav a{padding:10px 14px}}
 nav a[aria-current=page]{background:var(--bg);color:var(--ink)}
 main{max-width:1240px;margin:0 auto;padding:20px max(4vw,16px) 48px}
 .view{display:none}.view.on{display:block}
@@ -103,7 +104,8 @@ table.cmp tr.diff td{background:color-mix(in srgb,var(--acc) 12%,transparent);fo
 .cwn{cursor:pointer}.cwn text{fill:#fff;font:700 11px system-ui,sans-serif;pointer-events:none}
 .cwn.on circle{stroke:var(--ink);stroke-width:4}
 .cwn:focus-visible{outline:none}.cwn:focus-visible circle{stroke:var(--acc);stroke-width:4}
-@media(max-width:700px){.cw{grid-template-columns:minmax(0,1fr)}#cwSvg{margin:0 auto;display:block}.tierrow{grid-template-columns:44px minmax(0,1fr)}.tl{font-size:20px}}
+.cw.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:700px){.cw,.cw.two{grid-template-columns:minmax(0,1fr)}#cwSvg{margin:0 auto;display:block}.tierrow{grid-template-columns:44px minmax(0,1fr)}.tl{font-size:20px}}
 table.bg input,table.bg select{min-height:40px;width:100%;min-width:130px;border:1px solid var(--line);border-radius:6px;padding:0 8px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
 table.bg input.bad{border-color:var(--acc)}
 table.bg td.st{min-width:160px;white-space:normal}
@@ -162,6 +164,7 @@ footer p{margin:4px 0}
     <a href="#classes" data-v="classes">Class wheel</a>
     <a href="#compare" data-v="compare">Compare</a>
     <a href="#team" data-v="team">Team builder</a>
+    <a href="#rankup" data-v="rankup">Rank-up</a>
     <a href="#roster" data-v="roster">My roster</a>
   </nav>
 </header>
@@ -313,6 +316,27 @@ footer p{margin:4px 0}
     <div id="tbOut"></div>
   </section>
 
+  <section class="view" id="v-rankup">
+    <div class="bar"><h2>Rank-up planner</h2></div>
+    <p class="lede">Add the rank ups you plan, and see every catalyst you need in total. Class catalysts are listed per class. Costs come from the community wiki rank chart; gold and ISO-8 are not included yet.</p>
+    <div class="bar">
+      <input type="text" id="ruN" list="champList" placeholder="Champion" aria-label="Champion">
+      <select id="ruR" aria-label="Rarity"><option value="2">2★</option><option value="3">3★</option><option value="4">4★</option><option value="5">5★</option><option value="6" selected>6★</option><option value="7">7★</option></select>
+      <label class="note" for="ruFrom">From R</label><select id="ruFrom"></select>
+      <label class="note" for="ruTo">to R</label><select id="ruTo"></select>
+      <button class="btn" type="button" id="ruAdd">Add</button>
+    </div>
+    <div class="bar">
+      <button class="btn g" type="button" id="ruRoster">Plan one rank up for my whole roster</button>
+      <button class="btn g" type="button" id="ruClear">Clear</button>
+      <span class="note" id="ruMsg" role="status"></span>
+    </div>
+    <div class="cw two">
+      <div class="scroll"><table><thead><tr><th>Champion</th><th>Class</th><th>Rank up</th><th></th></tr></thead><tbody id="ruRows"></tbody></table></div>
+      <div id="ruTot"></div>
+    </div>
+  </section>
+
   <section class="view" id="v-roster">
     <div class="bar"><h2>My roster</h2><span class="count" id="roCount"></span></div>
     <p class="lede">Add the champions you own with their rarity, rank and signature level. Everything else on the site can then filter to your roster and shows your rank next to each pick. Saved in this browser only, so make a backup now and then.</p>
@@ -379,7 +403,7 @@ const classOpts = '<option value="">All classes</option>' + Object.keys(CLS).map
 $('#imClass').innerHTML = classOpts; $('#chClass').innerHTML = classOpts;
 
 /* routing */
-const VIEWS = ['immunities','counters','war','plan','champions','tiers','releases','classes','compare','team','roster'];
+const VIEWS = ['immunities','counters','war','plan','champions','tiers','releases','classes','compare','team','rankup','roster'];
 function route() {
   const [h, q] = location.hash.slice(1).split('?');
   const v = VIEWS.includes(h) ? h : 'immunities';
@@ -822,13 +846,54 @@ $('#bgExport').addEventListener('click', () => {
   try { navigator.clipboard.writeText(t).then(() => $('#bgMsg').textContent = 'Copied. Paste it in alliance chat.', () => $('#bgMsg').textContent = 'Copy the text below.'); } catch (e) { $('#bgMsg').textContent = 'Copy the text below.'; }
 });
 
+/* rank-up planner */
+const RU = (D.extra || {}).rankup || {};
+let RUP = [];
+try { const x = JSON.parse(localStorage.getItem('mcoc.rankup') || '[]'); if (Array.isArray(x)) RUP = x.filter(r => r && findC(r.n) && RU[r.r]); } catch (e) {}
+const saveRup = () => { try { localStorage.setItem('mcoc.rankup', JSON.stringify(RUP)); } catch (e) {} };
+const ruMax = r => (RU[r] || {}).max || 1;
+function ruCost(r, from, to, cls) {
+  const out = [];
+  for (let k = from; k < to; k++) for (const [n, t, kind] of (RU[r].steps[k] || [])) out.push([n, t, kind === 'Class' ? cls : kind]);
+  return out;
+}
+function ruFill(sel, lo, hi, cur) { sel.innerHTML = Array.from({length: hi - lo + 1}, (_, i) => lo + i).map(v => `<option ${v === cur ? 'selected' : ''}>${v}</option>`).join(''); }
+function ruForm() {
+  const r = $('#ruR').value, mx = ruMax(r);
+  const from = Math.min(+$('#ruFrom').value || 1, mx - 1 || 1);
+  ruFill($('#ruFrom'), 1, Math.max(1, mx - 1), from);
+  ruFill($('#ruTo'), from + 1 <= mx ? from + 1 : mx, mx, Math.min(Math.max(+$('#ruTo').value || from + 1, from + 1), mx));
+}
+function renderRu() {
+  $('#ruRows').innerHTML = RUP.length ? RUP.map((x, i) => { const c = findC(x.n); return `<tr><td><button type="button" class="nm" data-open="${esc(c.name)}">${esc(c.name)}</button></td><td class="c">${cls(c)}</td><td class="c">${esc(x.r)}★ R${x.f} → R${x.t}</td><td class="c"><button type="button" class="btn g sm" data-rurm="${i}" aria-label="Remove ${esc(c.name)}">✕</button></td></tr>`; }).join('') : '<tr><td colspan="4" class="note">Nothing planned yet. Add a champion above, or load your roster.</td></tr>';
+  const tot = new Map();
+  for (const x of RUP) for (const [n, t, kind] of ruCost(x.r, x.f, x.t, findC(x.n).cls)) { const key = kind + '|' + t; tot.set(key, (tot.get(key) || 0) + n); }
+  const order = k => { const [kind, t] = k.split('|'); return (kind === 'Basic' ? 0 : kind === 'Alpha' ? 2 : 1) * 100 + (+t) + (kind !== 'Basic' && kind !== 'Alpha' ? CORDER.indexOf(kind) * 0.01 : 0); };
+  const keys = [...tot.keys()].sort((a, b) => order(a) - order(b));
+  $('#ruTot').innerHTML = keys.length ? `<table class="cmp"><thead><tr><th>Catalyst</th><th class="c">Needed</th></tr></thead><tbody>${keys.map(k => { const [kind, t] = k.split('|'); return `<tr><th scope="row">${CLS[kind] ? `<span class="cls"><i style="--c:var(${CLS[kind]})"></i>${esc(kind)}</span> class` : esc(kind)} · Tier ${t}</th><td class="c"><b>${tot.get(k)}</b></td></tr>`; }).join('')}</tbody></table>` : '';
+}
+$('#ruR').addEventListener('change', ruForm); $('#ruFrom').addEventListener('change', ruForm);
+$('#ruN').addEventListener('change', () => { const c = findC($('#ruN').value); if (c && own(c.name)) { $('#ruR').value = R[c.name].r; ruForm(); $('#ruFrom').value = Math.min(+R[c.name].k, ruMax(R[c.name].r) - 1); ruForm(); } });
+$('#ruAdd').addEventListener('click', () => {
+  const c = findC($('#ruN').value); if (!c) { $('#ruMsg').textContent = 'Pick a champion from the list.'; return; }
+  const r = $('#ruR').value, f = +$('#ruFrom').value, t = +$('#ruTo').value;
+  if (!(t > f)) { $('#ruMsg').textContent = 'The target rank must be higher.'; return; }
+  RUP.push({n: c.name, r, f, t}); saveRup(); renderRu(); $('#ruN').value = ''; $('#ruMsg').textContent = '';
+});
+$('#ruRows').addEventListener('click', e => { const b = e.target.closest('[data-rurm]'); if (!b) return; RUP.splice(+b.dataset.rurm, 1); saveRup(); renderRu(); });
+$('#ruRoster').addEventListener('click', () => {
+  const add = Object.keys(R).map(findC).filter(Boolean).filter(c => RU[R[c.name].r] && +R[c.name].k < ruMax(R[c.name].r)).map(c => ({n: c.name, r: R[c.name].r, f: +R[c.name].k, t: +R[c.name].k + 1}));
+  RUP = add; saveRup(); renderRu(); $('#ruMsg').textContent = add.length ? `Planned one rank up for each of ${add.length} roster champion${add.length === 1 ? '' : 's'} that can still rank up.` : 'No roster champions can rank up further.';
+});
+$('#ruClear').addEventListener('click', () => { RUP = []; saveRup(); renderRu(); });
+
 /* boot */
 try { const m = localStorage.getItem('mcoc.awMap'); if (m && MAPN[m]) $('#awMap').value = m; } catch (e) {}
 renderChips(); renderIm(); renderCh(); renderMap(); renderRo(); setDefender('Wolverine (Weapon X)');
 try { const [x, y] = JSON.parse(localStorage.getItem('mcoc.cmp') || '[]'); $('#cmpA').value = x || 'Wolverine (Weapon X)'; $('#cmpB').value = y || 'Hulkling'; } catch (e) {}
 { let tt = null; try { tt = localStorage.getItem('mcoc.teamTarget'); } catch (e) {} const ok = [...$('#tbTarget').options].map(o => o.value); if (tt === null) tt = ok.find(v => v.startsWith($('#awMap').value + '|') && pathThreats(v).length) || ''; if (ok.includes(tt)) $('#tbTarget').value = tt; }
 [0, 1, 2].forEach(i => $('#tb' + i).value = TEAM[i]); renderTb();
-renderCmp(); renderTl(); renderRl(); renderCw(); renderBg(); route();
+renderCmp(); renderTl(); renderRl(); renderCw(); ruForm(); renderRu(); renderBg(); route();
 const first = document.querySelector('.node.dot'); if (first) first.click();
 }
 </script>

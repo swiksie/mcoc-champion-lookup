@@ -126,3 +126,28 @@ aw = {"season": 71, "defenseTactic": "Genesis 2026", "attackTactic": "Coda 2026"
       "nodeTextSource": "https://marvel-contestofchampions.fandom.com/wiki/Node"}
 (ROOT / "data" / "aw-season-71.json").write_text(json.dumps(aw, ensure_ascii=False, indent=1), encoding="utf-8")
 print(len(champs), "champions,", len(nodes), "AW nodes")
+
+# Extra reference data (rank-up costs, ...) -> data/extra.json
+extra = {}
+rk_path = RAW / "rankup.txt" if "RAW" in globals() else ROOT / "data" / "raw" / "rankup.txt"
+if rk_path.exists():
+    ru = {}
+    for line in rk_path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        rar, frm, rest = line.split("|", 2)
+        r = ru.setdefault(rar, {"max": 0, "steps": {}})
+        if frm == "max":
+            r["max"] = int(rest)
+            continue
+        items = []
+        for part in rest.split(";"):
+            n, what = part.strip().split(" x ")
+            _, tier, kind = what.split()
+            items.append([int(n), int(tier), kind])
+        r["steps"][frm] = items
+    extra["rankup"] = ru
+    extra["rankupSource"] = "https://marvel-contestofchampions.fandom.com/wiki/Upgrading"
+(ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8")
+print("extra:", ", ".join(extra) or "none")
