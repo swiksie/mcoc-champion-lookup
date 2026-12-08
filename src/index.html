@@ -28,9 +28,15 @@ a{color:var(--acc)}
 .top h1{font-size:clamp(30px,5vw,44px)}
 .top h1 span{color:#ff4d5e}
 .top p{margin:4px 0 0;color:#b9b2c6;font-size:14px}
+.hs{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.hs input{min-height:40px;width:320px;max-width:100%;border-radius:8px;border:1px solid #ffffff33;background:#ffffff14;color:#fff;padding:0 12px;font:inherit}
+.hs input::placeholder{color:#d8d2e2}
+.mnav{display:none}
+@media(max-width:820px){nav{display:none!important}.mnav{display:flex;align-items:center;gap:10px;max-width:1240px;margin:12px auto 0;padding-bottom:12px}.mnav label{color:#d8d2e2;font-weight:600}.mnav select{flex:1;min-height:44px;font:inherit;font-size:16px;font-weight:600;border-radius:8px;border:1px solid #ffffff33;background:#ffffff14;color:#fff;padding:0 10px}.mnav option,.mnav optgroup{color:#111;background:#fff}}
 nav{display:flex;gap:4px;max-width:1240px;margin:14px auto 0;overflow-x:auto}
 nav a{flex:none;padding:12px 16px;color:#d8d2e2;text-decoration:none;font-weight:600;border-radius:8px 8px 0 0}
 nav a:hover{background:#ffffff14}
+@media(min-width:821px){nav{flex-wrap:wrap;row-gap:2px}nav a{padding:10px 14px}}
 nav a[aria-current=page]{background:var(--bg);color:var(--ink)}
 main{max-width:1240px;margin:0 auto;padding:20px max(4vw,16px) 48px}
 .view{display:none}.view.on{display:block}
@@ -57,6 +63,7 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible,.c
 .tag{font-size:13px;padding:2px 8px;border-radius:6px;background:light-dark(#e8e5ee,#2a2634);white-space:nowrap}
 .tag.m{background:var(--acc);color:var(--acc-ink)}
 .tag.s{background:transparent;border:1px dashed var(--mute)}
+.tag.m.s{color:var(--acc);border-color:var(--acc)}
 .tier{font-family:"Barlow Condensed";font-weight:700;font-size:15px;color:var(--mute);white-space:nowrap}
 .star{border:0;background:none;font-size:22px;line-height:1;cursor:pointer;color:var(--mute);padding:0 2px;min-width:32px;min-height:32px}
 .star[aria-pressed=true]{color:#e6a700}
@@ -86,6 +93,41 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible,.c
 .btn.sm{min-height:36px;padding:0 12px;font-size:14px}
 table.cmp th[scope=row]{text-align:left;font-weight:500}
 table.cmp tr.diff td{background:color-mix(in srgb,var(--acc) 12%,transparent);font-weight:600}
+.picks{display:flex;flex-wrap:wrap;gap:6px}
+.pick{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:light-dark(#fff,#1c1924);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:6px;padding:6px 10px;min-height:36px;cursor:pointer;text-align:left}
+.pick:hover{border-color:var(--c)}
+.pick small{font-weight:500;color:var(--mute)}
+.tierrow{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
+.tl{font-size:26px;line-height:36px}
+.tl.mo{font-size:15px;line-height:1.3;padding-top:8px}
+.cw{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:24px;align-items:start}
+#cwSvg{width:100%;max-width:340px;height:auto}
+#cwSvg line{stroke:var(--mute);stroke-width:2}
+#cwSvg line.hot{stroke:var(--acc);stroke-width:4}
+.cwn{cursor:pointer}.cwn text{fill:#fff;font:700 11px system-ui,sans-serif;pointer-events:none}
+.cwn.on circle{stroke:var(--ink);stroke-width:4}
+.cwn:focus-visible{outline:none}.cwn:focus-visible circle{stroke:var(--acc);stroke-width:4}
+.cw.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:700px){.cw,.cw.two{grid-template-columns:minmax(0,1fr)}#cwSvg{margin:0 auto;display:block}.tierrow{grid-template-columns:44px minmax(0,1fr)}.tl{font-size:20px}}
+table.bg input,table.bg select{min-height:40px;width:100%;min-width:130px;border:1px solid var(--line);border-radius:6px;padding:0 8px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
+table.bg input.bad{border-color:var(--acc)}
+table.bg td.st{min-width:160px;white-space:normal}
+table.bg td.st .tag{white-space:normal}
+.mtrees{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.mtree h3{display:flex;justify-content:space-between;align-items:baseline}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.mrow b{display:block}.mrow .note{display:block;font-size:13px}
+.mrow.on b{color:var(--acc)}.mrow.bad b::after{content:" ⚠";}
+.step{display:flex;align-items:center;gap:4px}
+.step button{width:36px;height:36px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:18px;cursor:pointer}
+.step button:disabled{opacity:.35;cursor:default}
+.step span{min-width:3em;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:900px){.mtrees{grid-template-columns:minmax(0,1fr)}}
+.dro{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:8px}
+.dro select,.dro input{min-height:36px;font:inherit;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);padding:0 6px}
+table.cmp td.ok{color:var(--acc);font-weight:700}
+table.cmp td.part{font-weight:600}
+table.cmp tr.gap th{color:var(--acc)}
 table.cmp th.grp{text-align:left;padding-top:16px;font-size:15px}
 .node{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:8px 10px;cursor:pointer;text-align:left;min-height:72px}
 .node b{font-family:"Barlow Condensed";font-size:22px;display:block;line-height:1}
@@ -114,7 +156,7 @@ dialog::backdrop{background:#0009}
 footer{border-top:1px solid var(--line);max-width:1240px;margin:0 auto;padding:16px max(4vw,16px) 32px;font-size:14px;color:var(--mute)}
 footer p{margin:4px 0}
 @media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.bar h2{font-size:26px;width:100%}.checks{grid-template-columns:1fr}table{font-size:13px}th,td{padding:6px 4px}.hide-s{display:none}}
+@media(max-width:600px){.hs{align-items:stretch;width:100%}.hs input{width:100%}.grid{grid-template-columns:minmax(0,1fr)}.bar h2{font-size:26px;width:100%}.checks{grid-template-columns:1fr}table{font-size:13px}th,td{padding:6px 4px}.hide-s{display:none}}
 </style>
 </head>
 <body>
@@ -124,16 +166,30 @@ footer p{margin:4px 0}
       <h1>Champion <span>Lookup</span></h1>
       <p>Fan-made helper for Marvel Contest of Champions. Not affiliated with Kabam or Marvel.</p>
     </div>
-    <p id="stamp"></p>
+    <div class="hs"><input type="search" id="qs" list="champList" placeholder="Find a champion or paste a share code" aria-label="Find a champion and open its details, or paste a share code"><p id="stamp"></p></div>
   </div>
   <nav aria-label="Sections">
     <a href="#immunities" data-v="immunities">Immunities</a>
     <a href="#counters" data-v="counters">Counter finder</a>
     <a href="#war" data-v="war">Alliance War</a>
+    <a href="#plan" data-v="plan">War planner</a>
     <a href="#champions" data-v="champions">All champions</a>
+    <a href="#tiers" data-v="tiers">Tier list</a>
+    <a href="#releases" data-v="releases">Releases</a>
+    <a href="#classes" data-v="classes">Class wheel</a>
     <a href="#compare" data-v="compare">Compare</a>
+    <a href="#team" data-v="team">Team builder</a>
+    <a href="#rankup" data-v="rankup">Rank-up</a>
+    <a href="#masteries" data-v="masteries">Masteries</a>
     <a href="#roster" data-v="roster">My roster</a>
+    <a href="#about" data-v="about">About</a>
   </nav>
+  <div class="mnav"><label for="navSel">Go to</label><select id="navSel">
+    <optgroup label="Look up"><option value="immunities">Immunities</option><option value="counters">Counter finder</option><option value="champions">All champions</option><option value="tiers">Tier list</option><option value="releases">Releases</option><option value="classes">Class wheel</option><option value="compare">Compare</option></optgroup>
+    <optgroup label="Alliance War"><option value="war">Alliance War nodes</option><option value="plan">War planner</option><option value="team">Team builder</option></optgroup>
+    <optgroup label="Planning"><option value="rankup">Rank-up</option><option value="masteries">Masteries</option></optgroup>
+    <optgroup label="Me"><option value="roster">My roster</option><option value="about">About and sources</option></optgroup>
+  </select></div>
 </header>
 
 <main>
@@ -143,11 +199,13 @@ footer p{margin:4px 0}
       <input type="search" id="imSearch" placeholder="Filter by name" aria-label="Filter champions by name">
       <select id="imClass" aria-label="Class"></select>
     </div>
-    <p class="lede">Pick one or more immunities. Champions shown have all of them. Dashed tags only work with a synergy partner.</p>
+    <p class="lede">Pick immunities and ability counters. Champions shown have all of them. Dashed tags only work with a synergy partner.</p>
     <div class="chips" id="imChips"></div>
+    <p class="note" style="margin:4px 0 6px">Ability counters</p>
+    <div class="chips" id="abChips"></div>
     <div class="bar">
       <span class="count" id="imCount"></span>
-      <label class="tog"><input type="checkbox" id="imSyn" checked> Include synergy-only</label>
+      <label class="tog"><input type="checkbox" id="imSyn" checked> Include synergy-only and conditional</label>
       <label class="tog"><input type="checkbox" id="imMine"> Only my roster</label>
       <select id="imSort" aria-label="Sort"><option value="atk">Sort: attack tier</option><option value="name">Sort: name</option><option value="new">Sort: newest</option></select>
       <button class="btn g" id="imClear" type="button">Clear</button>
@@ -167,7 +225,7 @@ footer p{margin:4px 0}
         <label class="f">What does the fight throw at you?</label>
         <div class="checks" id="ctThreats"></div>
         <label class="tog"><input type="checkbox" id="ctMine"> Only my roster</label>
-        <p><button class="btn g" type="button" id="ctReset">Reset</button></p>
+        <p style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button class="btn g" type="button" id="ctReset">Reset</button><button class="btn g" type="button" id="ctShare">Copy share code</button><span class="note" id="ctShareMsg" role="status"></span></p>
       </div>
       <div>
         <div id="ctWarn"></div>
@@ -205,6 +263,54 @@ footer p{margin:4px 0}
     </table></div>
   </section>
 
+  <section class="view" id="v-plan">
+    <div class="bar"><h2>War planner</h2></div>
+    <p class="lede">For war officers: give each battlegroup member a path and three attackers. The last column shows which of that path's threats the team doesn't fully cover. Saved in this browser; export it as text for alliance chat.</p>
+    <div class="bar">
+      <select id="bgMap" aria-label="Map tier"><option value="easy">Easy / Normal</option><option value="inter">Intermediate</option><option value="heroic">Heroic</option><option value="challenger">Challenger</option></select>
+      <button class="btn g" type="button" id="bgAdd">Add member</button>
+      <button class="btn" type="button" id="bgExport">Copy plan as text</button>
+      <button class="btn g" type="button" id="bgClear">Clear plan</button>
+      <span class="note" id="bgMsg" role="status"></span>
+    </div>
+    <div id="bgSum"></div>
+    <div class="scroll"><table class="bg">
+      <thead><tr><th>Member</th><th>Path</th><th>Attacker 1</th><th>Attacker 2</th><th>Attacker 3</th><th>Coverage</th><th></th></tr></thead>
+      <tbody id="bgBody"></tbody>
+    </table></div>
+    <textarea id="bgText" rows="8" hidden aria-label="War plan as text" style="width:100%;margin-top:12px;font:14px/1.4 ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)"></textarea>
+  </section>
+
+  <section class="view" id="v-tiers">
+    <div class="bar"><h2>Tier list</h2><span class="count" id="tlCount"></span></div>
+    <p class="lede">Attack and defense tiers from the MCOC Guide Blog tier list (December 2026). This is one writer's opinion, so use it as a starting point. Champions are ordered by class within each tier; tap one for details.</p>
+    <div class="bar">
+      <select id="tlKind" aria-label="Tier list type"><option value="atk">Attack</option><option value="def">Defense</option></select>
+      <select id="tlClass" aria-label="Class"><option value="">All classes</option><option>Cosmic</option><option>Tech</option><option>Mutant</option><option>Skill</option><option>Science</option><option>Mystic</option></select>
+      <label class="tog"><input type="checkbox" id="tlMine"> Only my roster</label>
+    </div>
+    <div id="tlOut"></div>
+  </section>
+
+  <section class="view" id="v-releases">
+    <div class="bar"><h2>Release timeline</h2><span class="count" id="rlCount"></span></div>
+    <p class="lede">Every champion by release month, newest first. Dates come from the community wiki.</p>
+    <div class="bar">
+      <select id="rlYear" aria-label="Year"></select>
+      <select id="rlClass" aria-label="Class"><option value="">All classes</option><option>Cosmic</option><option>Tech</option><option>Mutant</option><option>Skill</option><option>Science</option><option>Mystic</option></select>
+    </div>
+    <div id="rlOut"></div>
+  </section>
+
+  <section class="view" id="v-classes">
+    <div class="bar"><h2>Class wheel</h2></div>
+    <p class="lede">Each arrow points from a class to the class it beats. Tap the defender's class to see which class to bring.</p>
+    <div class="cw">
+      <svg id="cwSvg" viewBox="0 0 300 300" role="group" aria-label="Class advantage wheel"></svg>
+      <div><label class="tog"><input type="checkbox" id="cwMine"> Only my roster</label><div id="cwOut"></div></div>
+    </div>
+  </section>
+
   <section class="view" id="v-compare">
     <div class="bar"><h2>Compare champions</h2></div>
     <p class="lede">Put two champions side by side. Rows where they differ are highlighted.</p>
@@ -212,9 +318,60 @@ footer p{margin:4px 0}
       <input type="text" id="cmpA" list="champList" placeholder="First champion" aria-label="First champion">
       <span class="note">vs</span>
       <input type="text" id="cmpB" list="champList" placeholder="Second champion" aria-label="Second champion">
-      <button class="btn g" type="button" id="cmpSwap">Swap</button>
+      <button class="btn g" type="button" id="cmpSwap">Swap</button><button class="btn g" type="button" id="cmpShare">Copy share code</button><span class="note" id="cmpShareMsg" role="status"></span>
     </div>
     <div id="cmpOut"></div>
+  </section>
+
+  <section class="view" id="v-team">
+    <div class="bar"><h2>Team builder</h2></div>
+    <p class="lede">Pick the three attackers you plan to bring, then a war path or the threats you expect. The grid shows who covers what (½ means only with a synergy or a condition), and the list below suggests champions for the gaps.</p>
+    <div class="bar">
+      <input type="text" id="tb0" list="champList" placeholder="Attacker 1" aria-label="Attacker 1">
+      <input type="text" id="tb1" list="champList" placeholder="Attacker 2" aria-label="Attacker 2">
+      <input type="text" id="tb2" list="champList" placeholder="Attacker 3" aria-label="Attacker 3">
+      <button class="btn g" type="button" id="tbClear">Clear</button><button class="btn g" type="button" id="tbShare">Copy share code</button><span class="note" id="tbShareMsg" role="status"></span>
+    </div>
+    <div class="bar">
+      <label class="f" for="tbTarget" style="margin:0">Has to beat</label>
+      <select id="tbTarget"></select>
+      <label class="tog"><input type="checkbox" id="tbMine"> Suggest only from my roster</label>
+    </div>
+    <div id="tbThreatsWrap"><div class="tags" id="tbThreats" style="gap:4px 16px;margin-bottom:12px"></div></div>
+    <div id="tbOut"></div>
+  </section>
+
+  <section class="view" id="v-rankup">
+    <div class="bar"><h2>Rank-up planner</h2></div>
+    <p class="lede">Add the rank ups you plan, and see every catalyst you need in total. Class catalysts are listed per class. Costs come from the community wiki rank chart; gold and ISO-8 are not included yet.</p>
+    <div class="bar">
+      <input type="text" id="ruN" list="champList" placeholder="Champion" aria-label="Champion">
+      <select id="ruR" aria-label="Rarity"><option value="2">2★</option><option value="3">3★</option><option value="4">4★</option><option value="5">5★</option><option value="6" selected>6★</option><option value="7">7★</option></select>
+      <label class="note" for="ruFrom">From R</label><select id="ruFrom"></select>
+      <label class="note" for="ruTo">to R</label><select id="ruTo"></select>
+      <button class="btn" type="button" id="ruAdd">Add</button>
+    </div>
+    <div class="bar">
+      <button class="btn g" type="button" id="ruRoster">Plan one rank up for my whole roster</button>
+      <button class="btn g" type="button" id="ruClear">Clear</button>
+      <span class="note" id="ruMsg" role="status"></span>
+    </div>
+    <div class="cw two">
+      <div class="scroll"><table><thead><tr><th>Champion</th><th>Class</th><th>Rank up</th><th></th></tr></thead><tbody id="ruRows"></tbody></table></div>
+      <div id="ruTot"></div>
+    </div>
+  </section>
+
+  <section class="view" id="v-masteries">
+    <div class="bar"><h2>Masteries</h2></div>
+    <p class="lede">Plan your mastery points. Raise or lower each mastery, or load a common setup; prerequisites are filled in for you. Max ranks come from the MCOC Guide Blog mastery guide (Nov 2026) and requirements and costs from the community wiki, so check them against the game.</p>
+    <div class="bar">
+      <select id="msPreset" aria-label="Load a preset"></select>
+      <label class="note" for="msBud">Points I have</label><input type="number" id="msBud" min="1" max="200" style="width:6em">
+      <button class="btn g" type="button" id="msReset">Reset</button>
+    </div>
+    <p id="msUsed"></p><p class="note" id="msCores"></p><div id="msWarn"></div>
+    <div class="mtrees" id="msTrees"></div>
   </section>
 
   <section class="view" id="v-roster">
@@ -230,11 +387,37 @@ footer p{margin:4px 0}
       <thead><tr><th>Champion</th><th>Class</th><th>Rarity</th><th>Rank</th><th>Sig</th><th></th></tr></thead>
       <tbody id="roBody"></tbody>
     </table></div>
-    <details style="margin-top:20px"><summary><b>Backup and restore</b></summary>
+    <h3 style="margin-top:24px">Your best war defenders</h3>
+    <p class="note">A rough guide: ranked by defense tier (Dec 2026 tier list), then rarity, rank and signature level. Tags show what each defender makes attackers deal with, so you can spread different problems across your nodes.</p>
+    <ol class="rank" id="roDef"></ol>
+    <details style="margin-top:20px"><summary><b>Paste a list of champions</b></summary>
+      <p class="note">One champion per line. Formats like <code>Hulkling 7* R2</code>, <code>Photon, 6, 5, 200</code> or <code>Doom 6★ r4 sig 80</code> work; names can be shortened. Check the preview, then add.</p>
+      <textarea id="imText" rows="6" style="width:100%;font:14px/1.4 ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)" aria-label="List of champions to import"></textarea>
+      <p><button class="btn g" type="button" id="imPreview">Preview</button></p>
+      <div id="imOut"></div>
+    </details>
+    <details style="margin-top:12px"><summary><b>Backup and restore</b></summary>
       <p class="note">Copy the text below and keep it somewhere safe. To restore, paste a backup in the box and press Restore. It replaces your current roster.</p>
       <textarea id="roText" rows="6" style="width:100%;font:14px/1.4 ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)" aria-label="Roster backup text"></textarea>
       <p style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn g" type="button" id="roCopy">Copy backup</button><button class="btn g" type="button" id="roLoad">Restore from box</button><span class="note" id="roMsg"></span></p>
     </details>
+  </section>
+  <section class="view" id="v-about">
+    <div class="bar"><h2>About and sources</h2></div>
+    <p class="lede">A free fan-made helper for Marvel Contest of Champions. It is not made by or affiliated with Kabam or Marvel, and it uses no game art, logos or branding. Data is gathered by hand from the sources below, so it can lag behind the game or contain mistakes.</p>
+    <div class="scroll"><table class="cmp">
+      <thead><tr><th>What</th><th>Source</th><th>Checked</th></tr></thead>
+      <tbody id="abBody"></tbody>
+    </table></div>
+    <h3 style="margin-top:20px">Good to know</h3>
+    <ul class="note">
+      <li>Tier lists are one writer's opinion. Use them as a starting point, not a rule.</li>
+      <li>Immunities from relics, masteries, nodes or high signature levels are not counted unless the source lists them.</li>
+      <li>Starter defender threat profiles are community knowledge and only cover some champions.</li>
+      <li>Rank-up costs cover catalysts only; gold and ISO-8 are not in the data yet.</li>
+      <li>Your roster, plans and settings are saved in this browser only. Use the backup on My roster to move them.</li>
+    </ul>
+    <p class="note">Found a mistake? Open an issue on the project's GitHub repository (swiksie/mcoc-champion-lookup) with the champion or node and the correct value.</p>
   </section>
 </main>
 
@@ -280,16 +463,20 @@ const classOpts = '<option value="">All classes</option>' + Object.keys(CLS).map
 $('#imClass').innerHTML = classOpts; $('#chClass').innerHTML = classOpts;
 
 /* routing */
-const VIEWS = ['immunities','counters','war','champions','compare','roster'];
+const VIEWS = ['immunities','counters','war','plan','champions','tiers','releases','classes','compare','team','rankup','masteries','roster','about'];
 function route() {
-  const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'immunities';
+  const [h, q] = location.hash.slice(1).split('?');
+  const v = VIEWS.includes(h) ? h : 'immunities';
+  if (q) applyState(v, q);
   VIEWS.forEach(x => $('#v-' + x).classList.toggle('on', x === v));
+  if ($('#navSel')) $('#navSel').value = v;
   document.querySelectorAll('nav a').forEach(a => a.toggleAttribute('aria-current', a.dataset.v === v) || a.dataset.v === v && a.setAttribute('aria-current','page'));
 }
 window.addEventListener('hashchange', route);
+$('#navSel').addEventListener('change', () => { location.hash = $('#navSel').value; });
 
 /* immunity filter */
-const imSel = new Set(['Bleed','Poison']);
+const imSel = new Set(['Bleed','Poison']), abSel = new Set();
 function renderChips() {
   const order = [...TOP_IMMS, ...IMMS.filter(i => !TOP_IMMS.includes(i))];
   $('#imChips').innerHTML = order.map(i => `<button type="button" class="chip" data-imm="${esc(i)}" aria-pressed="${imSel.has(i)}">${esc(i)}<span class="n">${C.filter(c => c.imm[i]).length}</span></button>`).join('');
@@ -302,15 +489,17 @@ function card(c, extra = '') {
 }
 function renderIm() {
   const q = $('#imSearch').value.trim().toLowerCase(), k = $('#imClass').value, syn = $('#imSyn').checked, mine = $('#imMine').checked;
-  let list = C.filter(c => [...imSel].every(i => c.imm[i] === true || (syn && c.imm[i])) && (!q || c.name.toLowerCase().includes(q)) && (!k || c.cls === k) && (!mine || own(c.name)));
+  let list = C.filter(c => [...imSel].every(i => c.imm[i] === true || (syn && c.imm[i])) && [...abSel].every(g => c.abil[g] === true || (syn && c.abil[g])) && (!q || c.name.toLowerCase().includes(q)) && (!k || c.cls === k) && (!mine || own(c.name)));
   const s = $('#imSort').value;
   list.sort(s === 'name' ? (a, b) => a.name.localeCompare(b.name) : s === 'new' ? (a, b) => (b.released || '9') .localeCompare(a.released || '9') : (a, b) => (TIERV[b.atk] ?? 0.8) - (TIERV[a.atk] ?? 0.8) || a.name.localeCompare(b.name));
   $('#imCount').textContent = `${list.length} champion${list.length === 1 ? '' : 's'}`;
-  $('#imGrid').innerHTML = list.length ? list.map(c => card(c, `<div class="tags">${immTags(c, imSel)}</div>`)).join('') : `<div class="empty">No champion has all of these${mine ? ' in your roster' : ''}. Try removing one.</div>`;
+  $('#imGrid').innerHTML = list.length ? list.map(c => card(c, `<div class="tags">${[...abSel].map(g => `<span class="tag m${c.abil[g] === true ? '' : ' s'}" title="${c.abil[g] === true ? '' : esc(c.abil[g])}">${esc(ABIL[g])}</span>`).join('')}${immTags(c, imSel)}</div>`)).join('') : `<div class="empty">No champion has all of these${mine ? ' in your roster' : ''}. Try removing one.</div>`;
 }
 $('#imChips').addEventListener('click', e => { const b = e.target.closest('[data-imm]'); if (!b) return; const i = b.dataset.imm; imSel.has(i) ? imSel.delete(i) : imSel.add(i); b.setAttribute('aria-pressed', imSel.has(i)); renderIm(); });
 ['#imSearch','#imClass','#imSyn','#imMine','#imSort'].forEach(s => $(s).addEventListener('input', renderIm));
-$('#imClear').addEventListener('click', () => { imSel.clear(); renderChips(); renderIm(); });
+$('#abChips').innerHTML = Object.keys(ABIL).sort((a, b) => ABIL[a].localeCompare(ABIL[b])).map(g => `<button type="button" class="chip" data-ab="${g}" aria-pressed="false">${esc(ABIL[g])}<span class="n">${C.filter(c => c.abil[g]).length}</span></button>`).join('');
+$('#abChips').addEventListener('click', e => { const b = e.target.closest('[data-ab]'); if (!b) return; const g = b.dataset.ab; abSel.has(g) ? abSel.delete(g) : abSel.add(g); b.setAttribute('aria-pressed', abSel.has(g)); renderIm(); });
+$('#imClear').addEventListener('click', () => { imSel.clear(); abSel.clear(); document.querySelectorAll('#abChips [data-ab]').forEach(x => x.setAttribute('aria-pressed', 'false')); renderChips(); renderIm(); });
 
 /* counter engine */
 function scoreAttacker(a, threats, defCls) {
@@ -377,7 +566,8 @@ const NODE_INFO = [
   [/^(Fight or Flight|Heavy-Hitter)$/, () => ({threats: ['Unstoppable']})],
   [/Disintegration$/, () => ({threats: ['Disintegrate'], text: 'Uses Disintegrate. Few champions are immune.'})],
   [/^Calcify/, () => ({threats: ['Petrify'], text: 'Calcify is likely Petrify-related. Check in game.'})],
-  [/^Electric Fluctuations/, () => ({threats: ['Shock'], text: 'Likely a Shock node. Check in game.'})],
+  [/^Electric Fluctuations/, () => ({warn: 'Shortens your buffs and weakens Robot attackers. Avoid buff-reliant and Robot attackers.'})],
+  [/^E\.M\.P\. Modification$/, () => ({threats: ['Poison'], tip: 'The defender barely takes damage unless Poisoned: bring an attacker that inflicts Poison, ideally one immune to it.'})],
   [/^Stunning Reflection \((.+)\)$/, m => ({tip: `Stunning this defender stuns you instead, until you inflict ${m[1]}. Attackers that inflict ${m[1]} turn the shield off.`})],
   [/^(Bleed|Poison|Armor Break) Immunity$/, m => ({warn: `Defender is immune to ${m[1]}. Attackers that rely on ${m[1]} lose damage.`, text: `The Defender is immune to ${m[1]}.`})],
   [/^Stun Immunity$/, () => ({warn: 'Defender cannot be Stunned. Parry-and-stun plans fail.'})],
@@ -454,21 +644,40 @@ function renderCh() {
 document.querySelector('#v-champions thead').addEventListener('click', e => { const th = e.target.closest('[data-s]'); if (!th) return; chSort = [th.dataset.s, chSort[0] === th.dataset.s ? -chSort[1] : 1]; renderCh(); });
 
 /* detail dialog, roster stars */
+const CSORT = C.filter(c => true).sort((a, b) => a.name.localeCompare(b.name));
 function openChamp(name) {
   const c = findC(name); if (!c) return;
-  const ab = Object.entries(c.abil);
-  const beats = C.filter(x => x !== c && !x.upcoming && x.threats && x.threats.some(t => MECH[t] ? MECH[t].some(g => c.abil[g]) : c.imm[t] === true)).map(x => x.name);
+  const X = D.extra || {}, ab = Object.entries(c.abil);
+  const beats = C.filter(x => x !== c && !x.upcoming && x.threats && x.threats.some(t => MECH[t] ? MECH[t].some(g => c.abil[g]) : c.imm[t] === true));
+  const syn = (X.synergies || []).filter(s => s.champ === c.name || s.partners.includes(c.name));
+  const th = (c.threats || []).filter(t => THREATS.includes(t));
+  const ctr = rankCounters(c, th, {limit: 5});
+  const i = CSORT.indexOf(c), prev = CSORT[(i - 1 + CSORT.length) % CSORT.length], next = CSORT[(i + 1) % CSORT.length];
+  const e = own(c.name) ? R[c.name] : null;
+  const opt = (vals, cur) => vals.map(v => `<option ${String(cur) === String(v) ? 'selected' : ''}>${v}</option>`).join('');
   $('#dlgBody').innerHTML = `<button class="x" type="button" aria-label="Close" id="dlgX">✕</button><h2>${esc(c.name)}</h2>
-  <p>${cls(c)} · ${c.upcoming ? 'Coming soon' : 'Released ' + fmtDate(c.released)} · ${star(c)} roster</p>
+  <p>${cls(c)} · ${c.upcoming ? 'Coming soon' : 'Released ' + fmtDate(c.released)}</p>
+  ${X.summaries && X.summaries[c.name] ? `<p>${esc(X.summaries[c.name])}</p>` : ''}
+  <div class="dro">${e ? `<b>In my roster</b> <select id="dlR" aria-label="Rarity">${opt([4,5,6,7], e.r)}</select>★ <label>R <select id="dlK" aria-label="Rank">${opt([1,2,3,4,5,6], e.k)}</select></label> <label>Sig <input type="number" id="dlS" min="0" max="200" value="${+e.sig || 0}" style="width:5em"></label> <button type="button" class="btn g sm" id="dlRm">Remove</button>` : `<span class="note">Not in your roster.</span> <button type="button" class="btn g sm" id="dlAdd">Add as 6★ R1</button>`}</div>
   <h4>Tiers (Dec 2026)</h4><p>Attack ${c.atk || 'not ranked'} · Defense ${c.def || 'not ranked'}</p>
   <h4>Immunities</h4>${Object.keys(c.imm).length ? `<div class="tags">${immTags(c, new Set())}</div>${Object.entries(c.imm).filter(([, v]) => v !== true).map(([k, v]) => `<p class="note">${esc(k)} only with ${esc(v)} on the team.</p>`).join('')}` : '<p class="note">None listed in the source.</p>'}
   <h4>Ability counters</h4>${ab.length ? `<div class="tags">${ab.map(([k, v]) => `<span class="tag" title="${v === true ? '' : esc(v)}">${esc(ABIL[k])}${v === true ? '' : ': ' + esc(v)}</span>`).join('')}</div>` : '<p class="note">None listed in the source.</p>'}
-  ${c.threats ? `<h4>Starter threat profile as a defender</h4><p>${esc(c.threats.filter(t => THREATS.includes(t)).join(', '))}</p>` : ''}
-  ${beats.length ? `<h4>Handles these profiled defenders</h4><p class="note">${beats.map(esc).join(', ')}</p>` : ''}
-  <p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="#counters" id="dlgCt">Find counters to ${esc(c.name)}</a></p>`;
+  ${syn.length ? `<h4>Synergies</h4>${syn.map(s => `<p class="note"><b>${[s.champ, ...s.partners].filter(n => n !== c.name).map(esc).join(', ')}</b>: ${esc(s.effect)}</p>`).join('')}` : ''}
+  ${th.length ? `<h4>As a defender</h4><p>Starter threat profile: ${esc(th.join(', '))}</p>` : ''}
+  <h4>Top counters${th.length ? '' : ' (class and attack tier only)'}</h4><div class="picks">${ctr.map(x => chip(x.a)).join('') || '<span class="note">No match.</span>'}</div>
+  ${beats.length ? `<h4>Handles these profiled defenders</h4><div class="picks">${beats.map(chip).join('')}</div>` : ''}
+  <p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="#counters" id="dlgCt">Full counter list</a><a class="btn g" href="#compare" id="dlgCmp">Compare</a><span style="flex:1"></span><button type="button" class="btn g" data-open="${esc(prev.name)}" aria-label="Previous: ${esc(prev.name)}">← Prev</button><button type="button" class="btn g" data-open="${esc(next.name)}" aria-label="Next: ${esc(next.name)}">Next →</button></p>`;
   $('#dlgX').addEventListener('click', () => $('#dlg').close());
   $('#dlgCt').addEventListener('click', () => { $('#dlg').close(); setDefender(c.name); });
-  $('#dlg').showModal();
+  $('#dlgCmp').addEventListener('click', () => { $('#dlg').close(); $('#cmpA').value = c.name; renderCmp(); });
+  const sync = () => { saveRoster(); renderRo(); document.querySelectorAll(`[data-star="${CSS.escape(c.name)}"]`).forEach(x => x.setAttribute('aria-pressed', own(c.name))); };
+  if (e) {
+    ['#dlR', '#dlK'].forEach((s, j) => $(s).addEventListener('change', () => { R[c.name][j ? 'k' : 'r'] = $(s).value; sync(); }));
+    $('#dlS').addEventListener('change', () => { R[c.name].sig = Math.max(0, Math.min(200, Math.round(+$('#dlS').value || 0))); sync(); });
+    $('#dlRm').addEventListener('click', () => { delete R[c.name]; sync(); openChamp(c.name); });
+  } else $('#dlAdd').addEventListener('click', () => { R[c.name] = {r: '6', k: '1', sig: 0}; sync(); openChamp(c.name); });
+  if (!$('#dlg').open) $('#dlg').showModal();
+  $('#dlgBody').scrollTop = 0;
 }
 document.addEventListener('click', e => {
   const s = e.target.closest('[data-star]');
@@ -481,6 +690,8 @@ $('#dlg').addEventListener('click', e => { if (e.target.id === 'dlg') $('#dlg').
 
 /* roster */
 function renderRo() {
+  if ($('#tlOut').innerHTML) { renderTl(); renderCw(); }
+  renderDef();
   const names = Object.keys(R).filter(n => findC(n)).sort((a, b) => a.localeCompare(b));
   $('#roCount').textContent = `${names.length} champion${names.length === 1 ? '' : 's'}`;
   const opt = (vals, cur) => vals.map(v => `<option ${String(cur) === String(v) ? 'selected' : ''}>${v}</option>`).join('');
@@ -568,16 +779,287 @@ function renderPlan(mp, sec) {
   ${per.map(p => `<div class="buff"><b>Node ${p.n.node}</b><span>${esc(p.n.buffs.join(', '))}${p.threats.length ? `<br>Threats: ${esc(p.threats.join(', '))}` : ''}${p.warns.length ? `<br>${p.warns.map(esc).join('<br>')}` : ''}</span></div>`).join('')}
   <label class="tog"><input type="checkbox" id="awMine" ${mine ? 'checked' : ''}> Only my roster</label>
   <h3 style="margin-top:12px">Best attackers for this path</h3>
-  <p class="note">Threats used: ${threats.length ? esc(threats.join(', ')) : 'none of the nodes on this path have damage threats we track'}. Pick a single node for a defender-specific list.</p>
+  <p class="note">Threats used: ${threats.length ? esc(threats.join(', ')) : 'none of the nodes on this path have damage threats we track'}. Pick a single node for a defender-specific list, or <a href="#team" id="awToTb">check your team against this path</a>.</p>
   <ol class="rank">${rankHtml(rankCounters(null, threats, {mine, limit: 10}), threats)}</ol>`;
   $('#awMine').addEventListener('change', () => renderPlan(mp, sec));
+  $('#awToTb').addEventListener('click', e => { e.preventDefault(); openTeam(mp, sec); });
 }
+
+/* team builder */
+let TEAM = ['', '', ''];
+try { const t = JSON.parse(localStorage.getItem('mcoc.team') || '[]'); if (Array.isArray(t)) TEAM = [0, 1, 2].map(i => typeof t[i] === 'string' ? t[i] : ''); } catch (e) {}
+const covers = (a, t) => MECH[t] ? (MECH[t].some(g => a.abil[g] === true) ? 'y' : MECH[t].some(g => a.abil[g]) ? 's' : '') : (a.imm[t] === true ? 'y' : a.imm[t] ? 's' : '');
+const pathThreats = v => { const [mp, sec] = v.split('|'); return [...new Set(AW.nodes.filter(n => n.map === mp && n.section === sec).flatMap(n => n.buffs.flatMap(b => nodeInfo(b).threats || [])))]; };
+$('#tbTarget').innerHTML = '<option value="">Threats I tick below</option>' + Object.entries(MAPN).map(([mp, label]) => `<optgroup label="War · ${esc(label)}">${[...new Set(AW.nodes.filter(n => n.map === mp).map(n => n.section))].map(s => `<option value="${esc(mp + '|' + s)}">${esc(s)}</option>`).join('')}</optgroup>`).join('');
+$('#tbThreats').innerHTML = THREATS.map(t => `<label class="tog"><input type="checkbox" value="${esc(t)}"> ${esc(t)}</label>`).join('');
+function renderTb() {
+  TEAM = [0, 1, 2].map(i => $('#tb' + i).value.trim());
+  try { localStorage.setItem('mcoc.team', JSON.stringify(TEAM)); localStorage.setItem('mcoc.teamTarget', $('#tbTarget').value); } catch (e) {}
+  const tgt = $('#tbTarget').value;
+  $('#tbThreatsWrap').hidden = !!tgt;
+  const threats = tgt ? pathThreats(tgt) : [...document.querySelectorAll('#tbThreats input:checked')].map(i => i.value);
+  const team = TEAM.map(findC).filter(Boolean);
+  const mine = $('#tbMine').checked;
+  if (!threats.length) { $('#tbOut').innerHTML = `<div class="empty">${tgt ? 'This path has no damage threats we track, so any strong team works.' : 'Tick the threats your team has to handle, or pick a war path.'}</div>`; return; }
+  const cell = v => v === 'y' ? '<td class="c ok">✓</td>' : v === 's' ? '<td class="c part" title="Only with a synergy or a condition">½</td>' : '<td class="c">–</td>';
+  const gaps = threats.filter(t => !team.some(a => covers(a, t) === 'y'));
+  const sugg = gaps.length ? rankCounters(null, gaps, {mine, limit: 8, pool: C.filter(c => !team.includes(c))}) : [];
+  $('#tbOut').innerHTML = `${team.length ? `<div class="scroll"><table class="cmp"><thead><tr><th>Threat</th>${team.map(a => `<th><button type="button" class="nm" data-open="${esc(a.name)}">${esc(a.name)}</button> ${rk(a)}</th>`).join('')}</tr></thead><tbody>
+  ${threats.map(t => `<tr${gaps.includes(t) ? ' class="gap"' : ''}><th scope="row">${esc(t)}</th>${team.map(a => cell(covers(a, t))).join('')}</tr>`).join('')}</tbody></table></div>` : '<p class="note">Add champions above to see what they cover.</p>'}
+  <p class="${gaps.length ? 'warn' : 'note'}">${gaps.length ? `Not fully covered: ${esc(gaps.join(', '))}.` : 'Every threat is covered by at least one champion.'}</p>
+  ${gaps.length ? `<h3 style="margin-top:12px">Best picks to fill the gaps${mine ? ' from your roster' : ''}</h3><ol class="rank">${rankHtml(sugg, gaps)}</ol>` : ''}`;
+}
+['#tb0', '#tb1', '#tb2'].forEach(s => { $(s).addEventListener('change', renderTb); $(s).addEventListener('input', () => { if (!$(s).value || findC($(s).value)) renderTb(); }); });
+['#tbTarget', '#tbThreats', '#tbMine'].forEach(s => $(s).addEventListener('change', renderTb));
+$('#tbClear').addEventListener('click', () => { [0, 1, 2].forEach(i => $('#tb' + i).value = ''); renderTb(); });
+function openTeam(mp, sec) { $('#tbTarget').value = mp + '|' + sec; renderTb(); location.hash = 'team'; }
+
+/* quick search */
+function quickOpen() { const raw = $('#qs').value.trim(); const m = raw.match(/^mcoc:([a-z]+)\?(.*)$/); if (m && VIEWS.includes(m[1])) { applyState(m[1], m[2]); $('#qs').value = ''; location.hash = m[1]; return; } const c = findC(raw); if (c) { openChamp(c.name); $('#qs').value = ''; } }
+$('#qs').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); quickOpen(); } });
+$('#qs').addEventListener('change', quickOpen);
+
+/* war defense helper */
+const RAR = {'7': 1.5, '6': 1, '5': 0, '4': -1};
+function renderDef() {
+  const list = Object.keys(R).map(findC).filter(Boolean).map(c => { const e = R[c.name]; return {c, e, s: (TIERV[c.def] ?? 0.3) + (RAR[e.r] ?? 0) + (+e.k || 1) * 0.25 + Math.min(200, +e.sig || 0) / 400}; }).sort((x, y) => y.s - x.s || x.c.name.localeCompare(y.c.name)).slice(0, 10);
+  $('#roDef').innerHTML = list.length ? list.map((x, i) => `<li><span class="no">${i + 1}</span><div><button type="button" class="nm" data-open="${esc(x.c.name)}">${esc(x.c.name)}</button> ${rk(x.c)}<br>${cls(x.c)}</div><span class="sc" title="Defense tier">${esc(x.c.def || '–')}</span><div class="why"><span class="tag">${x.c.def ? 'Defense tier ' + esc(x.c.def) : 'Not in the defense tier list'}</span>${x.e.sig ? `<span class="tag">Sig ${+x.e.sig}</span>` : ''}${(x.c.threats || []).filter(t => THREATS.includes(t)).map(t => `<span class="tag s">${esc(t)}</span>`).join('')}</div></li>`).join('') : '<div class="empty">Add champions to your roster to see your best defenders.</div>';
+}
+
+/* shareable links */
+function share(view, params, msgEl) {
+  const q = new URLSearchParams(Object.entries(params).filter(([, v]) => v)).toString();
+  const code = 'mcoc:' + view + (q ? '?' + q : '');
+  const show = t => { $(msgEl).textContent = t; };
+  try { navigator.clipboard.writeText(code).then(() => show('Share code copied. Paste it in "Find a champion" at the top to open this setup.'), () => show('Copy this share code: ' + code)); } catch (e) { show('Copy this share code: ' + code); }
+}
+$('#ctShare').addEventListener('click', () => share('counters', {d: $('#ctDef').value.trim(), t: [...document.querySelectorAll('#ctThreats input:checked')].map(i => i.value).join(',')}, '#ctShareMsg'));
+$('#cmpShare').addEventListener('click', () => share('compare', {a: $('#cmpA').value.trim(), b: $('#cmpB').value.trim()}, '#cmpShareMsg'));
+$('#tbShare').addEventListener('click', () => share('team', {m: TEAM.join(','), p: $('#tbTarget').value, t: $('#tbTarget').value ? '' : [...document.querySelectorAll('#tbThreats input:checked')].map(i => i.value).join(',')}, '#tbShareMsg'));
+function applyState(v, q) {
+  const p = new URLSearchParams(q), list = k => (p.get(k) || '').split(',').map(s => s.trim()).filter(Boolean);
+  if (v === 'counters') { setDefender(p.get('d') || ''); if (p.has('t')) { const t = list('t'); document.querySelectorAll('#ctThreats input').forEach(i => i.checked = t.includes(i.value)); renderCt(); } }
+  if (v === 'compare') { if (p.has('a')) $('#cmpA').value = p.get('a'); if (p.has('b')) $('#cmpB').value = p.get('b'); renderCmp(); }
+  if (v === 'team') {
+    if (p.has('m')) { const m = (p.get('m') || '').split(','); [0, 1, 2].forEach(i => $('#tb' + i).value = (m[i] || '').trim()); }
+    const tg = p.get('p') || ''; $('#tbTarget').value = [...$('#tbTarget').options].some(o => o.value === tg) ? tg : '';
+    if (p.has('t')) { const t = list('t'); document.querySelectorAll('#tbThreats input').forEach(i => i.checked = t.includes(i.value)); }
+    renderTb();
+  }
+}
+
+/* tier list */
+const TIERS = ['S+','S','A','B','C','D','E'], CORDER = ['Cosmic','Tech','Mutant','Skill','Science','Mystic'];
+const chip = c => `<button type="button" class="pick" data-open="${esc(c.name)}" style="--c:var(${CLS[c.cls]})">${esc(c.name)}${own(c.name) ? ` <small>${esc(R[c.name].r)}★R${esc(R[c.name].k)}</small>` : ''}</button>`;
+function renderTl() {
+  const f = $('#tlKind').value, k = $('#tlClass').value, mine = $('#tlMine').checked;
+  const pool = C.filter(c => c[f] && (!k || c.cls === k) && (!mine || own(c.name)));
+  $('#tlCount').textContent = `${pool.length} champion${pool.length === 1 ? '' : 's'}`;
+  $('#tlOut').innerHTML = pool.length ? TIERS.map(t => { const l = pool.filter(c => c[f] === t).sort((a, b) => CORDER.indexOf(a.cls) - CORDER.indexOf(b.cls) || a.name.localeCompare(b.name)); return l.length ? `<div class="tierrow"><b class="tl">${t}</b><div class="picks">${l.map(chip).join('')}</div></div>` : ''; }).join('') : `<div class="empty">No ${f === 'atk' ? 'attack' : 'defense'}-tiered champions match${mine ? ' in your roster' : ''}.</div>`;
+}
+['#tlKind', '#tlClass', '#tlMine'].forEach(s => $(s).addEventListener('change', renderTl));
+
+/* release timeline */
+function renderRl() {
+  const k = $('#rlClass').value, y = $('#rlYear').value;
+  const list = C.filter(c => (!k || c.cls === k) && (!y || (y === 'coming' ? c.upcoming : (c.released || '').startsWith(y)))).sort((a, b) => (b.released || '9999').localeCompare(a.released || '9999') || a.name.localeCompare(b.name));
+  const groups = new Map();
+  for (const c of list) { const g = c.released ? c.released.slice(0, 7) : 'coming'; if (!groups.has(g)) groups.set(g, []); groups.get(g).push(c); }
+  $('#rlCount').textContent = `${list.length} champion${list.length === 1 ? '' : 's'}`;
+  $('#rlOut').innerHTML = list.length ? [...groups].map(([g, l]) => `<div class="tierrow"><b class="tl mo">${g === 'coming' ? 'Coming soon' : esc(new Date(g + '-15T12:00:00').toLocaleDateString(undefined, {year: 'numeric', month: 'short'}))}</b><div class="picks">${l.map(chip).join('')}</div></div>`).join('') : '<div class="empty">No champions match.</div>';
+}
+$('#rlYear').innerHTML = '<option value="">All years</option><option value="coming">Coming soon</option>' + [...new Set(C.filter(c => c.released).map(c => c.released.slice(0, 4)))].sort().reverse().map(y => `<option>${y}</option>`).join('');
+['#rlClass', '#rlYear'].forEach(s => $(s).addEventListener('change', renderRl));
+
+/* class wheel */
+let cwSel = 'Mystic';
+function renderCw() {
+  const W = 300, cx = 150, cy = 150, r = 105;
+  const pos = CORDER.map((k, i) => { const a = -Math.PI / 2 + i * Math.PI / 3; return [k, cx + r * Math.cos(a), cy + r * Math.sin(a)]; });
+  const P = Object.fromEntries(pos.map(([k, x, y]) => [k, [x, y]]));
+  const arrows = CORDER.map(k => { const [x1, y1] = P[k], [x2, y2] = P[BEATS[k]]; const dx = x2 - x1, dy = y2 - y1, d = Math.hypot(dx, dy), ux = dx / d, uy = dy / d; return `<line x1="${x1 + ux * 30}" y1="${y1 + uy * 30}" x2="${x2 - ux * 34}" y2="${y2 - uy * 34}" class="${BEATS[k] === cwSel ? 'hot' : ''}" marker-end="url(#ah${BEATS[k] === cwSel ? 'h' : ''})"/>`; }).join('');
+  $('#cwSvg').innerHTML = `<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--mute)"/></marker><marker id="ahh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--acc)"/></marker></defs>${arrows}${pos.map(([k, x, y]) => `<g class="cwn${k === cwSel ? ' on' : ''}" data-cw="${k}" tabindex="0" role="button" aria-label="${k}"><circle cx="${x}" cy="${y}" r="28" style="fill:var(${CLS[k]})"/><text x="${x}" y="${y + 4}" text-anchor="middle">${k}</text></g>`).join('')}`;
+  const win = cwBeat(), mine = $('#cwMine').checked;
+  const top = C.filter(c => c.cls === win && !c.upcoming && (!mine || own(c.name))).sort((a, b) => (TIERV[b.atk] ?? 0.8) - (TIERV[a.atk] ?? 0.8) || a.name.localeCompare(b.name)).slice(0, 12);
+  $('#cwOut').innerHTML = `<p><b>${esc(cwSel)}</b> defenders are beaten by <b>${esc(win)}</b> attackers, and ${esc(cwSel)} beats <b>${esc(BEATS[cwSel])}</b>. Class advantage gives the attacker a damage edge in the fight.</p>
+  <h3>Top ${esc(win)} attackers${mine ? ' in your roster' : ''}</h3>${top.length ? `<div class="picks">${top.map(chip).join('')}</div>` : `<div class="empty">No ${esc(win)} champions${mine ? ' in your roster' : ''}.</div>`}`;
+}
+function cwBeat() { return Object.keys(BEATS).find(k => BEATS[k] === cwSel); }
+$('#cwSvg').addEventListener('click', e => { const g = e.target.closest('[data-cw]'); if (g) { cwSel = g.dataset.cw; renderCw(); } });
+$('#cwSvg').addEventListener('keydown', e => { const g = e.target.closest('[data-cw]'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); cwSel = g.dataset.cw; renderCw(); $(`[data-cw="${cwSel}"]`).focus(); } });
+$('#cwMine').addEventListener('change', renderCw);
+
+/* battlegroup planner */
+let BG = {map: 'heroic', rows: []};
+try { const b = JSON.parse(localStorage.getItem('mcoc.bg') || 'null'); if (b && Array.isArray(b.rows)) BG = {map: MAPN[b.map] ? b.map : 'heroic', rows: b.rows.filter(r => r && typeof r === 'object').map(r => ({n: String(r.n || ''), p: String(r.p || ''), a: [0, 1, 2].map(i => String((r.a || [])[i] || ''))}))}; } catch (e) {}
+if (!BG.rows.length) BG.rows = Array.from({length: 10}, () => ({n: '', p: '', a: ['', '', '']}));
+const saveBg = () => { try { localStorage.setItem('mcoc.bg', JSON.stringify(BG)); } catch (e) {} };
+const bgPaths = () => [...new Set(AW.nodes.filter(n => n.map === BG.map).map(n => n.section))];
+function bgGaps(r) { if (!r.p) return null; const th = pathThreats(BG.map + '|' + r.p); const team = r.a.map(findC).filter(Boolean); return {th, team, gaps: th.filter(t => !team.some(a => covers(a, t) === 'y'))}; }
+function bgStatus(r) {
+  const g = bgGaps(r); if (!g) return '<span class="note">Pick a path</span>';
+  if (!g.team.length) return '<span class="note">Add attackers</span>';
+  if (!g.th.length) return '<span class="tag">No tracked threats</span>';
+  return g.gaps.length ? `<span class="tag m" title="Not covered">Missing: ${esc(g.gaps.join(', '))}</span>` : '<span class="tag">All threats covered</span>';
+}
+function renderBg() {
+  $('#bgMap').value = BG.map;
+  const paths = bgPaths();
+  $('#bgBody').innerHTML = BG.rows.map((r, i) => `<tr data-i="${i}"><td><input type="text" data-k="n" value="${esc(r.n)}" placeholder="Member ${i + 1}" aria-label="Member ${i + 1} name"></td><td><select data-k="p" aria-label="Path for member ${i + 1}"><option value="">Path…</option>${paths.map(p => `<option ${p === r.p ? 'selected' : ''}>${esc(p)}</option>`).join('')}</select></td>${[0, 1, 2].map(j => `<td><input type="text" list="champList" data-k="a${j}" value="${esc(r.a[j])}" placeholder="Attacker ${j + 1}" aria-label="Member ${i + 1} attacker ${j + 1}"${r.a[j] && !findC(r.a[j]) ? ' class="bad"' : ''}></td>`).join('')}<td class="st">${bgStatus(r)}</td><td><button type="button" class="btn g sm" data-rm="${i}" aria-label="Remove row ${i + 1}">✕</button></td></tr>`).join('');
+  bgSummary();
+}
+function bgSummary() {
+  const paths = bgPaths(), used = new Map();
+  BG.rows.forEach(r => { if (r.p) used.set(r.p, (used.get(r.p) || 0) + 1); });
+  const open = paths.filter(p => !used.has(p)), dbl = [...used].filter(([, n]) => n > 1).map(([p]) => p);
+  $('#bgSum').innerHTML = `${open.length ? `<p class="warn">No one on: ${esc(open.join(', '))}.</p>` : '<p class="note">Every path has someone assigned.</p>'}${dbl.length ? `<p class="note">More than one member on: ${esc(dbl.join(', '))}.</p>` : ''}`;
+}
+$('#bgBody').addEventListener('input', e => {
+  const k = e.target.dataset.k, tr = e.target.closest('[data-i]'); if (!k || !tr) return;
+  const r = BG.rows[+tr.dataset.i];
+  if (k === 'n') r.n = e.target.value; else if (k === 'p') r.p = e.target.value; else { r.a[+k.slice(1)] = e.target.value; e.target.classList.toggle('bad', !!e.target.value && !findC(e.target.value)); }
+  saveBg(); tr.querySelector('.st').innerHTML = bgStatus(r); bgSummary();
+});
+$('#bgBody').addEventListener('click', e => { const b = e.target.closest('[data-rm]'); if (!b) return; BG.rows.splice(+b.dataset.rm, 1); saveBg(); renderBg(); });
+$('#bgAdd').addEventListener('click', () => { BG.rows.push({n: '', p: '', a: ['', '', '']}); saveBg(); renderBg(); });
+$('#bgMap').addEventListener('change', () => { BG.map = $('#bgMap').value; const ps = bgPaths(); BG.rows.forEach(r => { if (!ps.includes(r.p)) r.p = ''; }); saveBg(); renderBg(); });
+$('#bgClear').addEventListener('click', () => { BG.rows = Array.from({length: 10}, () => ({n: '', p: '', a: ['', '', '']})); saveBg(); renderBg(); $('#bgMsg').textContent = 'Plan cleared.'; });
+$('#bgExport').addEventListener('click', () => {
+  const lines = [`War plan · ${MAPN[BG.map]} · Season ${AW.season}`, ...bgPaths().map(p => { const rs = BG.rows.filter(r => r.p === p); return `${p}: ${rs.length ? rs.map(r => `${r.n || 'Unnamed'} (${r.a.filter(Boolean).join(', ') || 'no attackers yet'})`).join('; ') : 'OPEN'}`; })];
+  const t = lines.join('\n'); $('#bgText').value = t; $('#bgText').hidden = false;
+  try { navigator.clipboard.writeText(t).then(() => $('#bgMsg').textContent = 'Copied. Paste it in alliance chat.', () => $('#bgMsg').textContent = 'Copy the text below.'); } catch (e) { $('#bgMsg').textContent = 'Copy the text below.'; }
+});
+
+/* rank-up planner */
+const RU = (D.extra || {}).rankup || {};
+let RUP = [];
+try { const x = JSON.parse(localStorage.getItem('mcoc.rankup') || '[]'); if (Array.isArray(x)) RUP = x.filter(r => r && findC(r.n) && RU[r.r]); } catch (e) {}
+const saveRup = () => { try { localStorage.setItem('mcoc.rankup', JSON.stringify(RUP)); } catch (e) {} };
+const ruMax = r => (RU[r] || {}).max || 1;
+function ruCost(r, from, to, cls) {
+  const out = [];
+  for (let k = from; k < to; k++) for (const [n, t, kind] of (RU[r].steps[k] || [])) out.push([n, t, kind === 'Class' ? cls : kind]);
+  return out;
+}
+function ruFill(sel, lo, hi, cur) { sel.innerHTML = Array.from({length: hi - lo + 1}, (_, i) => lo + i).map(v => `<option ${v === cur ? 'selected' : ''}>${v}</option>`).join(''); }
+function ruForm() {
+  const r = $('#ruR').value, mx = ruMax(r);
+  const from = Math.min(+$('#ruFrom').value || 1, mx - 1 || 1);
+  ruFill($('#ruFrom'), 1, Math.max(1, mx - 1), from);
+  ruFill($('#ruTo'), from + 1 <= mx ? from + 1 : mx, mx, Math.min(Math.max(+$('#ruTo').value || from + 1, from + 1), mx));
+}
+function renderRu() {
+  $('#ruRows').innerHTML = RUP.length ? RUP.map((x, i) => { const c = findC(x.n); return `<tr><td><button type="button" class="nm" data-open="${esc(c.name)}">${esc(c.name)}</button></td><td class="c">${cls(c)}</td><td class="c">${esc(x.r)}★ R${x.f} → R${x.t}</td><td class="c"><button type="button" class="btn g sm" data-rurm="${i}" aria-label="Remove ${esc(c.name)}">✕</button></td></tr>`; }).join('') : '<tr><td colspan="4" class="note">Nothing planned yet. Add a champion above, or load your roster.</td></tr>';
+  const tot = new Map();
+  for (const x of RUP) for (const [n, t, kind] of ruCost(x.r, x.f, x.t, findC(x.n).cls)) { const key = kind + '|' + t; tot.set(key, (tot.get(key) || 0) + n); }
+  const order = k => { const [kind, t] = k.split('|'); return (kind === 'Basic' ? 0 : kind === 'Alpha' ? 2 : 1) * 100 + (+t) + (kind !== 'Basic' && kind !== 'Alpha' ? CORDER.indexOf(kind) * 0.01 : 0); };
+  const keys = [...tot.keys()].sort((a, b) => order(a) - order(b));
+  $('#ruTot').innerHTML = keys.length ? `<table class="cmp"><thead><tr><th>Catalyst</th><th class="c">Needed</th></tr></thead><tbody>${keys.map(k => { const [kind, t] = k.split('|'); return `<tr><th scope="row">${CLS[kind] ? `<span class="cls"><i style="--c:var(${CLS[kind]})"></i>${esc(kind)}</span> class` : esc(kind)} · Tier ${t}</th><td class="c"><b>${tot.get(k)}</b></td></tr>`; }).join('')}</tbody></table>` : '';
+}
+$('#ruR').addEventListener('change', ruForm); $('#ruFrom').addEventListener('change', ruForm);
+$('#ruN').addEventListener('change', () => { const c = findC($('#ruN').value); if (c && own(c.name)) { $('#ruR').value = R[c.name].r; ruForm(); $('#ruFrom').value = Math.min(+R[c.name].k, ruMax(R[c.name].r) - 1); ruForm(); } });
+$('#ruAdd').addEventListener('click', () => {
+  const c = findC($('#ruN').value); if (!c) { $('#ruMsg').textContent = 'Pick a champion from the list.'; return; }
+  const r = $('#ruR').value, f = +$('#ruFrom').value, t = +$('#ruTo').value;
+  if (!(t > f)) { $('#ruMsg').textContent = 'The target rank must be higher.'; return; }
+  RUP.push({n: c.name, r, f, t}); saveRup(); renderRu(); $('#ruN').value = ''; $('#ruMsg').textContent = '';
+});
+$('#ruRows').addEventListener('click', e => { const b = e.target.closest('[data-rurm]'); if (!b) return; RUP.splice(+b.dataset.rurm, 1); saveRup(); renderRu(); });
+$('#ruRoster').addEventListener('click', () => {
+  const add = Object.keys(R).map(findC).filter(Boolean).filter(c => RU[R[c.name].r] && +R[c.name].k < ruMax(R[c.name].r)).map(c => ({n: c.name, r: R[c.name].r, f: +R[c.name].k, t: +R[c.name].k + 1}));
+  RUP = add; saveRup(); renderRu(); $('#ruMsg').textContent = add.length ? `Planned one rank up for each of ${add.length} roster champion${add.length === 1 ? '' : 's'} that can still rank up.` : 'No roster champions can rank up further.';
+});
+$('#ruClear').addEventListener('click', () => { RUP = []; saveRup(); renderRu(); });
+
+/* masteries planner */
+const MS = (D.extra || {}).masteries || [], MSP = (D.extra || {}).masteryPresets || [];
+const MSBY = Object.fromEntries(MS.map(m => [m.name, m]));
+let MR = {}, MBUD = (D.extra || {}).masteryPoints || 63;
+try { const x = JSON.parse(localStorage.getItem('mcoc.mast') || '{}'); if (x && typeof x === 'object') { MR = Object.fromEntries(Object.entries(x.r || {}).filter(([k, v]) => MSBY[k] && v > 0).map(([k, v]) => [k, Math.min(+v, MSBY[k].max)])); if (+x.b > 0) MBUD = +x.b; } } catch (e) {}
+const saveMs = () => { try { localStorage.setItem('mcoc.mast', JSON.stringify({r: MR, b: MBUD})); } catch (e) {} };
+const treePts = (t, except) => MS.filter(m => m.tree === t && m.name !== except).reduce((s, m) => s + (MR[m.name] || 0), 0);
+function msOk(m) { if (!m.req) return true; const p = m.req.match(/^(\d+) pts$/); return p ? treePts(m.tree, m.name) >= +p[1] : (MR[m.req] || 0) >= 1; }
+function msApply(p) {
+  MR = {};
+  const need = n => { const m = MSBY[n]; if (!m) return; if (m.req && MSBY[m.req]) { need(m.req); MR[m.req] = Math.max(MR[m.req] || 0, 1); } };
+  for (const [k, v] of Object.entries(p.ranks)) { need(k); MR[k] = Math.min(v, MSBY[k].max); }
+  // fill "N points in tree" requirements with plain masteries, in list order
+  for (let pass = 0; pass < 3; pass++) for (const m of MS) { const q = (m.req || '').match(/^(\d+) pts$/); if (!q || !MR[m.name]) continue;
+    for (const f of MS) { if (treePts(m.tree, m.name) >= +q[1]) break; if (f.tree !== m.tree || f === m || /^(\d+) pts$/.test(f.req) || /Cosmic|Tech|Mutant|Skill|Science|Mystic/.test(f.cost) || (f.req && !(MR[f.req] >= 1))) continue;
+      while ((MR[f.name] || 0) < f.max && treePts(m.tree, m.name) < +q[1]) MR[f.name] = (MR[f.name] || 0) + 1; } }
+  saveMs(); renderMs();
+}
+function renderMs() {
+  const used = Object.values(MR).reduce((a, b) => a + b, 0);
+  $('#msBud').value = MBUD;
+  $('#msUsed').innerHTML = `<b>${used}</b> of ${MBUD} points used${used > MBUD ? ` <span class="tag m">${used - MBUD} over budget</span>` : ''}`;
+  const cores = {};
+  MS.filter(m => MR[m.name] > 0 && m.cost !== 'none').forEach(m => m.cost.split(',').forEach(c => { const [n, ...t] = c.trim().split(' '); const k = t.join(' '); cores[k] = (cores[k] || 0) + +n; }));
+  $('#msCores').innerHTML = Object.keys(cores).length ? 'Unlock cost: ' + Object.entries(cores).map(([k, n]) => `<span class="tag">${n} ${esc(k)} core${n === 1 ? '' : 's'}</span>`).join(' ') : 'No mastery cores needed.';
+  const bad = MS.filter(m => MR[m.name] > 0 && !msOk(m));
+  $('#msWarn').innerHTML = bad.length ? `<p class="warn">Requirements not met for: ${bad.map(m => esc(m.name) + ' (needs ' + esc(m.req.endsWith(' pts') ? m.req.replace(' pts', ' points in ' + m.tree) : m.req) + ')').join(', ')}.</p>` : '';
+  $('#msTrees').innerHTML = ['Offense', 'Defense', 'Proficiencies'].map(t => `<div class="mtree"><h3>${t} <span class="note">${treePts(t)} pts</span></h3>${MS.filter(m => m.tree === t).map(m => { const r = MR[m.name] || 0; return `<div class="mrow${r ? ' on' : ''}${r && !msOk(m) ? ' bad' : ''}"><div><b>${esc(m.name)}</b><span class="note">${esc(m.effect)}${m.req ? ' Needs ' + esc(m.req.endsWith(' pts') ? m.req.replace(' pts', ' points in ' + t) : m.req) + '.' : ''}${m.cost !== 'none' ? ' Unlock: ' + esc(m.cost) + ' core(s).' : ''}</span></div><div class="step"><button type="button" data-ms="${esc(m.name)}" data-d="-1" aria-label="Lower ${esc(m.name)}" ${r ? '' : 'disabled'}>−</button><span>${r}/${m.max}</span><button type="button" data-ms="${esc(m.name)}" data-d="1" aria-label="Raise ${esc(m.name)}" ${r < m.max ? '' : 'disabled'}>+</button></div></div>`; }).join('')}</div>`).join('');
+}
+$('#msTrees').addEventListener('click', e => { const b = e.target.closest('[data-ms]'); if (!b) return; const n = b.dataset.ms, m = MSBY[n]; MR[n] = Math.max(0, Math.min(m.max, (MR[n] || 0) + +b.dataset.d)); if (!MR[n]) delete MR[n]; saveMs(); renderMs(); const nb = document.querySelector(`[data-ms="${CSS.escape(n)}"][data-d="${b.dataset.d}"]`); if (nb && !nb.disabled) nb.focus(); });
+$('#msBud').addEventListener('change', () => { MBUD = Math.max(1, Math.min(200, Math.round(+$('#msBud').value || 63))); saveMs(); renderMs(); });
+$('#msPreset').innerHTML = '<option value="">Load a preset…</option>' + MSP.map((p, i) => `<option value="${i}">${esc(p.name)}</option>`).join('');
+$('#msPreset').addEventListener('change', () => { const p = MSP[+$('#msPreset').value]; if (p) msApply(p); $('#msPreset').value = ''; });
+$('#msReset').addEventListener('click', () => { MR = {}; saveMs(); renderMs(); });
+
+/* bulk roster import */
+const normN = s => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const NORM = C.map(c => [normN(c.name), c]);
+function fuzzy(q) {
+  const n = normN(q); if (!n) return null;
+  const exact = NORM.find(([k]) => k === n); if (exact) return exact[1];
+  const starts = NORM.filter(([k]) => k.startsWith(n)); if (starts.length === 1) return starts[0][1];
+  const words = n.split(' '), hits = NORM.filter(([k]) => words.every(w => k.split(' ').includes(w) || k.includes(w)));
+  return hits.length === 1 ? hits[0][1] : (starts.length ? starts.sort((a, b) => a[0].length - b[0].length)[0][1] : (hits.length ? hits.sort((a, b) => a[0].length - b[0].length)[0][1] : null));
+}
+function parseLine(line) {
+  let t = line.trim(); if (!t) return null;
+  let r = null, k = null, sig = null, m;
+  if ((m = t.match(/\b([4-7])\s*(?:\*|★|star)/i))) { r = m[1]; t = t.replace(m[0], ' '); }
+  if ((m = t.match(/\br(?:ank)?\s*([1-6])\b/i))) { k = m[1]; t = t.replace(m[0], ' '); }
+  if ((m = t.match(/\bsig\s*(\d{1,3})\b/i))) { sig = +m[1]; t = t.replace(m[0], ' '); }
+  const parts = t.split(/[,;\t|]/).map(x => x.trim()).filter(Boolean);
+  let name = parts.shift() || '';
+  const nums = parts.join(' ').match(/\d+/g) || [];
+  if (!r && nums.length) r = nums.shift(); if (!k && nums.length) k = nums.shift(); if (sig === null && nums.length) sig = +nums.shift();
+  name = name.replace(/\s+\d+\s*$/, '');
+  const c = fuzzy(name);
+  return {line: line.trim(), c, r: ['4','5','6','7'].includes(String(r)) ? String(r) : '6', k: ['1','2','3','4','5','6'].includes(String(k)) ? String(k) : '1', sig: Math.max(0, Math.min(200, sig || 0))};
+}
+let IMP = [];
+$('#imPreview').addEventListener('click', () => {
+  IMP = $('#imText').value.split(/\n/).map(parseLine).filter(Boolean);
+  const ok = IMP.filter(x => x.c), bad = IMP.filter(x => !x.c);
+  $('#imOut').innerHTML = IMP.length ? `<p class="note">${ok.length} matched, ${bad.length} not matched.</p>
+  ${ok.length ? `<div class="scroll"><table><thead><tr><th>You typed</th><th>Champion</th><th>Rarity</th><th>Rank</th><th>Sig</th></tr></thead><tbody>${ok.map(x => `<tr><td class="note">${esc(x.line)}</td><td><b>${esc(x.c.name)}</b>${own(x.c.name) ? ' <span class="tag">update</span>' : ''}</td><td class="c">${x.r}★</td><td class="c">R${x.k}</td><td class="c">${x.sig}</td></tr>`).join('')}</tbody></table></div>` : ''}
+  ${bad.length ? `<p class="warn">Not matched: ${bad.map(x => esc(x.line)).join(' · ')}</p>` : ''}
+  ${ok.length ? '<button class="btn" type="button" id="imApply">Add these to my roster</button>' : ''}` : '<p class="note">Paste at least one line.</p>';
+  const a = $('#imApply'); if (a) a.addEventListener('click', () => { ok.forEach(x => { R[x.c.name] = {r: x.r, k: x.k, sig: x.sig}; }); saveRoster(); renderRo(); renderIm(); renderCh(); document.querySelectorAll('[data-star]').forEach(s => s.setAttribute('aria-pressed', own(s.dataset.star))); $('#imOut').innerHTML = `<p class="note">Added or updated ${ok.length} champion${ok.length === 1 ? '' : 's'}.</p>`; $('#imText').value = ''; });
+});
+
+/* about */
+$('#abBody').innerHTML = [
+  ['Champion list, classes, release dates', 'Community MCOC wiki, List of Champions', '8 Dec 2026'],
+  ['Immunities and ability counters', 'MCOC Guide Blog immunity chart (updated 4 Nov 2026)', '8 Dec 2026'],
+  ['Attack and defense tiers', 'MCOC Guide Blog tier list, December 2026 (opinion)', '8 Dec 2026'],
+  [`Alliance War Season ${AW.season} maps`, 'Official Season ' + AW.season + ' post on the game\'s website', '8 Dec 2026'],
+  ['Node buff descriptions', 'Community MCOC wiki, Node page', '8 Dec 2026'],
+  ['Rank-up catalysts', 'Community MCOC wiki, Upgrading page', '8 Dec 2026'],
+  ['Masteries', 'Community wiki Masteries page; max ranks from the MCOC Guide Blog mastery guide (Nov 2026)', '8 Dec 2026'],
+  ['Defender threat profiles', 'General community knowledge', '8 Dec 2026'],
+].map(([a, b, d]) => `<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td><td class="c">${esc(d)}</td></tr>`).join('') + ((D.extra || {}).summaries ? '<tr><th scope="row">Ability summaries</th><td>Written for this site</td><td class="c">see repo</td></tr>' : '') + ((D.extra || {}).synergies ? '<tr><th scope="row">Synergies</th><td>See README in the repo</td><td class="c">see repo</td></tr>' : '');
 
 /* boot */
 try { const m = localStorage.getItem('mcoc.awMap'); if (m && MAPN[m]) $('#awMap').value = m; } catch (e) {}
 renderChips(); renderIm(); renderCh(); renderMap(); renderRo(); setDefender('Wolverine (Weapon X)');
 try { const [x, y] = JSON.parse(localStorage.getItem('mcoc.cmp') || '[]'); $('#cmpA').value = x || 'Wolverine (Weapon X)'; $('#cmpB').value = y || 'Hulkling'; } catch (e) {}
-renderCmp(); route();
+{ let tt = null; try { tt = localStorage.getItem('mcoc.teamTarget'); } catch (e) {} const ok = [...$('#tbTarget').options].map(o => o.value); if (tt === null) tt = ok.find(v => v.startsWith($('#awMap').value + '|') && pathThreats(v).length) || ''; if (ok.includes(tt)) $('#tbTarget').value = tt; }
+[0, 1, 2].forEach(i => $('#tb' + i).value = TEAM[i]); renderTb();
+renderCmp(); renderTl(); renderRl(); renderCw(); ruForm(); renderRu(); renderMs(); renderBg(); route();
 const first = document.querySelector('.node.dot'); if (first) first.click();
 }
 </script>

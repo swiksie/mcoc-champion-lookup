@@ -123,7 +123,77 @@ aw = {"season": 71, "defenseTactic": "Genesis 2026", "attackTactic": "Coda 2026"
       "nodes": nodes, "nodeText": node_text,
       "nodeTextSource": "https://marvel-contestofchampions.fandom.com/wiki/Node"}
 (ROOT / "data" / "aw-season-71.json").write_text(json.dumps(aw, ensure_ascii=False, indent=1), encoding="utf-8")
+print(len(champs), "champions,", len(nodes), "AW nodes")
+
+# Extra reference data (rank-up costs, ...) -> data/extra.json
+extra = {}
+rk_path = RAW / "rankup.txt" if "RAW" in globals() else ROOT / "data" / "raw" / "rankup.txt"
+if rk_path.exists():
+    ru = {}
+    for line in rk_path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        rar, frm, rest = line.split("|", 2)
+        r = ru.setdefault(rar, {"max": 0, "steps": {}})
+        if frm == "max":
+            r["max"] = int(rest)
+            continue
+        items = []
+        for part in rest.split(";"):
+            n, what = part.strip().split(" x ")
+            _, tier, kind = what.split()
+            items.append([int(n), int(tier), kind])
+        r["steps"][frm] = items
+    extra["rankup"] = ru
+    extra["rankupSource"] = "https://marvel-contestofchampions.fandom.com/wiki/Upgrading"
+(ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8")
+print("extra:", ", ".join(extra) or "none")
+
+# Masteries -> data/extra.json
+ms_path = ROOT / "data" / "raw" / "masteries.txt"
+if ms_path.exists():
+    ms, presets = [], []
+    for line in ms_path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split("|")
+        if parts[0] == "preset":
+            presets.append({"name": parts[1], "ranks": {k.strip(): int(v) for k, v in (x.split("=") for x in parts[2].split(","))}})
+            continue
+        tree, name, mx, req, cost, eff = parts
+        ms.append({"tree": tree, "name": name, "max": int(mx), "req": req, "cost": cost, "effect": eff})
+    names = {m["name"] for m in ms}
+    for m in ms:
+        if m["req"] and not m["req"].endswith(" pts") and m["req"] not in names:
+            print("mastery prerequisite not found:", m["req"])
+    for p in presets:
+        for k in p["ranks"]:
+            if k not in names:
+                print("preset mastery not found:", k)
+    extra["masteries"] = ms
+    extra["masteryPresets"] = presets
+    extra["masteryPoints"] = 63
+    (ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("masteries:", len(ms), "presets:", len(presets))
+
+# Optional: ability summaries (MCOC-20) and synergies (MCOC-14) -> data/extra.json
+sm_path = ROOT / "data" / "raw" / "summaries.txt"
+if sm_path.exists():
+    extra["summaries"] = {}
+    for line in sm_path.read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#") and "|" in line:
+            n, txt = line.split("|", 1)
+            extra["summaries"][n.strip()] = txt.strip()
+sy_path = ROOT / "data" / "raw" / "synergies.txt"
+if sy_path.exists():
+    extra["synergies"] = []
+    for line in sy_path.read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#") and line.count("|") >= 2:
+            n, partners, eff = [x.strip() for x in line.split("|", 2)]
+            extra["synergies"].append({"champ": n, "partners": [p.strip() for p in partners.split(",") if p.strip()], "effect": eff})
+(ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8")
+
 if missing:
     print("UNMATCHED:", sorted(missing), file=sys.stderr)
-
-print(len(champs), "champions,", len(nodes), "AW nodes")

@@ -7,7 +7,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-ARTIFACTS = ("data/champions.json", "data/aw-season-71.json", "dist/index.html")
+ARTIFACTS = ("data/champions.json", "data/aw-season-71.json", "data/extra.json", "dist/index.html")
 
 
 def main():
@@ -23,7 +23,7 @@ def main():
             )
             output = result.stdout + result.stderr
             print(output, end="")
-            if result.returncode or re.search(r"(?m)^UNMATCHED:", output):
+            if result.returncode or re.search(r"(?m)^(UNMATCHED:|mastery prerequisite not found:|preset mastery not found:)", output):
                 print(f"FAIL: {script} reported an error or unmatched name.", file=sys.stderr)
                 return 1
         stale = [
