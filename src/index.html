@@ -734,12 +734,21 @@ function renderMap() {
   $('#awLede').innerHTML = `Defense tactic ${esc(AW.defenseTactic)}, attack tactic ${esc(AW.attackTactic)}. Season started ${fmtDate(AW.seasonStart)}. Tiles with a red dot have damage nodes you can counter with immunities. The official post lists nodes 29 and 30 twice on the Easy/Normal map; both are shown. Expert and Elite maps are fully player-placed, so use the Heroic or Challenger buffs as a guide there. <a href="${esc(AW.source)}" target="_blank" rel="noopener">Official season post</a>`;
   $('#awMapEl').innerHTML = secs.map(s => `<div class="sechd"><h3 class="sec">${esc(s)}</h3><button type="button" class="btn g sm" data-plan="${esc(s)}">Plan this path</button></div><div class="map">${ns.map((n, i) => [n, i]).filter(([n]) => n.section === s).map(([n, i]) => { const id = mp + ':' + i; const dmg = n.buffs.some(b => (nodeInfo(b).threats || []).length); return `<button type="button" class="node ${dmg ? 'dot' : ''}" data-node="${id}" aria-pressed="${awSel === id}"><b>${n.node}</b><span>${esc(n.buffs.slice(0, 2).join(', '))}${n.buffs.length > 2 ? '…' : ''}</span></button>`; }).join('')}</div>`).join('');
 }
+function warMatchupNote(node, defender, mine) {
+  const spider = ['Spider-Man (Classic)', 'Spider-Gwen'].includes(defender?.name);
+  if (AW.season !== 71 || node.map !== 'easy' || node.node !== 15 ||
+      !node.buffs.includes('Tranquility 2') || !spider || (mine && !own('Venom'))) return '';
+  const venom = findC('Venom');
+  return `<p class="note"><button type="button" class="nm" data-open="Venom">${champLabel(venom)}</button> bypasses passive Evade while Klyntar Mutation is active. Tranquility removes buffs and resets Power, so check for Klyntar after each reset before attacking. <a href="https://forums.playcontestofchampions.com/en/discussion/99187/updated-champion-spotlight-venom/p1" target="_blank" rel="noopener noreferrer">Source</a></p>`;
+}
+
 function renderNode() {
   if (!awSel) return;
   const [mp, i] = awSel.split(':'); const n = AW.nodes.filter(x => x.map === mp)[+i];
   if (!n) return;
   const infos = n.buffs.map(b => [b, nodeInfo(b)]);
   const nodeThreats = [...new Set(infos.flatMap(([, x]) => x.threats || []))];
+  const unverified = infos.some(([, detail]) => !detail.text || detail.approx);
   const defSel = $('#awDef') ? $('#awDef').value : '';
   const def = findC(defSel) || (n.defenders.length === 1 ? findC(n.defenders[0]) : null);
   const extra = def && def.threats ? def.threats.filter(t => THREATS.includes(t)) : [];
@@ -754,8 +763,10 @@ function renderNode() {
   ${!n.summonerSelected ? `<p class="note">Pool: ${n.defenders.map(esc).join(', ')}. One is locked in per match.</p>` : ''}
   <label class="tog"><input type="checkbox" id="awMine" ${mine ? 'checked' : ''}> Only my roster</label>
   <h3 style="margin-top:12px">Best attackers</h3>
+  ${unverified ? '<p class="warn">Some buff details are unverified for this node. Check the in-game text before using these recommendations.</p>' : ''}
   <p class="note">Threats used: ${threats.length ? esc(threats.join(', ')) : 'none from this node'}${def ? '. Class matchup vs ' + esc(def.name) + ' (' + esc(def.cls) + ')' : ''}. For a custom mix, <a href="#counters" id="awToCt">open in the counter finder</a>.</p>
-  <ol class="rank">${rankHtml(rankCounters(def, threats, {mine, limit: 10}), threats)}</ol>`;
+  <ol class="rank">${rankHtml(rankCounters(def, threats, {mine, limit: 10}), threats)}</ol>
+  ${warMatchupNote(n, def, mine)}`;
   $('#awDef').addEventListener('change', renderNode);
   $('#awMine').addEventListener('change', renderNode);
   $('#awToCt').addEventListener('click', () => { if (def) $('#ctDef').value = def.name; document.querySelectorAll('#ctThreats input').forEach(x => x.checked = threats.includes(x.value)); renderCt(); });
