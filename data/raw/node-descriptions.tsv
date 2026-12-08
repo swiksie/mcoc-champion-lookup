@@ -137,3 +137,6 @@ Supercharge 2	~Every 15 second(s) the Defender activates a Power Gain Buff, gran
 Thorns (Physical) 1	~When struck by a contact attack, the Defender has a 60% chance to deal 10% of their Attack as a burst of Physical Damage to the Attacker.
 Thorns (Physical) 2	When struck by a contact attack, the Defender has a 60% chance to deal 10% of their Attack as a burst of Physical Damage to the Attacker.
 Tranquility 2	Every 20 seconds, all Buffs and Debuffs are removed from both Champions and both Champions are reset to 0 Power.
+Arc Overload 2.0	~At the start of the fight and then every 15 seconds, the Defender gains a short Armor Up and a large Regeneration buff.
+E.M.P. Modification	The Defender takes 90% less damage unless it is Poisoned, and Poison hurts it more. Both fighters' hits can apply Poison.
+Electric Fluctuations 2	~Shortens the Attacker's buffs, and Robot attackers lose Ability Accuracy.

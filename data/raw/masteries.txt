@@ -1,0 +1,63 @@
+# Masteries. Format: tree|name|maxRank|prerequisite (another mastery at rank 1, or "N pts" in this tree)|unlock cost|short effect (our words)
+# Max ranks: MCOC Guide Blog mastery guide (updated 4 Nov 2026). Prerequisites, unlock costs and effects: community wiki "Masteries" page (read 8 Dec 2026).
+# Mastery points available: up to 63 (wiki). Each rank costs 1 point.
+Offense|Strength|9||none|Flat Attack bonus for all champions.
+Offense|Greater Strength|9|Strength|none|Attack bonus as a % of base Attack.
+Offense|Pierce|3|Greater Strength|2 Stony|Crits ignore extra Armor and Resistance.
+Offense|Courage|3|Greater Strength|none|More Attack while below 50% Health.
+Offense|Lesser Precision|5|Pierce|none|Small Critical Rating bonus.
+Offense|Precision|5|Lesser Precision|5 Stony|Large Critical Rating bonus.
+Offense|Lesser Cruelty|5|Pierce|none|Small Critical Damage Rating bonus.
+Offense|Cruelty|5|Lesser Cruelty|5 Stony|Large Critical Damage Rating bonus.
+Offense|Extended Fury|4|4 pts|none|Fury buffs last longer.
+Offense|Enhanced Fury|4|Extended Fury|none|Fury buffs are stronger.
+Offense|Pure Skill|5|15 pts|5 Skill|Skill champions' crits ignore more Armor and Resistance.
+Offense|Mutagenesis|5|15 pts|5 Mutant|Bleeds on Mutant champions expire faster.
+Offense|Glass Cannon|3|15 pts|3 Stony|More Attack, less max Health.
+Offense|Recoil|3|Glass Cannon|1 Carbonadium|Big Attack boost on specials, but SP1 and SP2 cost Health.
+Offense|Liquid Courage|3|Recoil|1 Carbonadium|More Attack, with a permanent Poison on your champion.
+Offense|Double Edge|3|Recoil|2 Carbonadium|More Attack, with a Bleed on your champion at fight start.
+Offense|Despair|3|15 pts|2 Carbonadium|Your debuffs cut the enemy's healing and Regeneration.
+Offense|Deep Wounds|5|Despair|1 Carbonadium, 2 Stony|Your Bleeds last longer and can deal extra direct damage.
+Offense|Assassin|5|Deep Wounds|1 Carbonadium, 2 Stony|More Attack and accuracy against low-Health enemies.
+Offense|Unfazed|5|Despair|1 Carbonadium, 2 Stony|When the enemy Evades, chance to gain Crit Damage and brief Unstoppable.
+Defense|Vitality|9||none|Flat Health bonus for all champions.
+Defense|Greater Vitality|9|Vitality|none|Health bonus as a % of base Health.
+Defense|Salve|3|Greater Vitality|2 Stony|Slow Health recovery at fight start (not robots).
+Defense|Recovery|3|Salve|none|More Health from all healing.
+Defense|Energy Resistance|4|Greater Vitality|none|Less energy damage taken.
+Defense|Physical Resistance|4|Energy Resistance|1 Stony|Less physical damage taken.
+Defense|Block Proficiency|4|Greater Vitality|none|Less damage through blocks.
+Defense|Perfect Block|4|Block Proficiency|none|Chance to fully block a hit.
+Defense|Stand Your Ground|5|Perfect Block|1 Stony|Chance to resist Block Break.
+Defense|Collar Tech|5|15 pts|5 Tech|Tech champions reduce enemy Power gain.
+Defense|Serum Science|5|15 pts|5 Science|Science champions gain Energy Resistance.
+Defense|Willpower|3|15 pts|2 Carbonadium|Regenerate Health and gain Armor for each new debuff on you (not robots).
+Defense|Coagulate|3|Willpower|1 Carbonadium|Enemy Bleeds deal less damage.
+Defense|Suture|3|Coagulate|1 Carbonadium|Enemy Bleeds are shorter.
+Defense|Inequity|3|Willpower|2 Carbonadium|Take less damage from enemies carrying debuffs.
+Defense|Resonate|3|Inequity|2 Carbonadium|Your physical hits lower the enemy's Attack for a while.
+Proficiencies|Wisdom|3||none|Extra Summoner XP per reward.
+Proficiencies|Intelligence|5|Wisdom|1 Stony|More Summoner XP from rewards.
+Proficiencies|Limber|5||none|Enemy Stuns on you are shorter.
+Proficiencies|Parry|3|Limber|3 Stony|Blocking at the right moment cuts damage and Stuns the attacker.
+Proficiencies|Stupefy|3|Parry|none|Your Stuns last a little longer.
+Proficiencies|Petrify|3|Parry|none|Your Stuns cut enemy Health and Power gain.
+Proficiencies|Pacify|3|Petrify|none|Your Stuns lower enemy ability triggers.
+Proficiencies|Dexterity|3|Limber|2 Stony|Dashing back evades attacks and boosts your next Crit Rate.
+Proficiencies|Pittance|3||2 Stony|Extra Gold per reward.
+Proficiencies|Prosperity|3|Pittance|none|More Gold from rewards.
+Proficiencies|Cosmic Awareness|5|11 pts|5 Cosmic|Cosmic champions weaken enemy Armor Up.
+Proficiencies|Mystic Dispersion|5|11 pts|5 Mystic|Mystic champions gain Power when enemy buffs expire.
+Proficiencies|Detect Cosmic|3|11 pts|10 Cosmic|Reveals hidden Cosmic enemies on quest maps.
+Proficiencies|Detect Tech|3|11 pts|10 Tech|Reveals hidden Tech enemies on quest maps.
+Proficiencies|Detect Mystic|3|11 pts|10 Mystic|Reveals hidden Mystic enemies on quest maps.
+Proficiencies|Detect Mutant|3|11 pts|10 Mutant|Reveals hidden Mutant enemies on quest maps.
+Proficiencies|Detect Science|3|11 pts|10 Science|Reveals hidden Science enemies on quest maps.
+Proficiencies|Detect Skill|3|11 pts|10 Skill|Reveals hidden Skill enemies on quest maps.
+Proficiencies|Scouter Lens|3|11 pts|1 Carbonadium|Reveals enemy rating and stars on quest maps.
+# Presets: preset|name|Mastery=rank, ...  (prerequisites are filled in automatically at rank 1)
+preset|Attack, no suicides|Precision=5, Cruelty=5, Despair=3, Deep Wounds=5, Assassin=3, Block Proficiency=4, Mystic Dispersion=4
+preset|Suicides (Recoil)|Precision=5, Cruelty=5, Glass Cannon=1, Recoil=1, Liquid Courage=3, Double Edge=3, Willpower=3, Coagulate=3
+preset|War and Battlegrounds|Precision=5, Cruelty=5, Despair=3, Deep Wounds=5, Assassin=5, Limber=5, Mystic Dispersion=5
+preset|Balanced|Precision=5, Cruelty=5, Despair=1, Deep Wounds=5, Block Proficiency=4, Recovery=3, Willpower=1, Inequity=3, Mystic Dispersion=3
