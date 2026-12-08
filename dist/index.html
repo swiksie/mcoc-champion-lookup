@@ -268,32 +268,45 @@ $('#imClear').addEventListener('click', () => { imSel.clear(); renderChips(); re
 
 /* counter engine */
 function scoreAttacker(a, threats, defCls) {
-  let s = 0, hits = 0; const why = [];
+  let s = 0, hits = 0, full = 0; const why = [], missing = [];
   for (const t of threats) {
     if (MECH[t]) {
-      const tag = MECH[t].find(g => a.abil[g]);
-      if (tag) { const n = a.abil[tag]; s += n === true ? 3 : 2; hits++; why.push([`${ABIL[tag]} (vs ${t})` + (n === true ? '' : ': ' + n), 'm']); }
+      const tags = MECH[t].filter(g => a.abil[g]);
+      const tag = tags.find(g => a.abil[g] === true) || tags[0];
+      if (tag) {
+        const n = a.abil[tag]; hits++;
+        if (n === true) full++;
+        why.push([`${ABIL[tag]} (vs ${t})` + (n === true ? '' : ': ' + n), n === true ? 'm' : 's']);
+      } else missing.push(t);
     } else {
       const v = a.imm[t];
-      if (v === true) { s += 3; hits++; why.push([`Immune to ${t}`, 'm']); }
-      else if (v) { s += 1.5; hits++; why.push([`Immune to ${t} with ${v}`, 's']); }
+      if (v === true) { full++; hits++; why.push([`Immune to ${t}`, 'm']); }
+      else if (v) { hits++; why.push([`Conditional immunity to ${t}: requires ${v}`, 's']); }
+      else missing.push(t);
     }
   }
   if (defCls && BEATS[a.cls] === defCls) { s += 1.5; why.push(['Class advantage', '']); }
   if (defCls && BEATS[defCls] === a.cls) { s -= 1.5; why.push(['Class disadvantage', '']); }
-  const tv = TIERV[a.atk] ?? 0.8; s += tv;
+  s += TIERV[a.atk] ?? 0.8;
   why.push([a.atk ? `Attack tier ${a.atk}` : 'Not in tier list', '']);
-  return {a, s, hits, why};
+  return {a, s, hits, full, missing, why};
 }
 function rankCounters(def, threats, opts = {}) {
   const pool = (opts.pool || C).filter(a => !a.upcoming && a !== def && (!opts.mine || roster.has(a.name)));
   const scored = pool.map(a => scoreAttacker(a, threats, def ? def.cls : null));
-  const need = threats.length ? Math.max(1, Math.min(...[threats.length, Math.max(...scored.map(x => x.hits))])) : 0;
-  return scored.filter(x => x.hits >= need).sort((x, y) => y.hits - x.hits || y.s - x.s || x.a.name.localeCompare(y.a.name)).slice(0, opts.limit || 20);
+  return scored.filter(x => !threats.length || x.hits > 0)
+    .sort((x, y) => y.hits - x.hits || y.full - x.full || y.s - x.s || x.a.name.localeCompare(y.a.name))
+    .slice(0, opts.limit || 20);
 }
 function rankHtml(list, threats) {
-  if (!list.length) return '<div class="empty">No attackers match. Untick a threat or turn off "Only my roster".</div>';
-  return list.map((x, i) => `<li><span class="no">${i + 1}</span><div><button type="button" class="nm" data-open="${esc(x.a.name)}">${esc(x.a.name)}</button><br>${cls(x.a)}</div><span class="sc" title="Score">${threats.length ? x.hits + '/' + threats.length : ''}</span><div class="why">${x.why.map(([t, k]) => `<span class="tag ${k}">${esc(t)}</span>`).join('')}</div></li>`).join('');
+  if (!list.length) return '<div class="empty">No documented coverage. Try changing threats or roster filters; missing data does not prove a champion cannot counter the fight.</div>';
+  const warning = threats.length && list[0].full < threats.length
+    ? '<li class="warn">No unconditional full match in this pool. Results are conditional or partial; check the requirements before fighting.</li>' : '';
+  return warning + list.map((x, i) => {
+    const status = !threats.length ? 'General ranking, not a verified counter' : x.full === threats.length ? 'Full listed coverage' : x.hits === threats.length ? 'Conditional coverage' : 'Partial coverage';
+    const details = x.why.concat(x.missing.map(t => [`No documented counter: ${t}`, '']));
+    return `<li><span class="no">${i + 1}</span><div><button type="button" class="nm" data-open="${esc(x.a.name)}">${esc(x.a.name)}</button><br>${cls(x.a)}<br><span class="note">${status}</span></div><span class="sc" title="Unconditional / total selected threats">${threats.length ? x.full + '/' + threats.length : ''}</span><div class="why">${details.map(([t, k]) => `<span class="tag ${k}">${esc(t)}</span>`).join('')}</div></li>`;
+  }).join('');
 }
 $('#ctThreats').innerHTML = THREATS.map(t => `<label class="tog"><input type="checkbox" value="${esc(t)}"> ${esc(t)}</label>`).join('');
 function renderCt() {
