@@ -17,7 +17,7 @@ A fan-made helper for Marvel Contest of Champions. It is not affiliated with Kab
 - **Ability summaries**: one or two sentences per champion in the detail dialog. Data: `data/raw/summaries.txt`, written in our own words from the MCOC Fandom wiki (CC BY-SA).
 - **Masteries**: plan mastery points with presets, prerequisite checks, point budget and mastery core totals. Data: `data/raw/masteries.txt`.
 - **My roster**: paste a list to import many champions at once (fuzzy name matching with preview). the champions you own with rarity, rank and signature level. Saved in the browser (localStorage `mcoc.roster`), with a copy/paste backup. Other tabs can filter to it, and it ranks your best war defenders.
-- **Quick search and share codes**: the header box opens any champion, and "Copy share code" in the counter finder, compare and team builder copies a code that opens the same setup when pasted there. (Artifact links only carry a plain #tab, so a code is used instead of a URL.)
+- **Quick search and share codes**: the header box opens any champion, and "Copy share code" in the counter finder, compare and team builder copies a code that opens the same setup when pasted there. On a standalone site the same buttons copy a link with the selected champions and settings. Embedded previews use pasteable codes.
 
 - **About**: every data source with its check date, plus known gaps. On phones the tabs become a grouped "Go to" menu.
 

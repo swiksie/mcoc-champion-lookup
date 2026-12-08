@@ -970,11 +970,34 @@ function renderDef() {
 }
 
 /* shareable links */
-function share(view, params, msgEl) {
-  const q = new URLSearchParams(Object.entries(params).filter(([, v]) => v)).toString();
-  const code = 'mcoc:' + view + (q ? '?' + q : '');
-  const show = t => { $(msgEl).textContent = t; };
-  try { navigator.clipboard.writeText(code).then(() => show('Share code copied. Paste it in "Find a champion" at the top to open this setup.'), () => show('Copy this share code: ' + code)); } catch (e) { show('Copy this share code: ' + code); }
+function shareFragment(view, params) {
+  const query = Object.entries(params)
+    .filter(([, value]) => value !== undefined)
+    .map(([key, value]) => encodeURIComponent(key) + '=' + encodeURIComponent(value))
+    .join('&');
+  return view + (query ? '?' + query : '');
+}
+
+const shareHref = window.top === window.self && /^https?:$/.test(location.protocol) ? location.href : null;
+for (const id of ['ctShare', 'cmpShare', 'tbShare']) {
+  $('#' + id).textContent = shareHref ? 'Copy link' : 'Copy share code';
+}
+
+async function share(view, params, msgEl) {
+  const state = shareFragment(view, params);
+  let value = 'mcoc:' + state;
+  if (shareHref) {
+    const link = new URL(shareHref);
+    link.hash = state;
+    value = link.href;
+  }
+  const message = $(msgEl);
+  try {
+    await navigator.clipboard.writeText(value);
+    message.textContent = shareHref ? 'Link copied.' : 'Share code copied. Paste it in the header search box.';
+  } catch {
+    message.textContent = shareHref ? 'Copy this link: ' + value : 'Copy this share code: ' + value;
+  }
 }
 $('#ctShare').addEventListener('click', () => share('counters', {d: $('#ctDef').value.trim(), t: [...document.querySelectorAll('#ctThreats input:checked')].map(i => i.value).join(',')}, '#ctShareMsg'));
 $('#cmpShare').addEventListener('click', () => share('compare', {a: $('#cmpA').value.trim(), b: $('#cmpB').value.trim()}, '#cmpShareMsg'));
