@@ -452,5 +452,501 @@
    }
   }
  },
- "rankupSource": "https://marvel-contestofchampions.fandom.com/wiki/Upgrading"
+ "rankupSource": "https://marvel-contestofchampions.fandom.com/wiki/Upgrading",
+ "masteries": [
+  {
+   "tree": "Offense",
+   "name": "Strength",
+   "max": 9,
+   "req": "",
+   "cost": "none",
+   "effect": "Flat Attack bonus for all champions."
+  },
+  {
+   "tree": "Offense",
+   "name": "Greater Strength",
+   "max": 9,
+   "req": "Strength",
+   "cost": "none",
+   "effect": "Attack bonus as a % of base Attack."
+  },
+  {
+   "tree": "Offense",
+   "name": "Pierce",
+   "max": 3,
+   "req": "Greater Strength",
+   "cost": "2 Stony",
+   "effect": "Crits ignore extra Armor and Resistance."
+  },
+  {
+   "tree": "Offense",
+   "name": "Courage",
+   "max": 3,
+   "req": "Greater Strength",
+   "cost": "none",
+   "effect": "More Attack while below 50% Health."
+  },
+  {
+   "tree": "Offense",
+   "name": "Lesser Precision",
+   "max": 5,
+   "req": "Pierce",
+   "cost": "none",
+   "effect": "Small Critical Rating bonus."
+  },
+  {
+   "tree": "Offense",
+   "name": "Precision",
+   "max": 5,
+   "req": "Lesser Precision",
+   "cost": "5 Stony",
+   "effect": "Large Critical Rating bonus."
+  },
+  {
+   "tree": "Offense",
+   "name": "Lesser Cruelty",
+   "max": 5,
+   "req": "Pierce",
+   "cost": "none",
+   "effect": "Small Critical Damage Rating bonus."
+  },
+  {
+   "tree": "Offense",
+   "name": "Cruelty",
+   "max": 5,
+   "req": "Lesser Cruelty",
+   "cost": "5 Stony",
+   "effect": "Large Critical Damage Rating bonus."
+  },
+  {
+   "tree": "Offense",
+   "name": "Extended Fury",
+   "max": 4,
+   "req": "4 pts",
+   "cost": "none",
+   "effect": "Fury buffs last longer."
+  },
+  {
+   "tree": "Offense",
+   "name": "Enhanced Fury",
+   "max": 4,
+   "req": "Extended Fury",
+   "cost": "none",
+   "effect": "Fury buffs are stronger."
+  },
+  {
+   "tree": "Offense",
+   "name": "Pure Skill",
+   "max": 5,
+   "req": "15 pts",
+   "cost": "5 Skill",
+   "effect": "Skill champions' crits ignore more Armor and Resistance."
+  },
+  {
+   "tree": "Offense",
+   "name": "Mutagenesis",
+   "max": 5,
+   "req": "15 pts",
+   "cost": "5 Mutant",
+   "effect": "Bleeds on Mutant champions expire faster."
+  },
+  {
+   "tree": "Offense",
+   "name": "Glass Cannon",
+   "max": 3,
+   "req": "15 pts",
+   "cost": "3 Stony",
+   "effect": "More Attack, less max Health."
+  },
+  {
+   "tree": "Offense",
+   "name": "Recoil",
+   "max": 3,
+   "req": "Glass Cannon",
+   "cost": "1 Carbonadium",
+   "effect": "Big Attack boost on specials, but SP1 and SP2 cost Health."
+  },
+  {
+   "tree": "Offense",
+   "name": "Liquid Courage",
+   "max": 3,
+   "req": "Recoil",
+   "cost": "1 Carbonadium",
+   "effect": "More Attack, with a permanent Poison on your champion."
+  },
+  {
+   "tree": "Offense",
+   "name": "Double Edge",
+   "max": 3,
+   "req": "Recoil",
+   "cost": "2 Carbonadium",
+   "effect": "More Attack, with a Bleed on your champion at fight start."
+  },
+  {
+   "tree": "Offense",
+   "name": "Despair",
+   "max": 3,
+   "req": "15 pts",
+   "cost": "2 Carbonadium",
+   "effect": "Your debuffs cut the enemy's healing and Regeneration."
+  },
+  {
+   "tree": "Offense",
+   "name": "Deep Wounds",
+   "max": 5,
+   "req": "Despair",
+   "cost": "1 Carbonadium, 2 Stony",
+   "effect": "Your Bleeds last longer and can deal extra direct damage."
+  },
+  {
+   "tree": "Offense",
+   "name": "Assassin",
+   "max": 5,
+   "req": "Deep Wounds",
+   "cost": "1 Carbonadium, 2 Stony",
+   "effect": "More Attack and accuracy against low-Health enemies."
+  },
+  {
+   "tree": "Offense",
+   "name": "Unfazed",
+   "max": 5,
+   "req": "Despair",
+   "cost": "1 Carbonadium, 2 Stony",
+   "effect": "When the enemy Evades, chance to gain Crit Damage and brief Unstoppable."
+  },
+  {
+   "tree": "Defense",
+   "name": "Vitality",
+   "max": 9,
+   "req": "",
+   "cost": "none",
+   "effect": "Flat Health bonus for all champions."
+  },
+  {
+   "tree": "Defense",
+   "name": "Greater Vitality",
+   "max": 9,
+   "req": "Vitality",
+   "cost": "none",
+   "effect": "Health bonus as a % of base Health."
+  },
+  {
+   "tree": "Defense",
+   "name": "Salve",
+   "max": 3,
+   "req": "Greater Vitality",
+   "cost": "2 Stony",
+   "effect": "Slow Health recovery at fight start (not robots)."
+  },
+  {
+   "tree": "Defense",
+   "name": "Recovery",
+   "max": 3,
+   "req": "Salve",
+   "cost": "none",
+   "effect": "More Health from all healing."
+  },
+  {
+   "tree": "Defense",
+   "name": "Energy Resistance",
+   "max": 4,
+   "req": "Greater Vitality",
+   "cost": "none",
+   "effect": "Less energy damage taken."
+  },
+  {
+   "tree": "Defense",
+   "name": "Physical Resistance",
+   "max": 4,
+   "req": "Energy Resistance",
+   "cost": "1 Stony",
+   "effect": "Less physical damage taken."
+  },
+  {
+   "tree": "Defense",
+   "name": "Block Proficiency",
+   "max": 4,
+   "req": "Greater Vitality",
+   "cost": "none",
+   "effect": "Less damage through blocks."
+  },
+  {
+   "tree": "Defense",
+   "name": "Perfect Block",
+   "max": 4,
+   "req": "Block Proficiency",
+   "cost": "none",
+   "effect": "Chance to fully block a hit."
+  },
+  {
+   "tree": "Defense",
+   "name": "Stand Your Ground",
+   "max": 5,
+   "req": "Perfect Block",
+   "cost": "1 Stony",
+   "effect": "Chance to resist Block Break."
+  },
+  {
+   "tree": "Defense",
+   "name": "Collar Tech",
+   "max": 5,
+   "req": "15 pts",
+   "cost": "5 Tech",
+   "effect": "Tech champions reduce enemy Power gain."
+  },
+  {
+   "tree": "Defense",
+   "name": "Serum Science",
+   "max": 5,
+   "req": "15 pts",
+   "cost": "5 Science",
+   "effect": "Science champions gain Energy Resistance."
+  },
+  {
+   "tree": "Defense",
+   "name": "Willpower",
+   "max": 3,
+   "req": "15 pts",
+   "cost": "2 Carbonadium",
+   "effect": "Regenerate Health and gain Armor for each new debuff on you (not robots)."
+  },
+  {
+   "tree": "Defense",
+   "name": "Coagulate",
+   "max": 3,
+   "req": "Willpower",
+   "cost": "1 Carbonadium",
+   "effect": "Enemy Bleeds deal less damage."
+  },
+  {
+   "tree": "Defense",
+   "name": "Suture",
+   "max": 3,
+   "req": "Coagulate",
+   "cost": "1 Carbonadium",
+   "effect": "Enemy Bleeds are shorter."
+  },
+  {
+   "tree": "Defense",
+   "name": "Inequity",
+   "max": 3,
+   "req": "Willpower",
+   "cost": "2 Carbonadium",
+   "effect": "Take less damage from enemies carrying debuffs."
+  },
+  {
+   "tree": "Defense",
+   "name": "Resonate",
+   "max": 3,
+   "req": "Inequity",
+   "cost": "2 Carbonadium",
+   "effect": "Your physical hits lower the enemy's Attack for a while."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Wisdom",
+   "max": 3,
+   "req": "",
+   "cost": "none",
+   "effect": "Extra Summoner XP per reward."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Intelligence",
+   "max": 5,
+   "req": "Wisdom",
+   "cost": "1 Stony",
+   "effect": "More Summoner XP from rewards."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Limber",
+   "max": 5,
+   "req": "",
+   "cost": "none",
+   "effect": "Enemy Stuns on you are shorter."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Parry",
+   "max": 3,
+   "req": "Limber",
+   "cost": "3 Stony",
+   "effect": "Blocking at the right moment cuts damage and Stuns the attacker."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Stupefy",
+   "max": 3,
+   "req": "Parry",
+   "cost": "none",
+   "effect": "Your Stuns last a little longer."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Petrify",
+   "max": 3,
+   "req": "Parry",
+   "cost": "none",
+   "effect": "Your Stuns cut enemy Health and Power gain."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Pacify",
+   "max": 3,
+   "req": "Petrify",
+   "cost": "none",
+   "effect": "Your Stuns lower enemy ability triggers."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Dexterity",
+   "max": 3,
+   "req": "Limber",
+   "cost": "2 Stony",
+   "effect": "Dashing back evades attacks and boosts your next Crit Rate."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Pittance",
+   "max": 3,
+   "req": "",
+   "cost": "2 Stony",
+   "effect": "Extra Gold per reward."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Prosperity",
+   "max": 3,
+   "req": "Pittance",
+   "cost": "none",
+   "effect": "More Gold from rewards."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Cosmic Awareness",
+   "max": 5,
+   "req": "11 pts",
+   "cost": "5 Cosmic",
+   "effect": "Cosmic champions weaken enemy Armor Up."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Mystic Dispersion",
+   "max": 5,
+   "req": "11 pts",
+   "cost": "5 Mystic",
+   "effect": "Mystic champions gain Power when enemy buffs expire."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Detect Cosmic",
+   "max": 3,
+   "req": "11 pts",
+   "cost": "10 Cosmic",
+   "effect": "Reveals hidden Cosmic enemies on quest maps."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Detect Tech",
+   "max": 3,
+   "req": "11 pts",
+   "cost": "10 Tech",
+   "effect": "Reveals hidden Tech enemies on quest maps."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Detect Mystic",
+   "max": 3,
+   "req": "11 pts",
+   "cost": "10 Mystic",
+   "effect": "Reveals hidden Mystic enemies on quest maps."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Detect Mutant",
+   "max": 3,
+   "req": "11 pts",
+   "cost": "10 Mutant",
+   "effect": "Reveals hidden Mutant enemies on quest maps."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Detect Science",
+   "max": 3,
+   "req": "11 pts",
+   "cost": "10 Science",
+   "effect": "Reveals hidden Science enemies on quest maps."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Detect Skill",
+   "max": 3,
+   "req": "11 pts",
+   "cost": "10 Skill",
+   "effect": "Reveals hidden Skill enemies on quest maps."
+  },
+  {
+   "tree": "Proficiencies",
+   "name": "Scouter Lens",
+   "max": 3,
+   "req": "11 pts",
+   "cost": "1 Carbonadium",
+   "effect": "Reveals enemy rating and stars on quest maps."
+  }
+ ],
+ "masteryPresets": [
+  {
+   "name": "Attack, no suicides",
+   "ranks": {
+    "Precision": 5,
+    "Cruelty": 5,
+    "Despair": 3,
+    "Deep Wounds": 5,
+    "Assassin": 3,
+    "Block Proficiency": 4,
+    "Mystic Dispersion": 4
+   }
+  },
+  {
+   "name": "Suicides (Recoil)",
+   "ranks": {
+    "Precision": 5,
+    "Cruelty": 5,
+    "Glass Cannon": 1,
+    "Recoil": 1,
+    "Liquid Courage": 3,
+    "Double Edge": 3,
+    "Willpower": 3,
+    "Coagulate": 3
+   }
+  },
+  {
+   "name": "War and Battlegrounds",
+   "ranks": {
+    "Precision": 5,
+    "Cruelty": 5,
+    "Despair": 3,
+    "Deep Wounds": 5,
+    "Assassin": 5,
+    "Limber": 5,
+    "Mystic Dispersion": 5
+   }
+  },
+  {
+   "name": "Balanced",
+   "ranks": {
+    "Precision": 5,
+    "Cruelty": 5,
+    "Despair": 1,
+    "Deep Wounds": 5,
+    "Block Proficiency": 4,
+    "Recovery": 3,
+    "Willpower": 1,
+    "Inequity": 3,
+    "Mystic Dispersion": 3
+   }
+  }
+ ],
+ "masteryPoints": 63
 }

@@ -151,3 +151,31 @@ if rk_path.exists():
     extra["rankupSource"] = "https://marvel-contestofchampions.fandom.com/wiki/Upgrading"
 (ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8")
 print("extra:", ", ".join(extra) or "none")
+
+# Masteries -> data/extra.json
+ms_path = ROOT / "data" / "raw" / "masteries.txt"
+if ms_path.exists():
+    ms, presets = [], []
+    for line in ms_path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split("|")
+        if parts[0] == "preset":
+            presets.append({"name": parts[1], "ranks": {k.strip(): int(v) for k, v in (x.split("=") for x in parts[2].split(","))}})
+            continue
+        tree, name, mx, req, cost, eff = parts
+        ms.append({"tree": tree, "name": name, "max": int(mx), "req": req, "cost": cost, "effect": eff})
+    names = {m["name"] for m in ms}
+    for m in ms:
+        if m["req"] and not m["req"].endswith(" pts") and m["req"] not in names:
+            print("mastery prerequisite not found:", m["req"])
+    for p in presets:
+        for k in p["ranks"]:
+            if k not in names:
+                print("preset mastery not found:", k)
+    extra["masteries"] = ms
+    extra["masteryPresets"] = presets
+    extra["masteryPoints"] = 63
+    (ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("masteries:", len(ms), "presets:", len(presets))

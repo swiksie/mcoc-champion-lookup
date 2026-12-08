@@ -110,6 +110,16 @@ table.bg input,table.bg select{min-height:40px;width:100%;min-width:130px;border
 table.bg input.bad{border-color:var(--acc)}
 table.bg td.st{min-width:160px;white-space:normal}
 table.bg td.st .tag{white-space:normal}
+.mtrees{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}
+.mtree h3{display:flex;justify-content:space-between;align-items:baseline}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.mrow b{display:block}.mrow .note{display:block;font-size:13px}
+.mrow.on b{color:var(--acc)}.mrow.bad b::after{content:" ⚠";}
+.step{display:flex;align-items:center;gap:4px}
+.step button{width:36px;height:36px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:18px;cursor:pointer}
+.step button:disabled{opacity:.35;cursor:default}
+.step span{min-width:3em;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:900px){.mtrees{grid-template-columns:minmax(0,1fr)}}
 table.cmp td.ok{color:var(--acc);font-weight:700}
 table.cmp td.part{font-weight:600}
 table.cmp tr.gap th{color:var(--acc)}
@@ -165,6 +175,7 @@ footer p{margin:4px 0}
     <a href="#compare" data-v="compare">Compare</a>
     <a href="#team" data-v="team">Team builder</a>
     <a href="#rankup" data-v="rankup">Rank-up</a>
+    <a href="#masteries" data-v="masteries">Masteries</a>
     <a href="#roster" data-v="roster">My roster</a>
   </nav>
 </header>
@@ -337,6 +348,18 @@ footer p{margin:4px 0}
     </div>
   </section>
 
+  <section class="view" id="v-masteries">
+    <div class="bar"><h2>Masteries</h2></div>
+    <p class="lede">Plan your mastery points. Raise or lower each mastery, or load a common setup; prerequisites are filled in for you. Max ranks come from the MCOC Guide Blog mastery guide (Nov 2026) and requirements and costs from the community wiki, so check them against the game.</p>
+    <div class="bar">
+      <select id="msPreset" aria-label="Load a preset"></select>
+      <label class="note" for="msBud">Points I have</label><input type="number" id="msBud" min="1" max="200" style="width:6em">
+      <button class="btn g" type="button" id="msReset">Reset</button>
+    </div>
+    <p id="msUsed"></p><p class="note" id="msCores"></p><div id="msWarn"></div>
+    <div class="mtrees" id="msTrees"></div>
+  </section>
+
   <section class="view" id="v-roster">
     <div class="bar"><h2>My roster</h2><span class="count" id="roCount"></span></div>
     <p class="lede">Add the champions you own with their rarity, rank and signature level. Everything else on the site can then filter to your roster and shows your rank next to each pick. Saved in this browser only, so make a backup now and then.</p>
@@ -403,7 +426,7 @@ const classOpts = '<option value="">All classes</option>' + Object.keys(CLS).map
 $('#imClass').innerHTML = classOpts; $('#chClass').innerHTML = classOpts;
 
 /* routing */
-const VIEWS = ['immunities','counters','war','plan','champions','tiers','releases','classes','compare','team','rankup','roster'];
+const VIEWS = ['immunities','counters','war','plan','champions','tiers','releases','classes','compare','team','rankup','masteries','roster'];
 function route() {
   const [h, q] = location.hash.slice(1).split('?');
   const v = VIEWS.includes(h) ? h : 'immunities';
@@ -887,13 +910,48 @@ $('#ruRoster').addEventListener('click', () => {
 });
 $('#ruClear').addEventListener('click', () => { RUP = []; saveRup(); renderRu(); });
 
+/* masteries planner */
+const MS = (D.extra || {}).masteries || [], MSP = (D.extra || {}).masteryPresets || [];
+const MSBY = Object.fromEntries(MS.map(m => [m.name, m]));
+let MR = {}, MBUD = (D.extra || {}).masteryPoints || 63;
+try { const x = JSON.parse(localStorage.getItem('mcoc.mast') || '{}'); if (x && typeof x === 'object') { MR = Object.fromEntries(Object.entries(x.r || {}).filter(([k, v]) => MSBY[k] && v > 0).map(([k, v]) => [k, Math.min(+v, MSBY[k].max)])); if (+x.b > 0) MBUD = +x.b; } } catch (e) {}
+const saveMs = () => { try { localStorage.setItem('mcoc.mast', JSON.stringify({r: MR, b: MBUD})); } catch (e) {} };
+const treePts = (t, except) => MS.filter(m => m.tree === t && m.name !== except).reduce((s, m) => s + (MR[m.name] || 0), 0);
+function msOk(m) { if (!m.req) return true; const p = m.req.match(/^(\d+) pts$/); return p ? treePts(m.tree, m.name) >= +p[1] : (MR[m.req] || 0) >= 1; }
+function msApply(p) {
+  MR = {};
+  const need = n => { const m = MSBY[n]; if (!m) return; if (m.req && MSBY[m.req]) { need(m.req); MR[m.req] = Math.max(MR[m.req] || 0, 1); } };
+  for (const [k, v] of Object.entries(p.ranks)) { need(k); MR[k] = Math.min(v, MSBY[k].max); }
+  // fill "N points in tree" requirements with plain masteries, in list order
+  for (let pass = 0; pass < 3; pass++) for (const m of MS) { const q = (m.req || '').match(/^(\d+) pts$/); if (!q || !MR[m.name]) continue;
+    for (const f of MS) { if (treePts(m.tree, m.name) >= +q[1]) break; if (f.tree !== m.tree || f === m || /^(\d+) pts$/.test(f.req) || /Cosmic|Tech|Mutant|Skill|Science|Mystic/.test(f.cost) || (f.req && !(MR[f.req] >= 1))) continue;
+      while ((MR[f.name] || 0) < f.max && treePts(m.tree, m.name) < +q[1]) MR[f.name] = (MR[f.name] || 0) + 1; } }
+  saveMs(); renderMs();
+}
+function renderMs() {
+  const used = Object.values(MR).reduce((a, b) => a + b, 0);
+  $('#msBud').value = MBUD;
+  $('#msUsed').innerHTML = `<b>${used}</b> of ${MBUD} points used${used > MBUD ? ` <span class="tag m">${used - MBUD} over budget</span>` : ''}`;
+  const cores = {};
+  MS.filter(m => MR[m.name] > 0 && m.cost !== 'none').forEach(m => m.cost.split(',').forEach(c => { const [n, ...t] = c.trim().split(' '); const k = t.join(' '); cores[k] = (cores[k] || 0) + +n; }));
+  $('#msCores').innerHTML = Object.keys(cores).length ? 'Unlock cost: ' + Object.entries(cores).map(([k, n]) => `<span class="tag">${n} ${esc(k)} core${n === 1 ? '' : 's'}</span>`).join(' ') : 'No mastery cores needed.';
+  const bad = MS.filter(m => MR[m.name] > 0 && !msOk(m));
+  $('#msWarn').innerHTML = bad.length ? `<p class="warn">Requirements not met for: ${bad.map(m => esc(m.name) + ' (needs ' + esc(m.req.endsWith(' pts') ? m.req.replace(' pts', ' points in ' + m.tree) : m.req) + ')').join(', ')}.</p>` : '';
+  $('#msTrees').innerHTML = ['Offense', 'Defense', 'Proficiencies'].map(t => `<div class="mtree"><h3>${t} <span class="note">${treePts(t)} pts</span></h3>${MS.filter(m => m.tree === t).map(m => { const r = MR[m.name] || 0; return `<div class="mrow${r ? ' on' : ''}${r && !msOk(m) ? ' bad' : ''}"><div><b>${esc(m.name)}</b><span class="note">${esc(m.effect)}${m.req ? ' Needs ' + esc(m.req.endsWith(' pts') ? m.req.replace(' pts', ' points in ' + t) : m.req) + '.' : ''}${m.cost !== 'none' ? ' Unlock: ' + esc(m.cost) + ' core(s).' : ''}</span></div><div class="step"><button type="button" data-ms="${esc(m.name)}" data-d="-1" aria-label="Lower ${esc(m.name)}" ${r ? '' : 'disabled'}>−</button><span>${r}/${m.max}</span><button type="button" data-ms="${esc(m.name)}" data-d="1" aria-label="Raise ${esc(m.name)}" ${r < m.max ? '' : 'disabled'}>+</button></div></div>`; }).join('')}</div>`).join('');
+}
+$('#msTrees').addEventListener('click', e => { const b = e.target.closest('[data-ms]'); if (!b) return; const n = b.dataset.ms, m = MSBY[n]; MR[n] = Math.max(0, Math.min(m.max, (MR[n] || 0) + +b.dataset.d)); if (!MR[n]) delete MR[n]; saveMs(); renderMs(); const nb = document.querySelector(`[data-ms="${CSS.escape(n)}"][data-d="${b.dataset.d}"]`); if (nb && !nb.disabled) nb.focus(); });
+$('#msBud').addEventListener('change', () => { MBUD = Math.max(1, Math.min(200, Math.round(+$('#msBud').value || 63))); saveMs(); renderMs(); });
+$('#msPreset').innerHTML = '<option value="">Load a preset…</option>' + MSP.map((p, i) => `<option value="${i}">${esc(p.name)}</option>`).join('');
+$('#msPreset').addEventListener('change', () => { const p = MSP[+$('#msPreset').value]; if (p) msApply(p); $('#msPreset').value = ''; });
+$('#msReset').addEventListener('click', () => { MR = {}; saveMs(); renderMs(); });
+
 /* boot */
 try { const m = localStorage.getItem('mcoc.awMap'); if (m && MAPN[m]) $('#awMap').value = m; } catch (e) {}
 renderChips(); renderIm(); renderCh(); renderMap(); renderRo(); setDefender('Wolverine (Weapon X)');
 try { const [x, y] = JSON.parse(localStorage.getItem('mcoc.cmp') || '[]'); $('#cmpA').value = x || 'Wolverine (Weapon X)'; $('#cmpB').value = y || 'Hulkling'; } catch (e) {}
 { let tt = null; try { tt = localStorage.getItem('mcoc.teamTarget'); } catch (e) {} const ok = [...$('#tbTarget').options].map(o => o.value); if (tt === null) tt = ok.find(v => v.startsWith($('#awMap').value + '|') && pathThreats(v).length) || ''; if (ok.includes(tt)) $('#tbTarget').value = tt; }
 [0, 1, 2].forEach(i => $('#tb' + i).value = TEAM[i]); renderTb();
-renderCmp(); renderTl(); renderRl(); renderCw(); ruForm(); renderRu(); renderBg(); route();
+renderCmp(); renderTl(); renderRl(); renderCw(); ruForm(); renderRu(); renderMs(); renderBg(); route();
 const first = document.querySelector('.node.dot'); if (first) first.click();
 }
 </script>

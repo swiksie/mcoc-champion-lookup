@@ -13,6 +13,7 @@ A fan-made helper for Marvel Contest of Champions. It is not affiliated with Kab
 - **Compare**: two champions side by side (class matchup, tiers, immunities, ability counters), with differences highlighted.
 - **Team builder**: check three attackers against a war path or chosen threats, see the gaps, and get picks to fill them.
 - **Rank-up planner**: add planned rank ups (or one rank for the whole roster) and get total catalysts per tier and class. Data: `data/raw/rankup.txt` from the wiki Upgrading chart; gold and ISO-8 not included.
+- **Masteries**: plan mastery points with presets, prerequisite checks, point budget and mastery core totals. Data: `data/raw/masteries.txt`.
 - **My roster**: the champions you own with rarity, rank and signature level. Saved in the browser (localStorage `mcoc.roster`), with a copy/paste backup. Other tabs can filter to it, and it ranks your best war defenders.
 - **Quick search and share codes**: the header box opens any champion, and "Copy share code" in the counter finder, compare and team builder copies a code that opens the same setup when pasted there. (Artifact links only carry a plain #tab, so a code is used instead of a URL.)
 
@@ -26,6 +27,7 @@ data/raw/            hand-maintained source text (edit these)
   tiers.txt          A|tier|names (attack) and D|tier|names (defense)
   node-descriptions.tsv  buff name<TAB>description (leading ~ = text from another level of that buff)
   rankup.txt         rarity|fromRank|count x Tier N Type; … (catalysts per rank up)
+  masteries.txt      tree|name|maxRank|prerequisite|unlock cost|effect, plus preset lines
   aw71.txt           map|node|section|championBoost/healthBoost|buffs;…|defenders;… (* = player-placed)
 scripts/build_data.py   raw text -> data/champions.json + data/aw-season-71.json
 scripts/build_site.py   inlines the JSON into src/index.html -> dist/index.html
