@@ -65,3 +65,18 @@ Archangel|Phoenix;Beast|Mutant teammates: special hits gain 12% attack.
 Archangel|Iceman;Colossus|Mutant teammates: special hits gain 12% attack.
 Archangel|Psylocke|Team: gains 5% combat power rate.
 Archangel|Ghost Rider;Black Widow|Team: gains 5% Perfect Block chance.
+# https://www.marvelsynergy.com/champions/doctor-doom (older source; also see mcoc.help Doom page above)
+Doctor Doom|Diablo;Annihilus|Doom: heavies always crit against a staggered opponent; non-stacking.
+Doctor Doom|Mister Fantastic;Doctor Octopus|Doom: Shock and Incinerate debuff potency increases 20%; non-stacking.
+Doctor Doom|Doctor Strange;Symbiote Supreme|Doom: starting his Aura has a 50% chance to clear Degeneration, Poison, Incinerate, Bleed and Coldsnap; non-stacking.
+Doctor Doom|Thing;Human Torch;Invisible Woman;Mister Fantastic|Team: attack increases 5–6% depending on synergy level.
+Mister Fantastic|Doctor Doom|Doom: heavies apply one 15% Armor Break lasting ten seconds.
+Mister Fantastic|Doctor Doom|Reed: gains 5% maximum power when an enemy buff expires or is nullified.
+Squirrel Girl|Doctor Doom|Doom: Aura lasts two seconds longer.
+# https://www.marvelsynergy.com/champions/nick-fury (older source; cross-check https://mcochub.insaneskull.com/champions/nickfury)
+Nick Fury|Black Panther;Black Panther (Civil War)|Other teammates: twice the critical rating for ten seconds at fight start while Nick lives; unique.
+Nick Fury|Captain Marvel;Captain Marvel (Classic);Ms. Marvel;Ms. Marvel (Kamala Khan)|Team: Fury buff duration increases 20% if Nick is alive; unique.
+Captain Marvel|Nick Fury|Carol: Energy Charges in Binary last one second longer; unique.
+Captain Marvel|Nick Fury|Nick: Tactical Advantage charges last one second longer; unique.
+Nick Fury|Civil Warrior;Punisher 2099;Iron Man;Iron Man (Infinity War)|Other teammates: first Coldsnap, Frostbite or Incinerate each fight triggers ten seconds of debuff immunity if Nick lives; unique.
+Nick Fury|Deadpool;Deadpool (X-Force);Goldpool|Other teammates: once per fight, Nick must be alive to cleanse an incoming Bleed, Poison or Shock and restore 10% max health over three seconds; unique.
