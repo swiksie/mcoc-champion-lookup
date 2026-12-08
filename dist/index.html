@@ -438,7 +438,7 @@ footer p{margin:4px 0}
       <li>Rank-up costs cover catalysts only; gold and ISO-8 are not in the data yet.</li>
       <li>Your roster, plans and settings are saved in this browser only. Use the backup on My roster to move them.</li>
     </ul>
-    <p class="note">Found a mistake? Open an issue on the project's GitHub repository (swiksie/mcoc-champion-lookup) with the champion or node and the correct value.</p>
+    <p class="note">Found a mistake? <a href="https://github.com/swiksie/mcoc-champion-lookup/issues/new" target="_blank" rel="noopener noreferrer">Open a GitHub issue</a> with the champion or node and the correct value.</p>
   </section>
 </main>
 
@@ -1191,16 +1191,101 @@ $('#imPreview').addEventListener('click', () => {
 });
 
 /* about */
-$('#abBody').innerHTML = [
-  ['Champion list, classes, release dates', 'Community MCOC wiki, List of Champions', '8 Dec 2026'],
-  ['Immunities and ability counters', 'MCOC Guide Blog immunity chart (updated 4 Nov 2026)', '8 Dec 2026'],
-  ['Attack and defense tiers', 'MCOC Guide Blog tier list, December 2026 (opinion)', '8 Dec 2026'],
-  [`Alliance War Season ${AW.season} maps`, 'Official Season ' + AW.season + ' post on the game\'s website', '8 Dec 2026'],
-  ['Node buff descriptions', 'Community MCOC wiki, Node page', '8 Dec 2026'],
-  ['Rank-up catalysts', 'Community MCOC wiki, Upgrading page', '8 Dec 2026'],
-  ['Masteries', 'Community wiki Masteries page; max ranks from the MCOC Guide Blog mastery guide (Nov 2026)', '8 Dec 2026'],
-  ['Defender threat profiles', 'General community knowledge', '8 Dec 2026'],
-].map(([a, b, d]) => `<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td><td class="c">${esc(d)}</td></tr>`).join('') + ((D.extra || {}).summaries ? '<tr><th scope="row">Ability summaries</th><td>Written for this site from the Mechanics sections of the MCOC Fandom wiki (CC BY-SA)</td><td class="c">Dec 2026</td></tr>' : '') + ((D.extra || {}).prestige ? '<tr><th scope="row">Prestige (top 30, 7★ R5)</th><td>MCOC Guide Blog prestige list</td><td class="c">Nov 2026</td></tr>' : '') + ((D.extra || {}).synergies ? '<tr><th scope="row">Synergies</th><td>See README in the repo</td><td class="c">see repo</td></tr>' : '');
+const DATA_SOURCES = [
+  [
+    "champs.txt",
+    "Champion classes and release dates",
+    "MCOC wiki roster",
+    "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+    "8 Dec 2026"
+  ],
+  [
+    "imm.txt",
+    "Immunities and synergy requirements",
+    "MCOC Guide Blog immunity chart",
+    "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html",
+    "8 Dec 2026"
+  ],
+  [
+    "abil.txt",
+    "Ability counters and conditions",
+    "MCOC Guide Blog immunity chart",
+    "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html",
+    "8 Dec 2026"
+  ],
+  [
+    "tiers.txt",
+    "Attack and defense tiers (community opinion)",
+    "MCOC Guide Blog tier list",
+    "https://www.mcocguideblog.com/p/mcoc-offense-and-defense-tier-list.html",
+    "Dec 2026"
+  ],
+  [
+    "aw71.txt",
+    "Alliance War Season 71 maps",
+    "Kabam's Season 71 announcement",
+    "https://playcontestofchampions.com/news/alliance-war-season-71/",
+    "8 Dec 2026"
+  ],
+  [
+    "node-descriptions.tsv",
+    "Node buff descriptions",
+    "MCOC wiki node reference",
+    "https://marvel-contestofchampions.fandom.com/wiki/Node",
+    "8 Dec 2026"
+  ],
+  [
+    "rankup.txt",
+    "Rank-up catalysts",
+    "MCOC wiki upgrade chart",
+    "https://marvel-contestofchampions.fandom.com/wiki/Upgrading",
+    "8 Dec 2026"
+  ],
+  [
+    "masteries.txt",
+    "Mastery effects, prerequisites and costs",
+    "MCOC wiki and MCOC Guide Blog",
+    "https://marvel-contestofchampions.fandom.com/wiki/Masteries",
+    "8 Dec 2026"
+  ],
+  [
+    "portraits.txt",
+    "Champion portraits (Kabam and Marvel artwork)",
+    "MCOC wiki roster",
+    "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+    "8 Dec 2026"
+  ],
+  [
+    "summaries.txt",
+    "Short ability summaries",
+    "MCOC wiki champion mechanics (CC BY-SA)",
+    "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+    "8 Dec 2026"
+  ],
+  [
+    "synergies.txt",
+    "Starter synergy effects",
+    "MCOC Help champion pages",
+    "https://www.mcoc.help/champions/",
+    "8 Dec 2026"
+  ],
+  [
+    "prestige.txt",
+    "Partial 7★ R5 prestige values",
+    "MCOC Guide Blog prestige chart",
+    "https://www.mcocguideblog.com/2026/08/mcoc-prestige-list-chart-calculator.html",
+    "8 Dec 2026"
+  ],
+  [
+    "relics.txt",
+    "Relic names, families and classes",
+    "MCOC Guide Blog relic chart",
+    "https://www.mcocguideblog.com/2025/02/mcoc-relic-guide.html",
+    "8 Dec 2026"
+  ]
+];
+const RAW_REPO = 'https://github.com/swiksie/mcoc-champion-lookup/blob/main/data/raw/';
+$('#abBody').innerHTML = DATA_SOURCES.map(([file, label, name, url, checked]) => `<tr><th scope="row">${esc(label)}<br><a class="note" href="${RAW_REPO + file}" target="_blank" rel="noopener noreferrer">${esc(file)}</a></th><td><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(name)}</a></td><td class="c">${esc(checked)}</td></tr>`).join('');
 
 /* boot */
 try { const m = localStorage.getItem('mcoc.awMap'); if (m && MAPN[m]) $('#awMap').value = m; } catch (e) {}
