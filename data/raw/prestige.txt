@@ -1,0 +1,34 @@
+# Prestige at 7★ Rank 5, at sig 0, 100 and 200.
+# Source: MCOC Guide Blog prestige list (last updated 7 Nov 2026), https://www.mcocguideblog.com/2026/08/mcoc-prestige-list-chart-calculator.html
+# Only the top 30 champions are listed there. Other ranks and champions still need a source (MCOC-25).
+# Format: Name|stars|rank|sig0|sig100|sig200
+High Evolutionary|7|5|30000|36960|40600
+Onslaught|7|5|30330|36910|40590
+Yelena Belova|7|5|29450|37010|40580
+Blue Marvel|7|5|29840|36850|40460
+Black Tarantula|7|5|28280|37020|40440
+Colossus (Age of Apocalypse)|7|5|28940|36900|40410
+Iron Man (Infamous)|7|5|30070|36740|40390
+Dark Phoenix|7|5|28820|36870|40370
+Shathra|7|5|30020|36720|40360
+Silver Surfer|7|5|29630|36730|40320
+Spider-Man (Pavitr Prabhakar)|7|5|30060|36640|40290
+Quicksilver|7|5|29870|36640|40260
+Dani Moonstar|7|5|29820|36640|40260
+Shatterstar|7|5|29130|36700|40230
+Baron Zemo|7|5|29780|36540|40150
+Heimdall|7|5|26090|36980|40140
+Okoye|7|5|29330|36510|40060
+Ghost Rider (Robbie Reyes)|7|5|27570|36710|40060
+Phyla-Vell|7|5|28920|36520|40030
+Wave|7|5|29750|36390|40000
+Spider-Man Noir|7|5|28340|36560|40000
+Madelyne Pryor|7|5|30010|36350|39990
+The Serpent|7|5|29950|36330|39960
+Photon|7|5|29940|36310|39940
+Magik|7|5|29500|36310|39890
+Agatha Harkness|7|5|29210|36350|39890
+Carina|7|5|29920|36260|39880
+Doctor Bong|7|5|29460|36310|39880
+Spider-Slayer (J. Jonah Jameson)|7|5|29270|36310|39850
+Ruby Thursday|7|5|29200|36310|39850

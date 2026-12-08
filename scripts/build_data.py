@@ -220,6 +220,19 @@ if portrait_path.exists():
         if champion:
             portraits[champion["name"]] = path
     extra["portraits"] = portraits
+# Prestige values (MCOC-25): Name|stars|rank|sig0|sig100|sig200
+prestige_path = RAW / "prestige.txt"
+if prestige_path.exists():
+    prestige = {}
+    for line in prestige_path.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        name, stars, rank, *vals = [x.strip() for x in line.split("|")]
+        champion = find(name)
+        if champion:
+            prestige.setdefault(champion["name"], {})[f"{stars}-{rank}"] = [int(v) for v in vals]
+    extra["prestige"] = prestige
+    extra["prestigeSource"] = "https://www.mcocguideblog.com/2026/08/mcoc-prestige-list-chart-calculator.html"
 (ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
 
 if missing:

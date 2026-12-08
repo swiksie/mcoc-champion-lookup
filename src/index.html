@@ -368,6 +368,10 @@ footer p{margin:4px 0}
       <div class="scroll"><table><thead><tr><th>Champion</th><th>Class</th><th>Rank up</th><th></th></tr></thead><tbody id="ruRows"></tbody></table></div>
       <div id="ruTot"></div>
     </div>
+    <h2 style="margin-top:28px">Prestige</h2>
+    <p class="lede">Prestige is the average of your five highest champion ratings, and it sets how hard Alliance Quest and War maps are. Values below are for 7★ Rank 5 from the MCOC Guide Blog list (Nov 2026), which only covers the top 30 champions. Values between sig levels are estimated in a straight line.</p>
+    <p id="prMine" class="note" role="status"></p>
+    <div class="scroll"><table><thead><tr><th>Champion</th><th class="c">Sig 0</th><th class="c">Sig 100</th><th class="c">Sig 200</th><th class="c">Yours</th></tr></thead><tbody id="prRows"></tbody></table></div>
   </section>
 
   <section class="view" id="v-masteries">
@@ -465,7 +469,7 @@ const THREATS = ['Bleed','Poison','Incinerate','Shock','Coldsnap','Frostbite','R
 let R = {};
 try { const raw = JSON.parse(localStorage.getItem('mcoc.roster') || '{}'); R = Array.isArray(raw) ? Object.fromEntries(raw.map(n => [n, {r: '6', k: '1', sig: 0}])) : (raw && typeof raw === 'object' ? raw : {}); } catch (e) { R = {}; }
 const own = n => Object.prototype.hasOwnProperty.call(R, n);
-const saveRoster = () => { try { localStorage.setItem('mcoc.roster', JSON.stringify(R)); } catch (e) {} };
+const saveRoster = () => { try { localStorage.setItem('mcoc.roster', JSON.stringify(R)); } catch (e) {} try { renderPr(); } catch (e) {} };
 const toggleOwn = (n, r) => { if (own(n)) delete R[n]; else R[n] = {r: r || '6', k: '1', sig: 0}; saveRoster(); };
 const rk = c => own(c.name) ? `<span class="tag m">${esc(R[c.name].r)}★ R${esc(R[c.name].k)}</span>` : '';
 const cls = c => `<span class="cls"><i style="--c:var(${CLS[c.cls]})"></i>${esc(c.cls)}</span>`;
@@ -781,6 +785,7 @@ function openChamp(name) {
   $('#dlgBody').innerHTML = `<button class="x" type="button" aria-label="Close" id="dlgX">✕</button><h2>${champLabel(c)}</h2>
   <p>${cls(c)} · ${c.upcoming ? 'Coming soon' : 'Released ' + fmtDate(c.released)}</p>
   ${X.summaries && X.summaries[c.name] ? `<p>${esc(X.summaries[c.name])}</p>` : ''}
+  ${X.prestige && X.prestige[c.name] && X.prestige[c.name]['7-5'] ? `<p class="note">Prestige at 7★ R5: ${X.prestige[c.name]['7-5'].map(v => v.toLocaleString('en-US')).join(' / ')} at sig 0 / 100 / 200.</p>` : ''}
   <div class="dro">${e ? `<b>In my roster</b> <select id="dlR" aria-label="Rarity">${opt([4,5,6,7], e.r)}</select>★ <label>R <select id="dlK" aria-label="Rank">${opt([1,2,3,4,5,6], e.k)}</select></label> <label>Sig <input type="number" id="dlS" min="0" max="200" value="${+e.sig || 0}" style="width:5em"></label> <button type="button" class="btn g sm" id="dlRm">Remove</button>` : `<span class="note">Not in your roster.</span> <button type="button" class="btn g sm" id="dlAdd">Add as 6★ R1</button>`}</div>
   <h4>Tiers (Dec 2026)</h4><p>Attack ${c.atk || 'not ranked'} · Defense ${c.def || 'not ranked'}</p>
   <h4>Immunities</h4>${Object.keys(c.imm).length ? `<div class="tags">${immTags(c, new Set())}</div>${Object.entries(c.imm).filter(([, v]) => v !== true).map(([k, v]) => `<p class="note">${esc(k)} only with ${esc(v)} on the team.</p>`).join('')}` : '<p class="note">None listed in the source.</p>'}
@@ -1104,6 +1109,17 @@ $('#ruRoster').addEventListener('click', () => {
 });
 $('#ruClear').addEventListener('click', () => { RUP = []; saveRup(); renderRu(); });
 
+/* prestige */
+const PR = (D.extra || {}).prestige || {};
+function prAt(name, r, k, sig) { const v = (PR[name] || {})[r + '-' + k]; if (!v) return null; const g = Math.max(0, Math.min(200, +sig || 0)); return Math.round(g <= 100 ? v[0] + (v[1] - v[0]) * g / 100 : v[1] + (v[2] - v[1]) * (g - 100) / 100); }
+function renderPr() {
+  const names = Object.keys(PR).filter(n => PR[n]['7-5']).sort((a, b) => PR[b]['7-5'][2] - PR[a]['7-5'][2]);
+  const mine = n => own(n) ? prAt(n, R[n].r, R[n].k, R[n].sig) : null;
+  $('#prRows').innerHTML = names.map(n => { const c = findC(n), v = PR[n]['7-5'], m = mine(n); return `<tr><td><button type="button" class="nm" data-open="${esc(c.name)}">${champLabel(c)}</button></td>${v.map(x => `<td class="c">${x.toLocaleString('en-US')}</td>`).join('')}<td class="c">${m == null ? (own(n) ? '<span class="note">not 7★ R5</span>' : '') : `<b>${m.toLocaleString('en-US')}</b>`}</td></tr>`; }).join('');
+  const vals = Object.keys(R).map(mine).filter(v => v != null).sort((a, b) => b - a);
+  $('#prMine').textContent = vals.length >= 5 ? `Estimated prestige from your five best listed champions: ${Math.round(vals.slice(0, 5).reduce((a, b) => a + b, 0) / 5).toLocaleString('en-US')}.` : vals.length ? `${vals.length} of your champions are in this list at 7★ R5. Add five to see an estimated prestige.` : 'Add 7★ R5 champions to your roster to see their prestige here.';
+}
+
 /* masteries planner */
 const MS = (D.extra || {}).masteries || [], MSP = (D.extra || {}).masteryPresets || [];
 const MSBY = Object.fromEntries(MS.map(m => [m.name, m]));
@@ -1184,7 +1200,7 @@ $('#abBody').innerHTML = [
   ['Rank-up catalysts', 'Community MCOC wiki, Upgrading page', '8 Dec 2026'],
   ['Masteries', 'Community wiki Masteries page; max ranks from the MCOC Guide Blog mastery guide (Nov 2026)', '8 Dec 2026'],
   ['Defender threat profiles', 'General community knowledge', '8 Dec 2026'],
-].map(([a, b, d]) => `<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td><td class="c">${esc(d)}</td></tr>`).join('') + ((D.extra || {}).summaries ? '<tr><th scope="row">Ability summaries</th><td>Written for this site from the Mechanics sections of the MCOC Fandom wiki (CC BY-SA)</td><td class="c">Dec 2026</td></tr>' : '') + ((D.extra || {}).synergies ? '<tr><th scope="row">Synergies</th><td>See README in the repo</td><td class="c">see repo</td></tr>' : '');
+].map(([a, b, d]) => `<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td><td class="c">${esc(d)}</td></tr>`).join('') + ((D.extra || {}).summaries ? '<tr><th scope="row">Ability summaries</th><td>Written for this site from the Mechanics sections of the MCOC Fandom wiki (CC BY-SA)</td><td class="c">Dec 2026</td></tr>' : '') + ((D.extra || {}).prestige ? '<tr><th scope="row">Prestige (top 30, 7★ R5)</th><td>MCOC Guide Blog prestige list</td><td class="c">Nov 2026</td></tr>' : '') + ((D.extra || {}).synergies ? '<tr><th scope="row">Synergies</th><td>See README in the repo</td><td class="c">see repo</td></tr>' : '');
 
 /* boot */
 try { const m = localStorage.getItem('mcoc.awMap'); if (m && MAPN[m]) $('#awMap').value = m; } catch (e) {}
@@ -1192,7 +1208,7 @@ renderChips(); renderIm(); renderCh(); renderMap(); renderRo(); setDefender('Wol
 try { const [x, y] = JSON.parse(localStorage.getItem('mcoc.cmp') || '[]'); $('#cmpA').value = x || 'Wolverine (Weapon X)'; $('#cmpB').value = y || 'Hulkling'; } catch (e) {}
 { let tt = null; try { tt = localStorage.getItem('mcoc.teamTarget'); } catch (e) {} const ok = [...$('#tbTarget').options].map(o => o.value); if (tt === null) tt = ok.find(v => v.startsWith($('#awMap').value + '|') && pathThreats(v).length) || ''; if (ok.includes(tt)) $('#tbTarget').value = tt; }
 [0, 1, 2].forEach(i => $('#tb' + i).value = TEAM[i]); renderTb();
-renderCmp(); renderTl(); renderRl(); renderCw(); ruForm(); renderRu(); renderMs(); renderBg(); route();
+renderCmp(); renderTl(); renderRl(); renderCw(); ruForm(); renderRu(); renderPr(); renderMs(); renderBg(); route();
 const first = document.querySelector('.node.dot'); if (first) first.click();
 }
 </script>
