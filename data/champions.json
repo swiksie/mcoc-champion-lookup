@@ -146,7 +146,16 @@
   "imm": {},
   "abil": {},
   "atk": "S+",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Disintegrate",
+   "Power Drain",
+   "Stun"
+  ],
+  "profile": {
+   "note": "Watch the Power Detonation timer and the Glancing that can punish combo enders.",
+   "source": "https://www.mcocvault.com/champions/antman_future"
+  }
  },
  {
   "name": "Anti-Venom",
@@ -214,7 +223,14 @@
   },
   "abil": {},
   "atk": "B",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Disintegrate"
+  ],
+  "profile": {
+   "note": "At high ESP charges, Zola can inflict Sleep before a basic hit lands. His defender Cowardice makes specials much weaker.",
+   "source": "https://www.mcocvault.com/champions/arnimzola"
+  }
  },
  {
   "name": "Attuma",
@@ -284,7 +300,15 @@
   "imm": {},
   "abil": {},
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "threats": [
+   "Incinerate",
+   "Stun"
+  ],
+  "profile": {
+   "note": "Avoid feeding Bishop excess energy hits or Prowess. Keep his Incinerate output in mind before baiting specials.",
+   "source": "https://www.mcocvault.com/champions/bishop"
+  }
  },
  {
   "name": "Black Bolt",
@@ -446,7 +470,15 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Bleed",
+   "Evade"
+  ],
+  "profile": {
+   "note": "Instant Bleeds punish evaded attacks and Dexterity against specials. Bleed immunity and an Evade answer address different parts of the fight.",
+   "source": "https://www.mcocvault.com/champions/bullseye"
+  }
  },
  {
   "name": "Cable",
@@ -515,7 +547,14 @@
    "slow": true
   },
   "atk": "S",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Neuroshock"
+  ],
+  "profile": {
+   "note": "Special power drain can remove Safeguard. Avoid feeding her Neuroshock through Purify, Cleanse, Bleed or Shock.",
+   "source": "https://www.mcocvault.com/champions/captainbritain"
+  }
  },
  {
   "name": "Captain Marvel",
@@ -1028,7 +1067,15 @@
    "staggerNullify": true
   },
   "atk": "C",
-  "def": "A"
+  "def": "A",
+  "threats": [
+   "Miss",
+   "Power Steal"
+  ],
+  "profile": {
+   "note": "His Falter and guaranteed-critical protection can cause Miss. Keep an eye on his Focus while baiting specials.",
+   "source": "https://www.mcocvault.com/champions/ebonymaw"
+  }
  },
  {
   "name": "Electro",
@@ -1103,7 +1150,15 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Power Steal",
+   "Stun"
+  ],
+  "profile": {
+   "note": "Handle her spell removal conditions as she casts each spell. A single immunity does not bypass the spell system.",
+   "source": "https://www.mcocvault.com/champions/enchantress"
+  }
  },
  {
   "name": "Falcon",
@@ -1417,7 +1472,16 @@
    "trueStrike": true
   },
   "atk": "A",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Auto-Block",
+   "Unstoppable",
+   "Lots of buffs"
+  ],
+  "profile": {
+   "note": "Auto-Block is a well-timed block while True Strike is active. More buffs or personal passives increase his defender Auto-Block chance.",
+   "source": "https://www.mcocvault.com/champions/heimdall"
+  }
  },
  {
   "name": "Hela",
@@ -1455,7 +1519,15 @@
    "slow": true
   },
   "atk": "C",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Auto-Block",
+   "Reverse Control"
+  ],
+  "profile": {
+   "note": "Alternate basic attack types to avoid triggering Auto-Block. While inside his field, a non-damaging debuff can trigger reversed controls.",
+   "source": "https://www.mcocvault.com/champions/highevolutionary"
+  }
  },
  {
   "name": "Hit-Monkey",
@@ -1562,7 +1634,14 @@
   },
   "abil": {},
   "atk": "S+",
-  "def": "A"
+  "def": "A",
+  "threats": [
+   "Lots of buffs"
+  ],
+  "profile": {
+   "note": "Plan for Indestructible and Unblockable buffs. He is immune to several common forms of power control.",
+   "source": "https://www.mcocvault.com/champions/hulkling"
+  }
  },
  {
   "name": "Human Torch",
@@ -1611,7 +1690,16 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "threats": [
+   "Lots of buffs",
+   "Incinerate",
+   "Stun"
+  ],
+  "profile": {
+   "note": "Respond to his Power Gain buffs before he reaches Special 3.",
+   "source": "https://www.mcocvault.com/champions/hyperion"
+  }
  },
  {
   "name": "Iceman",
@@ -1672,7 +1760,14 @@
   "imm": {},
   "abil": {},
   "atk": "D",
-  "def": "A"
+  "def": "A",
+  "threats": [
+   "Miss"
+  ],
+  "profile": {
+   "note": "Her invisibility causes attacks to Miss and can restore her Force Field when awakened.",
+   "source": "https://www.mcocvault.com/champions/invisiblewoman"
+  }
  },
  {
   "name": "Invisible Woman (Victorious)",
@@ -1817,7 +1912,16 @@
   },
   "abil": {},
   "atk": "S+",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Reverse Control",
+   "Neuroshock",
+   "Stun"
+  ],
+  "profile": {
+   "note": "The Force Field can inflict Delirium when depleted. Purifying debuffs can help her rebuild pressure.",
+   "source": "https://www.mcocvault.com/champions/jeangrey_current"
+  }
  },
  {
   "name": "Jessica Jones",
@@ -1946,7 +2050,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Power Steal"
+  ],
+  "profile": {
+   "note": "Infestation feeds a close-range Degeneration aura. Punish recovery after a special to pause charge gain, and watch for the awakened low-health Root.",
+   "source": "https://www.mcocvault.com/champions/kindred"
+  }
  },
  {
   "name": "King Groot",
@@ -2004,7 +2115,15 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "threats": [
+   "Miss",
+   "Incinerate"
+  ],
+  "profile": {
+   "note": "Kitty can Phase on a forward dash once she has enough Prowess. Wait out Phase or bring a Miss counter.",
+   "source": "https://www.mcocvault.com/champions/kittypryde"
+  }
  },
  {
   "name": "Knull",
@@ -2016,7 +2135,17 @@
    "trueAccuracy": true
   },
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "threats": [
+   "Reverse Control",
+   "Armor Break",
+   "Bleed",
+   "Unstoppable"
+  ],
+  "profile": {
+   "note": "Track Corruption and the awakening-dependent Unstoppable window.",
+   "source": "https://www.mcocvault.com/champions/knull"
+  }
  },
  {
   "name": "Korg",
@@ -2031,7 +2160,16 @@
    "purify": true
   },
   "atk": "C",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Unstoppable",
+   "Bleed",
+   "Armor Break"
+  ],
+  "profile": {
+   "note": "Energy hits avoid his awakened Rock Shield retaliation. Manage Crowd Excitement to limit his Unstoppable and Unblockable window.",
+   "source": "https://www.mcocvault.com/champions/korg"
+  }
  },
  {
   "name": "Kraven",
@@ -2190,7 +2328,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Stun"
+  ],
+  "profile": {
+   "note": "Watch for Glancing and Root during Superior Rage. Atrophy can prevent the Root from his special.",
+   "source": "https://www.mcocvault.com/champions/maestro_trophy"
+  }
  },
  {
   "name": "Magik",
@@ -2385,7 +2530,14 @@
    "staggerNullify": true
   },
   "atk": "A",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Stun"
+  ],
+  "profile": {
+   "note": "His Anti-Life Field punishes the expiration or removal of your buffs with Degeneration. Favor attackers who can fight with few buffs.",
+   "source": "https://www.mcocvault.com/champions/mojo"
+  }
  },
  {
   "name": "Mole Man",
@@ -2521,7 +2673,17 @@
    "ignoreEvade": true
   },
   "atk": "B",
-  "def": "A"
+  "def": "A",
+  "threats": [
+   "Miss",
+   "Poison",
+   "Power Drain",
+   "Heal Block"
+  ],
+  "profile": {
+   "note": "Do not attack recklessly into the Reflection Gas window after Special 1. Special 2 introduces Miss.",
+   "source": "https://www.mcocvault.com/champions/mysterio"
+  }
  },
  {
   "name": "Namor",
@@ -2571,7 +2733,15 @@
    "purify": "At 10+ Tactical charges"
   },
   "atk": "S+",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Bleed",
+   "Stun"
+  ],
+  "profile": {
+   "note": "Plan for the second life when awakened. At higher Tactical Charges, some of Fury's attacks can become Unblockable.",
+   "source": "https://www.mcocvault.com/champions/nickfury"
+  }
  },
  {
   "name": "Nico Minoru",
@@ -2584,7 +2754,15 @@
   },
   "abil": {},
   "atk": "S+",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Miss",
+   "Poison"
+  ],
+  "profile": {
+   "note": "Her defender spell blocks your buffs. Special 1 can leave her Invisible, and her Poison can become Acid Burn against Cosmic opponents.",
+   "source": "https://www.mcocvault.com/champions/nicominoru"
+  }
  },
  {
   "name": "Night Thrasher",
@@ -2724,7 +2902,16 @@
   "imm": {},
   "abil": {},
   "atk": "S+",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Reverse Control",
+   "Neuroshock",
+   "Stun"
+  ],
+  "profile": {
+   "note": "Prepare for Delirium on Special 2. Purify or immunity can bring some of his debuffs back as passives.",
+   "source": "https://www.mcocvault.com/champions/onslaught"
+  }
  },
  {
   "name": "Patriot",
@@ -2750,7 +2937,17 @@
    "slow": true
   },
   "atk": "B",
-  "def": "A"
+  "def": "A",
+  "threats": [
+   "Auto-Block",
+   "Power Burn",
+   "Incinerate",
+   "Heal Block"
+  ],
+  "profile": {
+   "note": "Reduce the Sync-Shield by hitting her block before trying to push through Spider-Protocol.",
+   "source": "https://www.mcocvault.com/champions/peniparker"
+  }
  },
  {
   "name": "Phoenix",
@@ -2787,7 +2984,15 @@
    "trueAccuracy": true
   },
   "atk": "S+",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Miss",
+   "Petrify"
+  ],
+  "profile": {
+   "note": "Pure Light makes her specials harder to handle. After Special 2 in Pure Light, let Untouchable expire or use a Miss counter.",
+   "source": "https://www.mcocvault.com/champions/photon"
+  }
  },
  {
   "name": "Phyla-Vell",
@@ -3002,7 +3207,17 @@
   },
   "abil": {},
   "atk": "B",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Auto-Block",
+   "Unstoppable",
+   "Shock",
+   "Lots of buffs"
+  ],
+  "profile": {
+   "note": "Special 1 gives Auto-Block, while Special 2 gives Unstoppable. Avoid hitting his block when his Armor Up effects are active.",
+   "source": "https://www.mcocvault.com/champions/redskull"
+  }
  },
  {
   "name": "Rhino",
@@ -3027,7 +3242,15 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "threats": [
+   "Unstoppable",
+   "Rupture"
+  ],
+  "profile": {
+   "note": "Avoid letting Rintrah build mystical charges near the wall. Knocking him down reduces his charges.",
+   "source": "https://www.mcocvault.com/champions/rintrah"
+  }
  },
  {
   "name": "Rocket Raccoon",
@@ -3086,7 +3309,16 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Auto-Block",
+   "Disintegrate",
+   "Rupture"
+  ],
+  "profile": {
+   "note": "Specials and rapid health loss can grant Auto-Block. Her counterattack triggers on basic hits, and Unblockable can trigger extra Disintegration.",
+   "source": "https://www.mcocvault.com/champions/rubythursday"
+  }
  },
  {
   "name": "Sabretooth",
@@ -3209,7 +3441,17 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Unstoppable",
+   "Shock",
+   "Incinerate",
+   "Heal Block"
+  ],
+  "profile": {
+   "note": "Avoid repeating the same attack into Sentinel to slow Analysis. His heavy can become briefly Unstoppable.",
+   "source": "https://www.mcocvault.com/champions/sentinel"
+  }
  },
  {
   "name": "Sentry",
@@ -3233,7 +3475,16 @@
   "imm": {},
   "abil": {},
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "threats": [
+   "Lots of buffs",
+   "Incinerate",
+   "Stun"
+  ],
+  "profile": {
+   "note": "Sersi's Glancing can weaken damage windows. Her buffs sustain much of her defensive pressure.",
+   "source": "https://www.mcocvault.com/champions/sersi"
+  }
  },
  {
   "name": "Shang-Chi",
@@ -3324,7 +3575,15 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "threats": [
+   "Miss",
+   "Shock"
+  ],
+  "profile": {
+   "note": "Her heavy charge can activate Untouchable. Plan for Shock and bait out that window before committing.",
+   "source": "https://www.mcocvault.com/champions/shuri"
+  }
  },
  {
   "name": "Silk",
@@ -3592,7 +3851,16 @@
   },
   "abil": {},
   "atk": "S+",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Evade",
+   "Shock",
+   "Power Sting"
+  ],
+  "profile": {
+   "note": "Her Fumble can prevent Dexterity during specials. Shock immunity alone does not stop her Power Sting from applying.",
+   "source": "https://www.mcocvault.com/champions/spiderwoman"
+  }
  },
  {
   "name": "Spiral",
@@ -3618,7 +3886,15 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "threats": [
+   "Miss",
+   "Rupture"
+  ],
+  "profile": {
+   "note": "Once he has five Spots, a basic hit triggers Untouchable. A Miss can immediately inflict Rupture.",
+   "source": "https://www.mcocvault.com/champions/spot"
+  }
  },
  {
   "name": "Squirrel Girl",
@@ -3774,7 +4050,15 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Armor Break",
+   "Stun"
+  ],
+  "profile": {
+   "note": "Create space during Rock Field. His Metal-specific power control immunities limit some Tech matchups.",
+   "source": "https://www.mcocvault.com/champions/terrax"
+  }
  },
  {
   "name": "Thanos",
@@ -3909,7 +4193,15 @@
    "trueFocus": true
   },
   "atk": "S+",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Coldsnap",
+   "Lots of buffs"
+  ],
+  "profile": {
+   "note": "True Focus can stop Dexterity against his specials. His defensive Dread ramp and survival effect need a separate plan.",
+   "source": "https://www.mcocvault.com/champions/serpent"
+  }
  },
  {
   "name": "Thing",
@@ -3927,7 +4219,14 @@
   },
   "abil": {},
   "atk": "D",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Unstoppable"
+  ],
+  "profile": {
+   "note": "Manage the 15 Rock Stack threshold by baiting a special or feeding hits into block. His Nullify and Stagger immunity makes Slow or Halt more useful.",
+   "source": "https://www.mcocvault.com/champions/thing"
+  }
  },
  {
   "name": "Thing (Victorious)",
@@ -4382,7 +4681,14 @@
    "missCounter": "In Elimination Mode"
   },
   "atk": "S",
-  "def": "S"
+  "def": "S",
+  "threats": [
+   "Bleed"
+  ],
+  "profile": {
+   "note": "During Elimination, Light and Heavy attacks can trigger Reversal and instant Bleeds. Keep track of her combo and favor safe punish windows.",
+   "source": "https://www.mcocvault.com/champions/yelenabelova"
+  }
  },
  {
   "name": "Yellowjacket",
