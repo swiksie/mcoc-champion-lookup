@@ -245,11 +245,16 @@ extra = {}
 rk_path = RAW / "rankup.txt" if "RAW" in globals() else ROOT / "data" / "raw" / "rankup.txt"
 if rk_path.exists():
     ru = {}
+    rankup_costs = {}
     for line in rk_path.read_text(encoding="utf-8").splitlines():
         line = line.strip()
         if not line or line.startswith("#"):
             continue
-        rar, frm, rest = line.split("|", 2)
+        rar, frm, rest, *resources = line.split("|")
+        if resources:
+            if len(resources) != 3:
+                raise ValueError(f"Invalid rank-up resources for {rar}★ R{frm}")
+            rankup_costs.setdefault(rar, {})[frm] = [None if x == "?" else int(x) for x in resources]
         r = ru.setdefault(rar, {"max": 0, "steps": {}})
         if frm == "max":
             r["max"] = int(rest)
@@ -262,6 +267,7 @@ if rk_path.exists():
         r["steps"][frm] = items
     extra["rankup"] = ru
     extra["rankupSource"] = "https://marvel-contestofchampions.fandom.com/wiki/Upgrading"
+    extra["rankupCosts"] = rankup_costs
 (ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
 print("extra:", ", ".join(extra) or "none")
 
