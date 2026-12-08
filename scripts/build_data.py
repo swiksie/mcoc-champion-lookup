@@ -195,4 +195,19 @@ if sy_path.exists():
         if line.strip() and not line.startswith("#") and line.count("|") >= 2:
             n, partners, eff = [x.strip() for x in line.split("|", 2)]
             extra["synergies"].append({"champ": n, "partners": [p.strip() for p in partners.split(",") if p.strip()], "effect": eff})
+
+# Champion portraits use a fixed CDN base in the app. Store only relative paths.
+portrait_path = RAW / "portraits.txt"
+if portrait_path.exists():
+    portraits = {}
+    for line in portrait_path.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        name, path = line.split("|", 1)
+        if not re.fullmatch(r"[a-f0-9]/[a-f0-9]{2}/[\w.%\-]+_portrait\.png", path, re.ASCII):
+            raise ValueError(f"Invalid portrait path for {name}: {path}")
+        champion = find(name)
+        if champion:
+            portraits[champion["name"]] = path
+    extra["portraits"] = portraits
 (ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8")
