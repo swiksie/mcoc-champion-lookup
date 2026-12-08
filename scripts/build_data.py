@@ -96,8 +96,6 @@ for n, threats in PROFILES.items():
     if c:
         c["threats"] = threats
 
-if missing:
-    print("UNMATCHED:", sorted(missing), file=sys.stderr)
 
 (ROOT / "data" / "champions.json").write_text(json.dumps(champs, ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -125,4 +123,7 @@ aw = {"season": 71, "defenseTactic": "Genesis 2026", "attackTactic": "Coda 2026"
       "nodes": nodes, "nodeText": node_text,
       "nodeTextSource": "https://marvel-contestofchampions.fandom.com/wiki/Node"}
 (ROOT / "data" / "aw-season-71.json").write_text(json.dumps(aw, ensure_ascii=False, indent=1), encoding="utf-8")
+if missing:
+    print("UNMATCHED:", sorted(missing), file=sys.stderr)
+
 print(len(champs), "champions,", len(nodes), "AW nodes")
