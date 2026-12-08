@@ -465,7 +465,7 @@ const IMMS = [...new Set(C.flatMap(c => Object.keys(c.imm)))].sort();
 const TOP_IMMS = ['Bleed','Poison','Incinerate','Shock','Coldsnap','Frostbite','Armor Break','Stun','Nullify','Heal Block','Rupture','Power Drain','Power Burn','Reverse Control'];
 const ABIL = {aar:'Reduces enemy Ability Accuracy',ignoreAutoBlock:'Ignores Auto-Block',ignoreEvade:'Ignores Evade',ignoreUnstoppable:'Ignores Unstoppable',missCounter:'Counters Miss',purify:'Purify / Cleanse',slow:'Inflicts Slow',staggerNullify:'Stagger / Nullify',trueAccuracy:'True Accuracy',trueFocus:'True Focus',trueStrike:'True Strike'};
 const MECH = {Evade:['trueAccuracy','trueStrike','ignoreEvade','slow','trueFocus'],'Auto-Block':['trueAccuracy','trueStrike','ignoreAutoBlock'],Unstoppable:['staggerNullify','slow','ignoreUnstoppable'],Miss:['missCounter','trueFocus'],'Lots of buffs':['staggerNullify'],'Lots of debuffs':['purify']};
-const THREATS = ['Bleed','Poison','Incinerate','Shock','Coldsnap','Frostbite','Rupture','Armor Break','Stun','Heal Block','Reverse Control','Power Drain','Power Burn','Disintegrate','Petrify','Power Lock','Fate Seal','Evade','Auto-Block','Unstoppable','Miss','Lots of buffs','Lots of debuffs'];
+const THREATS = ['Bleed','Poison','Incinerate','Shock','Coldsnap','Frostbite','Rupture','Armor Break','Stun','Heal Block','Reverse Control','Power Drain','Power Burn','Power Steal','Power Sting','Disintegrate','Neuroshock','Petrify','Power Lock','Fate Seal','Evade','Auto-Block','Unstoppable','Miss','Lots of buffs','Lots of debuffs'];
 let R = {};
 try { const raw = JSON.parse(localStorage.getItem('mcoc.roster') || '{}'); R = Array.isArray(raw) ? Object.fromEntries(raw.map(n => [n, {r: '6', k: '1', sig: 0}])) : (raw && typeof raw === 'object' ? raw : {}); } catch (e) { R = {}; }
 const own = n => Object.prototype.hasOwnProperty.call(R, n);
@@ -657,10 +657,16 @@ function matchupNotes(def, mine) {
     }).join('');
 }
 
+function defenderProfile(c) {
+  const profile = c.profile;
+  return profile ? '<p class="note">' + esc(profile.note) + ' <a href="' + esc(profile.source) + '" target="_blank" rel="noopener noreferrer">Profile source</a></p>' : '';
+}
+
 function renderCt() {
   const def = findC($('#ctDef').value);
   const threats = [...document.querySelectorAll('#ctThreats input:checked')].map(i => i.value);
   $('#ctDefInfo').innerHTML = def ? `${cls(def)} · ${tierTxt(def)}${def.threats ? '<br>Starter profile ticked: ' + esc(def.threats.join(', ')) + '. Change it to match the fight.' : ''}` : 'Leave empty to rank attackers by threats alone.';
+  if (def?.profile) $('#ctDefInfo').innerHTML += defenderProfile(def);
   const n = threats.length;
   $('#ctWarn').innerHTML = !n ? '<p class="warn">Tick at least one threat to get specific counters. Without threats the list is ranked by class advantage and attack tier.</p>' : '';
   $('#ctMatchups').innerHTML = matchupNotes(def, $('#ctMine').checked);
@@ -791,7 +797,7 @@ function openChamp(name) {
   <h4>Immunities</h4>${Object.keys(c.imm).length ? `<div class="tags">${immTags(c, new Set())}</div>${Object.entries(c.imm).filter(([, v]) => v !== true).map(([k, v]) => `<p class="note">${esc(k)} only with ${esc(v)} on the team.</p>`).join('')}` : '<p class="note">None listed in the source.</p>'}
   <h4>Ability counters</h4>${ab.length ? `<div class="tags">${ab.map(([k, v]) => `<span class="tag" title="${v === true ? '' : esc(v)}">${esc(ABIL[k])}${v === true ? '' : ': ' + esc(v)}</span>`).join('')}</div>` : '<p class="note">None listed in the source.</p>'}
   ${syn.length ? `<h4>Synergies</h4>${syn.map(s => `<p class="note"><b>${esc(s.champ + ' + ' + s.partnerGroups.map(group => group.join(' + ')).join(' or '))}</b>: ${esc(s.effect)}</p>`).join('')}` : ''}
-  ${th.length ? `<h4>As a defender</h4><p>Starter threat profile: ${esc(th.join(', '))}</p>` : ''}
+  ${th.length ? `<h4>As a defender</h4><p>Starter threat profile: ${esc(th.join(', '))}</p>${defenderProfile(c)}` : ''}
   <h4>Top counters${th.length ? '' : ' (class and attack tier only)'}</h4><div class="picks">${ctr.map(x => chip(x.a)).join('') || '<span class="note">No match.</span>'}</div>
   ${beats.length ? `<h4>Handles these profiled defenders</h4><div class="picks">${beats.map(chip).join('')}</div>` : ''}
   <p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="#counters" id="dlgCt">Full counter list</a><a class="btn g" href="#compare" id="dlgCmp">Compare</a><span style="flex:1"></span><button type="button" class="btn g" data-open="${esc(prev.name)}" aria-label="Previous: ${esc(prev.name)}">← Prev</button><button type="button" class="btn g" data-open="${esc(next.name)}" aria-label="Next: ${esc(next.name)}">Next →</button></p>`;
