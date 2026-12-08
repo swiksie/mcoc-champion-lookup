@@ -949,6 +949,952 @@
   }
  ],
  "masteryPoints": 63,
+ "synergies": [
+  {
+   "champ": "Kitty Pryde",
+   "partners": [
+    "Wolverine"
+   ],
+   "partnerGroups": [
+    [
+     "Wolverine"
+    ]
+   ],
+   "effect": "Kitty: 30% chance to retain all Prowess when Phase ends."
+  },
+  {
+   "champ": "Kitty Pryde",
+   "partners": [
+    "Wolverine"
+   ],
+   "partnerGroups": [
+    [
+     "Wolverine"
+    ]
+   ],
+   "effect": "Wolverine: heavy hits trade personal healing effects for 10-second Fury buffs worth 15% attack each, capped at three."
+  },
+  {
+   "champ": "Kitty Pryde",
+   "partners": [
+    "Ghost"
+   ],
+   "partnerGroups": [
+    [
+     "Ghost"
+    ]
+   ],
+   "effect": "Kitty: misses during Phase yield two extra Prowess and can exceed her normal cap."
+  },
+  {
+   "champ": "Kitty Pryde",
+   "partners": [
+    "Ghost"
+   ],
+   "partnerGroups": [
+    [
+     "Ghost"
+    ]
+   ],
+   "effect": "Ghost: phasing during an enemy special gives 10% Fury for six seconds."
+  },
+  {
+   "champ": "Kitty Pryde",
+   "partners": [
+    "Emma Frost"
+   ],
+   "partnerGroups": [
+    [
+     "Emma Frost"
+    ]
+   ],
+   "effect": "Kitty: reverse control immunity; triggering it grants one Prowess, with a 0.8-second cooldown."
+  },
+  {
+   "champ": "Kitty Pryde",
+   "partners": [
+    "Emma Frost"
+   ],
+   "partnerGroups": [
+    [
+     "Emma Frost"
+    ]
+   ],
+   "effect": "Emma: 20% attack in Diamond form; 20% combat power rate in Telepath form."
+  },
+  {
+   "champ": "Kitty Pryde",
+   "partners": [
+    "Tigra"
+   ],
+   "partnerGroups": [
+    [
+     "Tigra"
+    ]
+   ],
+   "effect": "Kitty: phased attacks become passively unblockable at ten or more Prowess."
+  },
+  {
+   "champ": "Kitty Pryde",
+   "partners": [
+    "Tigra"
+   ],
+   "partnerGroups": [
+    [
+     "Tigra"
+    ]
+   ],
+   "effect": "Tigra: Neutralize lasts 35% longer."
+  },
+  {
+   "champ": "Kitty Pryde",
+   "partners": [
+    "Magneto"
+   ],
+   "partnerGroups": [
+    [
+     "Magneto"
+    ]
+   ],
+   "effect": "Kitty: entering Phase grants a 7% Fury for each debuff on her, lasting five seconds, up to five."
+  },
+  {
+   "champ": "Kitty Pryde",
+   "partners": [
+    "Magneto"
+   ],
+   "partnerGroups": [
+    [
+     "Magneto"
+    ]
+   ],
+   "effect": "Magneto: first special hit applies 30% Weakness for six seconds."
+  },
+  {
+   "champ": "Kitty Pryde",
+   "partners": [
+    "Dragon Man",
+    "Sauron"
+   ],
+   "partnerGroups": [
+    [
+     "Dragon Man"
+    ],
+    [
+     "Sauron"
+    ]
+   ],
+   "effect": "Kitty: Incinerate debuffs last 10% longer; passive Incinerates last 15% longer."
+  },
+  {
+   "champ": "Kitty Pryde",
+   "partners": [
+    "Dragon Man"
+   ],
+   "partnerGroups": [
+    [
+     "Dragon Man"
+    ]
+   ],
+   "effect": "Dragon Man: SP2 ends with three extra Incinerates if he has no Power Charges at the final hit."
+  },
+  {
+   "champ": "Kitty Pryde",
+   "partners": [
+    "Colossus",
+    "Star-Lord"
+   ],
+   "partnerGroups": [
+    [
+     "Colossus"
+    ],
+    [
+     "Star-Lord"
+    ]
+   ],
+   "effect": "Team: 5% combat power rate bonus."
+  },
+  {
+   "champ": "Cosmic Ghost Rider",
+   "partners": [
+    "Ghost Rider"
+   ],
+   "partnerGroups": [
+    [
+     "Ghost Rider"
+    ]
+   ],
+   "effect": "CGR: buffs last 50% longer when the enemy has no Judgments."
+  },
+  {
+   "champ": "Cosmic Ghost Rider",
+   "partners": [
+    "Ghost Rider"
+   ],
+   "partnerGroups": [
+    [
+     "Ghost Rider"
+    ]
+   ],
+   "effect": "Ghost Rider: Fury buffs last twice as long."
+  },
+  {
+   "champ": "Cosmic Ghost Rider",
+   "partners": [
+    "Silver Surfer",
+    "Air-Walker",
+    "Terrax"
+   ],
+   "partnerGroups": [
+    [
+     "Silver Surfer"
+    ],
+    [
+     "Air-Walker"
+    ],
+    [
+     "Terrax"
+    ]
+   ],
+   "effect": "CGR: once per fight, retreat and block for 1.2 seconds to suppress the next attempted Judgment."
+  },
+  {
+   "champ": "Cosmic Ghost Rider",
+   "partners": [
+    "Night Thrasher"
+   ],
+   "partnerGroups": [
+    [
+     "Night Thrasher"
+    ]
+   ],
+   "effect": "CGR: Armor Break duration increases by 35%."
+  },
+  {
+   "champ": "Cosmic Ghost Rider",
+   "partners": [
+    "Night Thrasher"
+   ],
+   "partnerGroups": [
+    [
+     "Night Thrasher"
+    ]
+   ],
+   "effect": "Night Thrasher: last heavy hit renews one Taunt."
+  },
+  {
+   "champ": "Cosmic Ghost Rider",
+   "partners": [
+    "Man-Thing"
+   ],
+   "partnerGroups": [
+    [
+     "Man-Thing"
+    ]
+   ],
+   "effect": "CGR: starting a heavy grants half a second of Unstoppable; ten-second cooldown."
+  },
+  {
+   "champ": "Doctor Doom",
+   "partners": [
+    "M.O.D.O.K.",
+    "Red Skull"
+   ],
+   "partnerGroups": [
+    [
+     "M.O.D.O.K."
+    ],
+    [
+     "Red Skull"
+    ]
+   ],
+   "effect": "Doom: 15% extra Perfect Block chance."
+  },
+  {
+   "champ": "Doctor Doom",
+   "partners": [
+    "Silver Surfer"
+   ],
+   "partnerGroups": [
+    [
+     "Silver Surfer"
+    ]
+   ],
+   "effect": "Doom: Aura activation grants an eight-second random buff: 50% attack Fury, 15% combat power Energize, or 50% Armor Up."
+  },
+  {
+   "champ": "Ghost",
+   "partners": [
+    "Ant-Man"
+   ],
+   "partnerGroups": [
+    [
+     "Ant-Man"
+    ]
+   ],
+   "effect": "Ghost: each buff on herself adds 15% attack."
+  },
+  {
+   "champ": "Ghost",
+   "partners": [
+    "Ant-Man"
+   ],
+   "partnerGroups": [
+    [
+     "Ant-Man"
+    ]
+   ],
+   "effect": "Ant-Man: each debuff on the enemy adds 15% attack."
+  },
+  {
+   "champ": "Ghost",
+   "partners": [
+    "Wasp"
+   ],
+   "partnerGroups": [
+    [
+     "Wasp"
+    ]
+   ],
+   "effect": "Ghost: specials launched during Phase are unblockable."
+  },
+  {
+   "champ": "Ghost",
+   "partners": [
+    "The Hood"
+   ],
+   "partnerGroups": [
+    [
+     "The Hood"
+    ]
+   ],
+   "effect": "Ghost: damage is prevented during Phase."
+  },
+  {
+   "champ": "Ghost",
+   "partners": [
+    "The Hood"
+   ],
+   "partnerGroups": [
+    [
+     "The Hood"
+    ]
+   ],
+   "effect": "Hood: begins the fight Invisible."
+  },
+  {
+   "champ": "Apocalypse",
+   "partners": [
+    "Storm (Pyramid X)"
+   ],
+   "partnerGroups": [
+    [
+     "Storm (Pyramid X)"
+    ]
+   ],
+   "effect": "Storm: after charging dormant Prowess, each active Prowess buff has a 70% chance to produce a six-second passive Prowess worth 15% special damage."
+  },
+  {
+   "champ": "Apocalypse",
+   "partners": [
+    "Storm (Pyramid X)"
+   ],
+   "partnerGroups": [
+    [
+     "Storm (Pyramid X)"
+    ]
+   ],
+   "effect": "Storm as Horseman: 30% extra critical rating and 20% stronger Prowess."
+  },
+  {
+   "champ": "Apocalypse",
+   "partners": [
+    "Psylocke"
+   ],
+   "partnerGroups": [
+    [
+     "Psylocke"
+    ]
+   ],
+   "effect": "Psylocke: basic hits have 30% chance to generate a psi-charge; each charge adds 5% critical rating."
+  },
+  {
+   "champ": "Apocalypse",
+   "partners": [
+    "Psylocke"
+   ],
+   "partnerGroups": [
+    [
+     "Psylocke"
+    ]
+   ],
+   "effect": "Psylocke as Horseman: 50% extra critical damage rating and attack on hits against a zero-power opponent."
+  },
+  {
+   "champ": "Apocalypse",
+   "partners": [
+    "Gambit"
+   ],
+   "partnerGroups": [
+    [
+     "Gambit"
+    ]
+   ],
+   "effect": "Gambit: 70% chance to gain an extra Kinetic Charge when gaining one; 0.8-second cooldown."
+  },
+  {
+   "champ": "Apocalypse",
+   "partners": [
+    "Gambit"
+   ],
+   "partnerGroups": [
+    [
+     "Gambit"
+    ]
+   ],
+   "effect": "Gambit as Horseman: each Kinetic Charge adds 10% Perfect Block chance, capped at 100%."
+  },
+  {
+   "champ": "Apocalypse",
+   "partners": [
+    "Wolverine"
+   ],
+   "partnerGroups": [
+    [
+     "Wolverine"
+    ]
+   ],
+   "effect": "Wolverine: Bleeds can become critical based on critical rating, with damage scaled by critical damage rating."
+  },
+  {
+   "champ": "Apocalypse",
+   "partners": [
+    "Wolverine"
+   ],
+   "partnerGroups": [
+    [
+     "Wolverine"
+    ]
+   ],
+   "effect": "Wolverine as Horseman: 30% critical rating and 40% critical damage rating bonus."
+  },
+  {
+   "champ": "Apocalypse",
+   "partners": [
+    "Archangel"
+   ],
+   "partnerGroups": [
+    [
+     "Archangel"
+    ]
+   ],
+   "effect": "Archangel: each heavy hit against a stunned enemy has a 10% chance to pause Neurotoxins for three seconds."
+  },
+  {
+   "champ": "Apocalypse",
+   "partners": [
+    "Archangel"
+   ],
+   "partnerGroups": [
+    [
+     "Archangel"
+    ]
+   ],
+   "effect": "Archangel as Horseman: Neurotoxin stuns last 30% longer."
+  },
+  {
+   "champ": "Hercules",
+   "partners": [
+    "Black Panther"
+   ],
+   "partnerGroups": [
+    [
+     "Black Panther"
+    ]
+   ],
+   "effect": "Hercules: SP1 or SP2 activation grants three seconds of Unblockable."
+  },
+  {
+   "champ": "Hercules",
+   "partners": [
+    "Black Panther"
+   ],
+   "partnerGroups": [
+    [
+     "Black Panther"
+    ]
+   ],
+   "effect": "Black Panther: retreating mid-basic combo applies five-second Infuriate and 30% offensive ability accuracy reduction; ten-second cooldown."
+  },
+  {
+   "champ": "Hercules",
+   "partners": [
+    "Thor",
+    "Thor (Jane Foster)"
+   ],
+   "partnerGroups": [
+    [
+     "Thor"
+    ],
+    [
+     "Thor (Jane Foster)"
+    ]
+   ],
+   "effect": "Hercules: well-timed blocks have guaranteed Perfect Block at 5% health or less."
+  },
+  {
+   "champ": "Galan",
+   "partners": [
+    "Air-Walker"
+   ],
+   "partnerGroups": [
+    [
+     "Air-Walker"
+    ]
+   ],
+   "effect": "Air-Walker as Herald: unblockable specials apply three extra Armor Breaks and Dark Tide debuffs."
+  },
+  {
+   "champ": "Galan",
+   "partners": [
+    "Cosmic Ghost Rider"
+   ],
+   "partnerGroups": [
+    [
+     "Cosmic Ghost Rider"
+    ]
+   ],
+   "effect": "CGR as Herald: personal Armor Up buffs have double potency."
+  },
+  {
+   "champ": "Galan",
+   "partners": [
+    "Terrax"
+   ],
+   "partnerGroups": [
+    [
+     "Terrax"
+    ]
+   ],
+   "effect": "Terrax as Herald: Rock Field grants an additional 60% combat power rate."
+  },
+  {
+   "champ": "Galan",
+   "partners": [
+    "Silver Surfer"
+   ],
+   "partnerGroups": [
+    [
+     "Silver Surfer"
+    ]
+   ],
+   "effect": "Surfer as Herald: SP1 with matching dormant-icon buffs refreshes active buffs and grants 15-second True Sense; unavailable with all three rotating buffs active."
+  },
+  {
+   "champ": "Kushala",
+   "partners": [
+    "Ghost Rider",
+    "Cosmic Ghost Rider"
+   ],
+   "partnerGroups": [
+    [
+     "Ghost Rider"
+    ],
+    [
+     "Cosmic Ghost Rider"
+    ]
+   ],
+   "effect": "Synergy members: damaging effects are 10% stronger."
+  },
+  {
+   "champ": "Kushala",
+   "partners": [
+    "Doctor Strange",
+    "Sorcerer Supreme",
+    "Wong",
+    "Doctor Voodoo"
+   ],
+   "partnerGroups": [
+    [
+     "Doctor Strange"
+    ],
+    [
+     "Sorcerer Supreme"
+    ],
+    [
+     "Wong"
+    ],
+    [
+     "Doctor Voodoo"
+    ]
+   ],
+   "effect": "Synergy members: SP3 grants 10% Amplify for 15 seconds; does not stack."
+  },
+  {
+   "champ": "Kushala",
+   "partners": [
+    "Longshot",
+    "Masacre",
+    "Phoenix",
+    "Sunspot"
+   ],
+   "partnerGroups": [
+    [
+     "Longshot"
+    ],
+    [
+     "Masacre"
+    ],
+    [
+     "Phoenix"
+    ],
+    [
+     "Sunspot"
+    ]
+   ],
+   "effect": "Partners: Incinerate potency increases by 15%."
+  },
+  {
+   "champ": "Kushala",
+   "partners": [
+    "Longshot",
+    "Masacre",
+    "Phoenix",
+    "Sunspot"
+   ],
+   "partnerGroups": [
+    [
+     "Longshot"
+    ],
+    [
+     "Masacre"
+    ],
+    [
+     "Phoenix"
+    ],
+    [
+     "Sunspot"
+    ]
+   ],
+   "effect": "Kushala: heavies deal extra damage equal to 5% of base attack per damaging effect on the enemy."
+  },
+  {
+   "champ": "Kushala",
+   "partners": [
+    "Dani Moonstar"
+   ],
+   "partnerGroups": [
+    [
+     "Dani Moonstar"
+    ]
+   ],
+   "effect": "Dani: first impending hit each fight triggers a five-second Combo Shield."
+  },
+  {
+   "champ": "Kushala",
+   "partners": [
+    "Chee'ilth"
+   ],
+   "partnerGroups": [
+    [
+     "Chee'ilth"
+    ]
+   ],
+   "effect": "Chee'ilth: can block unblockable specials with at least eight personal Cleanse passives."
+  },
+  {
+   "champ": "Kushala",
+   "partners": [
+    "Dani Moonstar",
+    "Chee'ilth"
+   ],
+   "partnerGroups": [
+    [
+     "Dani Moonstar"
+    ],
+    [
+     "Chee'ilth"
+    ]
+   ],
+   "effect": "Kushala: each Blessing of Power cuts enemy ability power rate by an extra 10%."
+  },
+  {
+   "champ": "Archangel",
+   "partners": [
+    "Phoenix",
+    "Beast"
+   ],
+   "partnerGroups": [
+    [
+     "Phoenix"
+    ],
+    [
+     "Beast"
+    ]
+   ],
+   "effect": "Mutant teammates: special hits gain 12% attack."
+  },
+  {
+   "champ": "Archangel",
+   "partners": [
+    "Iceman",
+    "Colossus"
+   ],
+   "partnerGroups": [
+    [
+     "Iceman"
+    ],
+    [
+     "Colossus"
+    ]
+   ],
+   "effect": "Mutant teammates: special hits gain 12% attack."
+  },
+  {
+   "champ": "Archangel",
+   "partners": [
+    "Psylocke"
+   ],
+   "partnerGroups": [
+    [
+     "Psylocke"
+    ]
+   ],
+   "effect": "Team: gains 5% combat power rate."
+  },
+  {
+   "champ": "Archangel",
+   "partners": [
+    "Ghost Rider",
+    "Black Widow"
+   ],
+   "partnerGroups": [
+    [
+     "Ghost Rider"
+    ],
+    [
+     "Black Widow"
+    ]
+   ],
+   "effect": "Team: gains 5% Perfect Block chance."
+  },
+  {
+   "champ": "Doctor Doom",
+   "partners": [
+    "Diablo",
+    "Annihilus"
+   ],
+   "partnerGroups": [
+    [
+     "Diablo"
+    ],
+    [
+     "Annihilus"
+    ]
+   ],
+   "effect": "Doom: heavies always crit against a staggered opponent; non-stacking."
+  },
+  {
+   "champ": "Doctor Doom",
+   "partners": [
+    "Mister Fantastic",
+    "Doctor Octopus"
+   ],
+   "partnerGroups": [
+    [
+     "Mister Fantastic"
+    ],
+    [
+     "Doctor Octopus"
+    ]
+   ],
+   "effect": "Doom: Shock and Incinerate debuff potency increases 20%; non-stacking."
+  },
+  {
+   "champ": "Doctor Doom",
+   "partners": [
+    "Doctor Strange",
+    "Symbiote Supreme"
+   ],
+   "partnerGroups": [
+    [
+     "Doctor Strange"
+    ],
+    [
+     "Symbiote Supreme"
+    ]
+   ],
+   "effect": "Doom: starting his Aura has a 50% chance to clear Degeneration, Poison, Incinerate, Bleed and Coldsnap; non-stacking."
+  },
+  {
+   "champ": "Doctor Doom",
+   "partners": [
+    "Thing",
+    "Human Torch",
+    "Invisible Woman",
+    "Mister Fantastic"
+   ],
+   "partnerGroups": [
+    [
+     "Thing"
+    ],
+    [
+     "Human Torch"
+    ],
+    [
+     "Invisible Woman"
+    ],
+    [
+     "Mister Fantastic"
+    ]
+   ],
+   "effect": "Team: attack increases 5–6% depending on synergy level."
+  },
+  {
+   "champ": "Mister Fantastic",
+   "partners": [
+    "Doctor Doom"
+   ],
+   "partnerGroups": [
+    [
+     "Doctor Doom"
+    ]
+   ],
+   "effect": "Doom: heavies apply one 15% Armor Break lasting ten seconds."
+  },
+  {
+   "champ": "Mister Fantastic",
+   "partners": [
+    "Doctor Doom"
+   ],
+   "partnerGroups": [
+    [
+     "Doctor Doom"
+    ]
+   ],
+   "effect": "Reed: gains 5% maximum power when an enemy buff expires or is nullified."
+  },
+  {
+   "champ": "Squirrel Girl",
+   "partners": [
+    "Doctor Doom"
+   ],
+   "partnerGroups": [
+    [
+     "Doctor Doom"
+    ]
+   ],
+   "effect": "Doom: Aura lasts two seconds longer."
+  },
+  {
+   "champ": "Nick Fury",
+   "partners": [
+    "Black Panther",
+    "Black Panther (Civil War)"
+   ],
+   "partnerGroups": [
+    [
+     "Black Panther"
+    ],
+    [
+     "Black Panther (Civil War)"
+    ]
+   ],
+   "effect": "Other teammates: twice the critical rating for ten seconds at fight start while Nick lives; unique."
+  },
+  {
+   "champ": "Nick Fury",
+   "partners": [
+    "Captain Marvel",
+    "Captain Marvel (Classic)",
+    "Ms. Marvel",
+    "Ms. Marvel (Kamala Khan)"
+   ],
+   "partnerGroups": [
+    [
+     "Captain Marvel"
+    ],
+    [
+     "Captain Marvel (Classic)"
+    ],
+    [
+     "Ms. Marvel"
+    ],
+    [
+     "Ms. Marvel (Kamala Khan)"
+    ]
+   ],
+   "effect": "Team: Fury buff duration increases 20% if Nick is alive; unique."
+  },
+  {
+   "champ": "Captain Marvel",
+   "partners": [
+    "Nick Fury"
+   ],
+   "partnerGroups": [
+    [
+     "Nick Fury"
+    ]
+   ],
+   "effect": "Carol: Energy Charges in Binary last one second longer; unique."
+  },
+  {
+   "champ": "Captain Marvel",
+   "partners": [
+    "Nick Fury"
+   ],
+   "partnerGroups": [
+    [
+     "Nick Fury"
+    ]
+   ],
+   "effect": "Nick: Tactical Advantage charges last one second longer; unique."
+  },
+  {
+   "champ": "Nick Fury",
+   "partners": [
+    "Civil Warrior",
+    "Punisher 2099",
+    "Iron Man",
+    "Iron Man (Infinity War)"
+   ],
+   "partnerGroups": [
+    [
+     "Civil Warrior"
+    ],
+    [
+     "Punisher 2099"
+    ],
+    [
+     "Iron Man"
+    ],
+    [
+     "Iron Man (Infinity War)"
+    ]
+   ],
+   "effect": "Other teammates: first Coldsnap, Frostbite or Incinerate each fight triggers ten seconds of debuff immunity if Nick lives; unique."
+  },
+  {
+   "champ": "Nick Fury",
+   "partners": [
+    "Deadpool",
+    "Deadpool (X-Force)",
+    "Goldpool"
+   ],
+   "partnerGroups": [
+    [
+     "Deadpool"
+    ],
+    [
+     "Deadpool (X-Force)"
+    ],
+    [
+     "Goldpool"
+    ]
+   ],
+   "effect": "Other teammates: once per fight, Nick must be alive to cleanse an incoming Bleed, Poison or Shock and restore 10% max health over three seconds; unique."
+  }
+ ],
  "portraits": {
   "Abomination": "c/cd/Abomination_portrait.png",
   "Abomination (Immortal)": "2/25/Abomination_%28Immortal%29_portrait.png",

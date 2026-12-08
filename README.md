@@ -27,6 +27,7 @@ data/raw/            hand-maintained source text (edit these)
   imm.txt            Immunity=Name|Name@Synergy partner(s)
   abil.txt           abilityTag=Name~condition note
   tiers.txt          A|tier|names (attack) and D|tier|names (defense)
+  synergies.txt      host|partner groups|effect (; separates alternatives, + joins required partners)
   portraits.txt      name|relative portrait path on the MCOC wiki CDN
   node-descriptions.tsv  buff name<TAB>description (leading ~ = text from another level of that buff)
   rankup.txt         rarity|fromRank|count x Tier N Type; … (catalysts per rank up)
@@ -48,6 +49,7 @@ python3 scripts/build_data.py && python3 scripts/build_site.py
 
 ## Data sources (checked 8 Dec 2026)
 
+- Starter synergies: [MCOC Help champion pages](https://www.mcoc.help/champions/), with source links in `data/raw/synergies.txt`. Rarity and stacking limits may need in-game confirmation.
 - Champion portraits: [community MCOC wiki roster](https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions).
 - Champion list, classes and release dates: the community MCOC wiki "List of Champions".
 - Immunities and ability counters: the MCOC Guide Blog immunity chart (updated 4 Nov 2026).
@@ -56,7 +58,7 @@ python3 scripts/build_data.py && python3 scripts/build_site.py
 - Node buff descriptions: the community MCOC wiki "Node" page.
 - Starter defender threat profiles (`PROFILES` in `build_data.py`) are general community knowledge, not from one source.
 
-Known gaps: a few node buffs have no description (read them in game), synergies are not modelled, and newer champions (2025 to 2026) may be missing immunities or ability tags. Doctor Doom (Doomsday) and Doctor Doom (Stellar-Forged) are listed as coming in December 2026.
+Known gaps: a few node buffs have no description (read them in game), synergy data covers a starter set of champions, and newer champions (2025 to 2026) may be missing immunities or ability tags. Doctor Doom (Doomsday) and Doctor Doom (Stellar-Forged) are listed as coming in December 2026.
 
 ## Working on this repo
 

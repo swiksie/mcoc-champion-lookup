@@ -191,8 +191,20 @@ if sy_path.exists():
     extra["synergies"] = []
     for line in sy_path.read_text(encoding="utf-8").splitlines():
         if line.strip() and not line.startswith("#") and line.count("|") >= 2:
-            n, partners, eff = [x.strip() for x in line.split("|", 2)]
-            extra["synergies"].append({"champ": n, "partners": [p.strip() for p in partners.split(",") if p.strip()], "effect": eff})
+            host, partners, effect = [field.strip() for field in line.split("|", 2)]
+            champ = find(host)
+            partner_groups = []
+            for group in partners.split(";"):
+                members = [find(name.strip()) for name in group.split("+")]
+                if all(members):
+                    partner_groups.append([member["name"] for member in members])
+            if champ and partner_groups:
+                extra["synergies"].append({
+                    "champ": champ["name"],
+                    "partners": list(dict.fromkeys(name for group in partner_groups for name in group)),
+                    "partnerGroups": partner_groups,
+                    "effect": effect,
+                })
 
 # Champion portraits use a fixed CDN base in the app. Store only relative paths.
 portrait_path = RAW / "portraits.txt"
