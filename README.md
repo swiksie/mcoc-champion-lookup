@@ -10,7 +10,8 @@ A fan-made helper for Marvel Contest of Champions. It is not affiliated with Kab
 - **All champions**: a sortable table of all 340 playable champions (class, release date, attack and defense tier, immunities), plus a "my roster" star.
 - **Compare**: two champions side by side (class matchup, tiers, immunities, ability counters), with differences highlighted.
 - **Team builder**: check three attackers against a war path or chosen threats, see the gaps, and get picks to fill them.
-- **My roster**: the champions you own with rarity, rank and signature level. Saved in the browser (localStorage `mcoc.roster`), with a copy/paste backup. Other tabs can filter to it.
+- **My roster**: the champions you own with rarity, rank and signature level. Saved in the browser (localStorage `mcoc.roster`), with a copy/paste backup. Other tabs can filter to it, and it ranks your best war defenders.
+- **Quick search and share codes**: the header box opens any champion, and "Copy share code" in the counter finder, compare and team builder copies a code that opens the same setup when pasted there. (Artifact links only carry a plain #tab, so a code is used instead of a URL.)
 
 ## Layout
 
