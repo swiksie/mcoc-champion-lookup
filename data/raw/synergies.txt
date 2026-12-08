@@ -1,0 +1,67 @@
+# Champion|Partner(s)|Short effect
+# Champion is the synergy host, not necessarily its beneficiary. The effect names the beneficiary.
+# Semicolon = alternative partners; plus = partners required together. One row per distinct beneficiary/effect.
+# Community source checked 2026-12-08. Rarity and stacking limits not fully verified; consult the in-game synergy screen.
+# https://www.mcoc.help/champions/kitty-pryde/
+Kitty Pryde|Wolverine|Kitty: 30% chance to retain all Prowess when Phase ends.
+Kitty Pryde|Wolverine|Wolverine: heavy hits trade personal healing effects for 10-second Fury buffs worth 15% attack each, capped at three.
+Kitty Pryde|Ghost|Kitty: misses during Phase yield two extra Prowess and can exceed her normal cap.
+Kitty Pryde|Ghost|Ghost: phasing during an enemy special gives 10% Fury for six seconds.
+Kitty Pryde|Emma Frost|Kitty: reverse control immunity; triggering it grants one Prowess, with a 0.8-second cooldown.
+Kitty Pryde|Emma Frost|Emma: 20% attack in Diamond form; 20% combat power rate in Telepath form.
+Kitty Pryde|Tigra|Kitty: phased attacks become passively unblockable at ten or more Prowess.
+Kitty Pryde|Tigra|Tigra: Neutralize lasts 35% longer.
+Kitty Pryde|Magneto|Kitty: entering Phase grants a 7% Fury for each debuff on her, lasting five seconds, up to five.
+Kitty Pryde|Magneto|Magneto: first special hit applies 30% Weakness for six seconds.
+Kitty Pryde|Dragon Man;Sauron|Kitty: Incinerate debuffs last 10% longer; passive Incinerates last 15% longer.
+Kitty Pryde|Dragon Man|Dragon Man: SP2 ends with three extra Incinerates if he has no Power Charges at the final hit.
+Kitty Pryde|Colossus;Star-Lord|Team: 5% combat power rate bonus.
+# https://www.mcoc.help/champions/cosmic-ghost-rider/
+Cosmic Ghost Rider|Ghost Rider|CGR: buffs last 50% longer when the enemy has no Judgments.
+Cosmic Ghost Rider|Ghost Rider|Ghost Rider: Fury buffs last twice as long.
+Cosmic Ghost Rider|Silver Surfer;Air-Walker;Terrax|CGR: once per fight, retreat and block for 1.2 seconds to suppress the next attempted Judgment.
+Cosmic Ghost Rider|Night Thrasher|CGR: Armor Break duration increases by 35%.
+Cosmic Ghost Rider|Night Thrasher|Night Thrasher: last heavy hit renews one Taunt.
+Cosmic Ghost Rider|Man-Thing|CGR: starting a heavy grants half a second of Unstoppable; ten-second cooldown.
+# https://www.mcoc.help/champions/doctor-doom/
+Doctor Doom|M.O.D.O.K.;Red Skull|Doom: 15% extra Perfect Block chance.
+Doctor Doom|Silver Surfer|Doom: Aura activation grants an eight-second random buff: 50% attack Fury, 15% combat power Energize, or 50% Armor Up.
+# https://mcoc.help/champions/ghost/
+Ghost|Ant-Man|Ghost: each buff on herself adds 15% attack.
+Ghost|Ant-Man|Ant-Man: each debuff on the enemy adds 15% attack.
+Ghost|Wasp|Ghost: specials launched during Phase are unblockable.
+Ghost|The Hood|Ghost: damage is prevented during Phase.
+Ghost|The Hood|Hood: begins the fight Invisible.
+# https://www.mcoc.help/champions/apocalypse/
+Apocalypse|Storm (Pyramid X)|Storm: after charging dormant Prowess, each active Prowess buff has a 70% chance to produce a six-second passive Prowess worth 15% special damage.
+Apocalypse|Storm (Pyramid X)|Storm as Horseman: 30% extra critical rating and 20% stronger Prowess.
+Apocalypse|Psylocke|Psylocke: basic hits have 30% chance to generate a psi-charge; each charge adds 5% critical rating.
+Apocalypse|Psylocke|Psylocke as Horseman: 50% extra critical damage rating and attack on hits against a zero-power opponent.
+Apocalypse|Gambit|Gambit: 70% chance to gain an extra Kinetic Charge when gaining one; 0.8-second cooldown.
+Apocalypse|Gambit|Gambit as Horseman: each Kinetic Charge adds 10% Perfect Block chance, capped at 100%.
+Apocalypse|Wolverine|Wolverine: Bleeds can become critical based on critical rating, with damage scaled by critical damage rating.
+Apocalypse|Wolverine|Wolverine as Horseman: 30% critical rating and 40% critical damage rating bonus.
+Apocalypse|Archangel|Archangel: each heavy hit against a stunned enemy has a 10% chance to pause Neurotoxins for three seconds.
+Apocalypse|Archangel|Archangel as Horseman: Neurotoxin stuns last 30% longer.
+# https://www.mcoc.help/champions/hercules/
+Hercules|Black Panther|Hercules: SP1 or SP2 activation grants three seconds of Unblockable.
+Hercules|Black Panther|Black Panther: retreating mid-basic combo applies five-second Infuriate and 30% offensive ability accuracy reduction; ten-second cooldown.
+Hercules|Thor;Thor (Jane Foster)|Hercules: well-timed blocks have guaranteed Perfect Block at 5% health or less.
+# https://mcoc.help/champions/galan/
+Galan|Air-Walker|Air-Walker as Herald: unblockable specials apply three extra Armor Breaks and Dark Tide debuffs.
+Galan|Cosmic Ghost Rider|CGR as Herald: personal Armor Up buffs have double potency.
+Galan|Terrax|Terrax as Herald: Rock Field grants an additional 60% combat power rate.
+Galan|Silver Surfer|Surfer as Herald: SP1 with matching dormant-icon buffs refreshes active buffs and grants 15-second True Sense; unavailable with all three rotating buffs active.
+# https://mcoc.help/champions/kushala/
+Kushala|Ghost Rider;Cosmic Ghost Rider|Synergy members: damaging effects are 10% stronger.
+Kushala|Doctor Strange;Sorcerer Supreme;Wong;Doctor Voodoo|Synergy members: SP3 grants 10% Amplify for 15 seconds; does not stack.
+Kushala|Longshot;Masacre;Phoenix;Sunspot|Partners: Incinerate potency increases by 15%.
+Kushala|Longshot;Masacre;Phoenix;Sunspot|Kushala: heavies deal extra damage equal to 5% of base attack per damaging effect on the enemy.
+Kushala|Dani Moonstar|Dani: first impending hit each fight triggers a five-second Combo Shield.
+Kushala|Chee'ilth|Chee'ilth: can block unblockable specials with at least eight personal Cleanse passives.
+Kushala|Dani Moonstar;Chee'ilth|Kushala: each Blessing of Power cuts enemy ability power rate by an extra 10%.
+# https://www.mcoc.help/champions/archangel/
+Archangel|Phoenix;Beast|Mutant teammates: special hits gain 12% attack.
+Archangel|Iceman;Colossus|Mutant teammates: special hits gain 12% attack.
+Archangel|Psylocke|Team: gains 5% combat power rate.
+Archangel|Ghost Rider;Black Widow|Team: gains 5% Perfect Block chance.

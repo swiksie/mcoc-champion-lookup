@@ -21,6 +21,7 @@ data/raw/            hand-maintained source text (edit these)
   imm.txt            Immunity=Name|Name@Synergy partner(s)
   abil.txt           abilityTag=Name~condition note
   tiers.txt          A|tier|names (attack) and D|tier|names (defense)
+  synergies.txt      host|partners|effect (research-only; not yet loaded by the app)
   node-descriptions.tsv  buff name<TAB>description (leading ~ = text from another level of that buff)
   aw71.txt           map|node|section|championBoost/healthBoost|buffs;…|defenders;… (* = player-placed)
 scripts/build_data.py   raw text -> data/champions.json + data/aw-season-71.json
@@ -43,6 +44,7 @@ python3 scripts/build_data.py && python3 scripts/build_site.py
 - Immunities and ability counters: the MCOC Guide Blog immunity chart (updated 4 Nov 2026).
 - Attack and defense tiers: the MCOC Guide Blog tier list (December 2026). This is one writer's opinion.
 - Alliance War Season 71 (pre-season 4 Nov, season 18 Nov 2026): the official Season 71 post on playcontestofchampions.com.
+- Starter synergy data: [MCOC Help champion pages](https://www.mcoc.help/champions/), with source links in `data/raw/synergies.txt`. Semicolons separate alternative partners; plus signs denote joint requirements. Effects identify their beneficiary; rarity and stacking restrictions need further in-game confirmation. Not yet included in the site build.
 - Node buff descriptions: the community MCOC wiki "Node" page.
 - Starter defender threat profiles (`PROFILES` in `build_data.py`) are general community knowledge, not from one source.
 
