@@ -89,6 +89,21 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible,.c
 .btn.sm{min-height:36px;padding:0 12px;font-size:14px}
 table.cmp th[scope=row]{text-align:left;font-weight:500}
 table.cmp tr.diff td{background:color-mix(in srgb,var(--acc) 12%,transparent);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:light-dark(#fff,#1c1924);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:6px;padding:6px 10px;min-height:36px;cursor:pointer;text-align:left}
+.chip:hover{border-color:var(--c)}
+.chip small{font-weight:500;color:var(--mute)}
+.tierrow{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:start;padding:12px 0;border-bottom:1px solid var(--line)}
+.tl{font-size:26px;line-height:36px}
+.tl.mo{font-size:15px;line-height:1.3;padding-top:8px}
+.cw{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:24px;align-items:start}
+#cwSvg{width:100%;max-width:340px;height:auto}
+#cwSvg line{stroke:var(--mute);stroke-width:2}
+#cwSvg line.hot{stroke:var(--acc);stroke-width:4}
+.cwn{cursor:pointer}.cwn text{fill:#fff;font:700 11px system-ui,sans-serif;pointer-events:none}
+.cwn.on circle{stroke:var(--ink);stroke-width:4}
+.cwn:focus-visible{outline:none}.cwn:focus-visible circle{stroke:var(--acc);stroke-width:4}
+@media(max-width:700px){.cw{grid-template-columns:minmax(0,1fr)}#cwSvg{margin:0 auto;display:block}.tierrow{grid-template-columns:44px minmax(0,1fr)}.tl{font-size:20px}}
 table.cmp td.ok{color:var(--acc);font-weight:700}
 table.cmp td.part{font-weight:600}
 table.cmp tr.gap th{color:var(--acc)}
@@ -137,6 +152,9 @@ footer p{margin:4px 0}
     <a href="#counters" data-v="counters">Counter finder</a>
     <a href="#war" data-v="war">Alliance War</a>
     <a href="#champions" data-v="champions">All champions</a>
+    <a href="#tiers" data-v="tiers">Tier list</a>
+    <a href="#releases" data-v="releases">Releases</a>
+    <a href="#classes" data-v="classes">Class wheel</a>
     <a href="#compare" data-v="compare">Compare</a>
     <a href="#team" data-v="team">Team builder</a>
     <a href="#roster" data-v="roster">My roster</a>
@@ -210,6 +228,36 @@ footer p{margin:4px 0}
       <thead><tr><th data-s="name">Champion</th><th data-s="cls">Class</th><th data-s="released" class="hide-s">Released</th><th data-s="atk">Attack</th><th data-s="def">Defense</th><th data-s="imm">Immunities</th></tr></thead>
       <tbody id="chBody"></tbody>
     </table></div>
+  </section>
+
+  <section class="view" id="v-tiers">
+    <div class="bar"><h2>Tier list</h2><span class="count" id="tlCount"></span></div>
+    <p class="lede">Attack and defense tiers from the MCOC Guide Blog tier list (December 2026). This is one writer's opinion, so use it as a starting point. Champions are ordered by class within each tier; tap one for details.</p>
+    <div class="bar">
+      <select id="tlKind" aria-label="Tier list type"><option value="atk">Attack</option><option value="def">Defense</option></select>
+      <select id="tlClass" aria-label="Class"><option value="">All classes</option><option>Cosmic</option><option>Tech</option><option>Mutant</option><option>Skill</option><option>Science</option><option>Mystic</option></select>
+      <label class="tog"><input type="checkbox" id="tlMine"> Only my roster</label>
+    </div>
+    <div id="tlOut"></div>
+  </section>
+
+  <section class="view" id="v-releases">
+    <div class="bar"><h2>Release timeline</h2><span class="count" id="rlCount"></span></div>
+    <p class="lede">Every champion by release month, newest first. Dates come from the community wiki.</p>
+    <div class="bar">
+      <select id="rlYear" aria-label="Year"></select>
+      <select id="rlClass" aria-label="Class"><option value="">All classes</option><option>Cosmic</option><option>Tech</option><option>Mutant</option><option>Skill</option><option>Science</option><option>Mystic</option></select>
+    </div>
+    <div id="rlOut"></div>
+  </section>
+
+  <section class="view" id="v-classes">
+    <div class="bar"><h2>Class wheel</h2></div>
+    <p class="lede">Each arrow points from a class to the class it beats. Tap the defender's class to see which class to bring.</p>
+    <div class="cw">
+      <svg id="cwSvg" viewBox="0 0 300 300" role="group" aria-label="Class advantage wheel"></svg>
+      <div><label class="tog"><input type="checkbox" id="cwMine"> Only my roster</label><div id="cwOut"></div></div>
+    </div>
   </section>
 
   <section class="view" id="v-compare">
@@ -308,7 +356,7 @@ const classOpts = '<option value="">All classes</option>' + Object.keys(CLS).map
 $('#imClass').innerHTML = classOpts; $('#chClass').innerHTML = classOpts;
 
 /* routing */
-const VIEWS = ['immunities','counters','war','champions','compare','team','roster'];
+const VIEWS = ['immunities','counters','war','champions','tiers','releases','classes','compare','team','roster'];
 function route() {
   const [h, q] = location.hash.slice(1).split('?');
   const v = VIEWS.includes(h) ? h : 'immunities';
@@ -511,6 +559,7 @@ $('#dlg').addEventListener('click', e => { if (e.target.id === 'dlg') $('#dlg').
 
 /* roster */
 function renderRo() {
+  if ($('#tlOut').innerHTML) { renderTl(); renderCw(); }
   renderDef();
   const names = Object.keys(R).filter(n => findC(n)).sort((a, b) => a.localeCompare(b));
   $('#roCount').textContent = `${names.length} champion${names.length === 1 ? '' : 's'}`;
@@ -668,13 +717,54 @@ function applyState(v, q) {
   }
 }
 
+/* tier list */
+const TIERS = ['S+','S','A','B','C','D','E'], CORDER = ['Cosmic','Tech','Mutant','Skill','Science','Mystic'];
+const chip = c => `<button type="button" class="chip" data-open="${esc(c.name)}" style="--c:var(${CLS[c.cls]})">${esc(c.name)}${own(c.name) ? ` <small>${esc(R[c.name].r)}★R${esc(R[c.name].k)}</small>` : ''}</button>`;
+function renderTl() {
+  const f = $('#tlKind').value, k = $('#tlClass').value, mine = $('#tlMine').checked;
+  const pool = C.filter(c => c[f] && (!k || c.cls === k) && (!mine || own(c.name)));
+  $('#tlCount').textContent = `${pool.length} champion${pool.length === 1 ? '' : 's'}`;
+  $('#tlOut').innerHTML = pool.length ? TIERS.map(t => { const l = pool.filter(c => c[f] === t).sort((a, b) => CORDER.indexOf(a.cls) - CORDER.indexOf(b.cls) || a.name.localeCompare(b.name)); return l.length ? `<div class="tierrow"><b class="tl">${t}</b><div class="chips">${l.map(chip).join('')}</div></div>` : ''; }).join('') : `<div class="empty">No ${f === 'atk' ? 'attack' : 'defense'}-tiered champions match${mine ? ' in your roster' : ''}.</div>`;
+}
+['#tlKind', '#tlClass', '#tlMine'].forEach(s => $(s).addEventListener('change', renderTl));
+
+/* release timeline */
+function renderRl() {
+  const k = $('#rlClass').value, y = $('#rlYear').value;
+  const list = C.filter(c => (!k || c.cls === k) && (!y || (y === 'coming' ? c.upcoming : (c.released || '').startsWith(y)))).sort((a, b) => (b.released || '9999').localeCompare(a.released || '9999') || a.name.localeCompare(b.name));
+  const groups = new Map();
+  for (const c of list) { const g = c.released ? c.released.slice(0, 7) : 'coming'; if (!groups.has(g)) groups.set(g, []); groups.get(g).push(c); }
+  $('#rlCount').textContent = `${list.length} champion${list.length === 1 ? '' : 's'}`;
+  $('#rlOut').innerHTML = list.length ? [...groups].map(([g, l]) => `<div class="tierrow"><b class="tl mo">${g === 'coming' ? 'Coming soon' : esc(new Date(g + '-15T12:00:00').toLocaleDateString(undefined, {year: 'numeric', month: 'short'}))}</b><div class="chips">${l.map(chip).join('')}</div></div>`).join('') : '<div class="empty">No champions match.</div>';
+}
+$('#rlYear').innerHTML = '<option value="">All years</option><option value="coming">Coming soon</option>' + [...new Set(C.filter(c => c.released).map(c => c.released.slice(0, 4)))].sort().reverse().map(y => `<option>${y}</option>`).join('');
+['#rlClass', '#rlYear'].forEach(s => $(s).addEventListener('change', renderRl));
+
+/* class wheel */
+let cwSel = 'Mystic';
+function renderCw() {
+  const W = 300, cx = 150, cy = 150, r = 105;
+  const pos = CORDER.map((k, i) => { const a = -Math.PI / 2 + i * Math.PI / 3; return [k, cx + r * Math.cos(a), cy + r * Math.sin(a)]; });
+  const P = Object.fromEntries(pos.map(([k, x, y]) => [k, [x, y]]));
+  const arrows = CORDER.map(k => { const [x1, y1] = P[k], [x2, y2] = P[BEATS[k]]; const dx = x2 - x1, dy = y2 - y1, d = Math.hypot(dx, dy), ux = dx / d, uy = dy / d; return `<line x1="${x1 + ux * 30}" y1="${y1 + uy * 30}" x2="${x2 - ux * 34}" y2="${y2 - uy * 34}" class="${BEATS[k] === cwSel ? 'hot' : ''}" marker-end="url(#ah${BEATS[k] === cwSel ? 'h' : ''})"/>`; }).join('');
+  $('#cwSvg').innerHTML = `<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--mute)"/></marker><marker id="ahh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--acc)"/></marker></defs>${arrows}${pos.map(([k, x, y]) => `<g class="cwn${k === cwSel ? ' on' : ''}" data-cw="${k}" tabindex="0" role="button" aria-label="${k}"><circle cx="${x}" cy="${y}" r="28" style="fill:var(${CLS[k]})"/><text x="${x}" y="${y + 4}" text-anchor="middle">${k}</text></g>`).join('')}`;
+  const win = cwBeat(), mine = $('#cwMine').checked;
+  const top = C.filter(c => c.cls === win && !c.upcoming && (!mine || own(c.name))).sort((a, b) => (TIERV[b.atk] ?? 0.8) - (TIERV[a.atk] ?? 0.8) || a.name.localeCompare(b.name)).slice(0, 12);
+  $('#cwOut').innerHTML = `<p><b>${esc(cwSel)}</b> defenders are beaten by <b>${esc(win)}</b> attackers, and ${esc(cwSel)} beats <b>${esc(BEATS[cwSel])}</b>. Class advantage gives the attacker a damage edge in the fight.</p>
+  <h3>Top ${esc(win)} attackers${mine ? ' in your roster' : ''}</h3>${top.length ? `<div class="chips">${top.map(chip).join('')}</div>` : `<div class="empty">No ${esc(win)} champions${mine ? ' in your roster' : ''}.</div>`}`;
+}
+function cwBeat() { return Object.keys(BEATS).find(k => BEATS[k] === cwSel); }
+$('#cwSvg').addEventListener('click', e => { const g = e.target.closest('[data-cw]'); if (g) { cwSel = g.dataset.cw; renderCw(); } });
+$('#cwSvg').addEventListener('keydown', e => { const g = e.target.closest('[data-cw]'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); cwSel = g.dataset.cw; renderCw(); $(`[data-cw="${cwSel}"]`).focus(); } });
+$('#cwMine').addEventListener('change', renderCw);
+
 /* boot */
 try { const m = localStorage.getItem('mcoc.awMap'); if (m && MAPN[m]) $('#awMap').value = m; } catch (e) {}
 renderChips(); renderIm(); renderCh(); renderMap(); renderRo(); setDefender('Wolverine (Weapon X)');
 try { const [x, y] = JSON.parse(localStorage.getItem('mcoc.cmp') || '[]'); $('#cmpA').value = x || 'Wolverine (Weapon X)'; $('#cmpB').value = y || 'Hulkling'; } catch (e) {}
 { let tt = null; try { tt = localStorage.getItem('mcoc.teamTarget'); } catch (e) {} const ok = [...$('#tbTarget').options].map(o => o.value); if (tt === null) tt = ok.find(v => v.startsWith($('#awMap').value + '|') && pathThreats(v).length) || ''; if (ok.includes(tt)) $('#tbTarget').value = tt; }
 [0, 1, 2].forEach(i => $('#tb' + i).value = TEAM[i]); renderTb();
-renderCmp(); route();
+renderCmp(); renderTl(); renderRl(); renderCw(); route();
 const first = document.querySelector('.node.dot'); if (first) first.click();
 }
 </script>

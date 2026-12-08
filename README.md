@@ -8,6 +8,7 @@ A fan-made helper for Marvel Contest of Champions. It is not affiliated with Kab
 - **Counter finder**: pick a defender, tick what the fight throws at you (debuffs, Evade, Unstoppable, Miss…), and get attackers ranked by immunities, ability counters, class advantage and attack tier.
 - **Alliance War**: Season 71 node map for Easy/Normal, Intermediate, Heroic and Challenger, with node buff descriptions, Saga defender pools, the best attackers for a node + defender, and a "Plan this path" button that ranks attackers for every node on a path.
 - **All champions**: a sortable table of all 340 playable champions (class, release date, attack and defense tier, immunities), plus a "my roster" star.
+- **Tier list**, **Releases** and **Class wheel**: tiers by class, a release timeline by month, and a class advantage wheel with top attackers of the winning class.
 - **Compare**: two champions side by side (class matchup, tiers, immunities, ability counters), with differences highlighted.
 - **Team builder**: check three attackers against a war path or chosen threats, see the gaps, and get picks to fill them.
 - **My roster**: the champions you own with rarity, rank and signature level. Saved in the browser (localStorage `mcoc.roster`), with a copy/paste backup. Other tabs can filter to it, and it ranks your best war defenders.
