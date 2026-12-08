@@ -120,6 +120,8 @@ table.bg td.st .tag{white-space:normal}
 .step button:disabled{opacity:.35;cursor:default}
 .step span{min-width:3em;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
 @media(max-width:900px){.mtrees{grid-template-columns:minmax(0,1fr)}}
+.dro{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:8px}
+.dro select,.dro input{min-height:36px;font:inherit;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);padding:0 6px}
 table.cmp td.ok{color:var(--acc);font-weight:700}
 table.cmp td.part{font-weight:600}
 table.cmp tr.gap th{color:var(--acc)}
@@ -602,21 +604,40 @@ function renderCh() {
 document.querySelector('#v-champions thead').addEventListener('click', e => { const th = e.target.closest('[data-s]'); if (!th) return; chSort = [th.dataset.s, chSort[0] === th.dataset.s ? -chSort[1] : 1]; renderCh(); });
 
 /* detail dialog, roster stars */
+const CSORT = C.filter(c => true).sort((a, b) => a.name.localeCompare(b.name));
 function openChamp(name) {
   const c = findC(name); if (!c) return;
-  const ab = Object.entries(c.abil);
-  const beats = C.filter(x => x !== c && !x.upcoming && x.threats && x.threats.some(t => MECH[t] ? MECH[t].some(g => c.abil[g]) : c.imm[t] === true)).map(x => x.name);
+  const X = D.extra || {}, ab = Object.entries(c.abil);
+  const beats = C.filter(x => x !== c && !x.upcoming && x.threats && x.threats.some(t => MECH[t] ? MECH[t].some(g => c.abil[g]) : c.imm[t] === true));
+  const syn = (X.synergies || []).filter(s => s.champ === c.name || s.partners.includes(c.name));
+  const th = (c.threats || []).filter(t => THREATS.includes(t));
+  const ctr = rankCounters(c, th, {limit: 5});
+  const i = CSORT.indexOf(c), prev = CSORT[(i - 1 + CSORT.length) % CSORT.length], next = CSORT[(i + 1) % CSORT.length];
+  const e = own(c.name) ? R[c.name] : null;
+  const opt = (vals, cur) => vals.map(v => `<option ${String(cur) === String(v) ? 'selected' : ''}>${v}</option>`).join('');
   $('#dlgBody').innerHTML = `<button class="x" type="button" aria-label="Close" id="dlgX">✕</button><h2>${esc(c.name)}</h2>
-  <p>${cls(c)} · ${c.upcoming ? 'Coming soon' : 'Released ' + fmtDate(c.released)} · ${star(c)} roster</p>
+  <p>${cls(c)} · ${c.upcoming ? 'Coming soon' : 'Released ' + fmtDate(c.released)}</p>
+  ${X.summaries && X.summaries[c.name] ? `<p>${esc(X.summaries[c.name])}</p>` : ''}
+  <div class="dro">${e ? `<b>In my roster</b> <select id="dlR" aria-label="Rarity">${opt([4,5,6,7], e.r)}</select>★ <label>R <select id="dlK" aria-label="Rank">${opt([1,2,3,4,5,6], e.k)}</select></label> <label>Sig <input type="number" id="dlS" min="0" max="200" value="${+e.sig || 0}" style="width:5em"></label> <button type="button" class="btn g sm" id="dlRm">Remove</button>` : `<span class="note">Not in your roster.</span> <button type="button" class="btn g sm" id="dlAdd">Add as 6★ R1</button>`}</div>
   <h4>Tiers (Dec 2026)</h4><p>Attack ${c.atk || 'not ranked'} · Defense ${c.def || 'not ranked'}</p>
   <h4>Immunities</h4>${Object.keys(c.imm).length ? `<div class="tags">${immTags(c, new Set())}</div>${Object.entries(c.imm).filter(([, v]) => v !== true).map(([k, v]) => `<p class="note">${esc(k)} only with ${esc(v)} on the team.</p>`).join('')}` : '<p class="note">None listed in the source.</p>'}
   <h4>Ability counters</h4>${ab.length ? `<div class="tags">${ab.map(([k, v]) => `<span class="tag" title="${v === true ? '' : esc(v)}">${esc(ABIL[k])}${v === true ? '' : ': ' + esc(v)}</span>`).join('')}</div>` : '<p class="note">None listed in the source.</p>'}
-  ${c.threats ? `<h4>Starter threat profile as a defender</h4><p>${esc(c.threats.filter(t => THREATS.includes(t)).join(', '))}</p>` : ''}
-  ${beats.length ? `<h4>Handles these profiled defenders</h4><p class="note">${beats.map(esc).join(', ')}</p>` : ''}
-  <p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="#counters" id="dlgCt">Find counters to ${esc(c.name)}</a></p>`;
+  ${syn.length ? `<h4>Synergies</h4>${syn.map(s => `<p class="note"><b>${[s.champ, ...s.partners].filter(n => n !== c.name).map(esc).join(', ')}</b>: ${esc(s.effect)}</p>`).join('')}` : ''}
+  ${th.length ? `<h4>As a defender</h4><p>Starter threat profile: ${esc(th.join(', '))}</p>` : ''}
+  <h4>Top counters${th.length ? '' : ' (class and attack tier only)'}</h4><div class="chips">${ctr.map(x => chip(x.a)).join('') || '<span class="note">No match.</span>'}</div>
+  ${beats.length ? `<h4>Handles these profiled defenders</h4><div class="chips">${beats.map(chip).join('')}</div>` : ''}
+  <p style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="#counters" id="dlgCt">Full counter list</a><a class="btn g" href="#compare" id="dlgCmp">Compare</a><span style="flex:1"></span><button type="button" class="btn g" data-open="${esc(prev.name)}" aria-label="Previous: ${esc(prev.name)}">← Prev</button><button type="button" class="btn g" data-open="${esc(next.name)}" aria-label="Next: ${esc(next.name)}">Next →</button></p>`;
   $('#dlgX').addEventListener('click', () => $('#dlg').close());
   $('#dlgCt').addEventListener('click', () => { $('#dlg').close(); setDefender(c.name); });
-  $('#dlg').showModal();
+  $('#dlgCmp').addEventListener('click', () => { $('#dlg').close(); $('#cmpA').value = c.name; renderCmp(); });
+  const sync = () => { saveRoster(); renderRo(); document.querySelectorAll(`[data-star="${CSS.escape(c.name)}"]`).forEach(x => x.setAttribute('aria-pressed', own(c.name))); };
+  if (e) {
+    ['#dlR', '#dlK'].forEach((s, j) => $(s).addEventListener('change', () => { R[c.name][j ? 'k' : 'r'] = $(s).value; sync(); }));
+    $('#dlS').addEventListener('change', () => { R[c.name].sig = Math.max(0, Math.min(200, Math.round(+$('#dlS').value || 0))); sync(); });
+    $('#dlRm').addEventListener('click', () => { delete R[c.name]; sync(); openChamp(c.name); });
+  } else $('#dlAdd').addEventListener('click', () => { R[c.name] = {r: '6', k: '1', sig: 0}; sync(); openChamp(c.name); });
+  if (!$('#dlg').open) $('#dlg').showModal();
+  $('#dlgBody').scrollTop = 0;
 }
 document.addEventListener('click', e => {
   const s = e.target.closest('[data-star]');

@@ -179,3 +179,20 @@ if ms_path.exists():
     extra["masteryPoints"] = 63
     (ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8")
     print("masteries:", len(ms), "presets:", len(presets))
+
+# Optional: ability summaries (MCOC-20) and synergies (MCOC-14) -> data/extra.json
+sm_path = ROOT / "data" / "raw" / "summaries.txt"
+if sm_path.exists():
+    extra["summaries"] = {}
+    for line in sm_path.read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#") and "|" in line:
+            n, txt = line.split("|", 1)
+            extra["summaries"][n.strip()] = txt.strip()
+sy_path = ROOT / "data" / "raw" / "synergies.txt"
+if sy_path.exists():
+    extra["synergies"] = []
+    for line in sy_path.read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#") and line.count("|") >= 2:
+            n, partners, eff = [x.strip() for x in line.split("|", 2)]
+            extra["synergies"].append({"champ": n, "partners": [p.strip() for p in partners.split(",") if p.strip()], "effect": eff})
+(ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8")
