@@ -12,6 +12,13 @@
   "def": "C",
   "threats": [
    "Poison"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
   ]
  },
  {
@@ -22,7 +29,15 @@
   "imm": {},
   "abil": {},
   "atk": "B",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Absorbing Man",
@@ -41,7 +56,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Adam Warlock",
@@ -51,7 +73,15 @@
   "imm": {},
   "abil": {},
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Agatha Harkness",
@@ -63,7 +93,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Agent Venom",
@@ -75,7 +112,14 @@
    "purify": true
   },
   "atk": "D",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Air-Walker",
@@ -85,7 +129,15 @@
   "imm": {},
   "abil": {},
   "atk": "E",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "America Chavez",
@@ -95,7 +147,15 @@
   "imm": {},
   "abil": {},
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Angela",
@@ -108,7 +168,14 @@
    "purify": "Needs high sig"
   },
   "atk": "A",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Annihilus",
@@ -120,7 +187,14 @@
    "trueAccuracy": true
   },
   "atk": "C",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Ant-Man",
@@ -136,7 +210,12 @@
    "missCounter": "While personal Unsteady is active"
   },
   "atk": "C",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Ant-Man (Future)",
@@ -155,7 +234,15 @@
   "profile": {
    "note": "Watch the Power Detonation timer and the Glancing that can punish combo enders.",
    "source": "https://www.mcocvault.com/champions/antman_future"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Anti-Venom",
@@ -168,7 +255,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Apocalypse",
@@ -182,7 +276,14 @@
   },
   "abil": {},
   "atk": "B",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Arcade",
@@ -196,7 +297,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Archangel",
@@ -210,7 +318,12 @@
    "aar": true
   },
   "atk": "S+",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Arnim Zola",
@@ -230,7 +343,14 @@
   "profile": {
    "note": "At high ESP charges, Zola can inflict Sleep before a basic hit lands. His defender Cowardice makes specials much weaker.",
    "source": "https://www.mcocvault.com/champions/arnimzola"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Attuma",
@@ -242,7 +362,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Baron Zemo",
@@ -254,7 +381,14 @@
    "purify": "Cleanse"
   },
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Bastion",
@@ -267,7 +401,14 @@
    "ignoreEvade": "First hit of SP1 and while its Pursuit is active"
   },
   "atk": "S+",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/bastion"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Beast",
@@ -277,7 +418,15 @@
   "imm": {},
   "abil": {},
   "atk": "D",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Beta Ray Bill",
@@ -290,7 +439,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Bishop",
@@ -308,7 +464,15 @@
   "profile": {
    "note": "Avoid feeding Bishop excess energy hits or Prowess. Keep his Incinerate output in mind before baiting specials.",
    "source": "https://www.mcocvault.com/champions/bishop"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Black Bolt",
@@ -320,7 +484,14 @@
   },
   "abil": {},
   "atk": "E",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Black Cat",
@@ -335,6 +506,13 @@
   "def": "C",
   "threats": [
    "Miss"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
   ]
  },
  {
@@ -350,6 +528,13 @@
   "def": "D",
   "threats": [
    "Bleed"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
   ]
  },
  {
@@ -365,6 +550,13 @@
   "def": "B",
   "threats": [
    "Bleed"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
   ]
  },
  {
@@ -378,7 +570,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Black Widow",
@@ -390,7 +589,14 @@
    "aar": "With maxed sig"
   },
   "atk": "D",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Black Widow (Claire Voyant)",
@@ -407,7 +613,12 @@
    "staggerNullify": true
   },
   "atk": "B",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Black Widow (Deadly Origin)",
@@ -417,7 +628,15 @@
   "imm": {},
   "abil": {},
   "atk": "B",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Blade",
@@ -430,6 +649,14 @@
   "def": "D",
   "threats": [
    "Bleed"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
   ]
  },
  {
@@ -442,7 +669,14 @@
    "staggerNullify": "Degeneration removes one True Buff while Danger Sense is active"
   },
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/blade_stellar"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Blue Marvel",
@@ -457,7 +691,12 @@
    "missCounter": "Heavies or during Stable Release"
   },
   "atk": "C",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Bullseye",
@@ -478,7 +717,14 @@
   "profile": {
    "note": "Instant Bleeds punish evaded attacks and Dexterity against specials. Bleed immunity and an Evade answer address different parts of the fight.",
    "source": "https://www.mcocvault.com/champions/bullseye"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Cable",
@@ -490,7 +736,14 @@
    "trueStrike": true
   },
   "atk": "C",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Captain America",
@@ -500,7 +753,15 @@
   "imm": {},
   "abil": {},
   "atk": "E",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Captain America (Infinity War)",
@@ -513,7 +774,14 @@
    "purify": "High sig + Skill synergy"
   },
   "atk": "A",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Captain America (Sam Wilson)",
@@ -525,7 +793,14 @@
    "missCounter": "While Locked-On"
   },
   "atk": "B",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Captain America (WWII)",
@@ -535,7 +810,15 @@
   "imm": {},
   "abil": {},
   "atk": "E",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Captain Britain",
@@ -554,7 +837,14 @@
   "profile": {
    "note": "Special power drain can remove Safeguard. Avoid feeding her Neuroshock through Purify, Cleanse, Bleed or Shock.",
    "source": "https://www.mcocvault.com/champions/captainbritain"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Captain Marvel",
@@ -566,7 +856,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Captain Marvel (Classic)",
@@ -578,7 +875,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Carina",
@@ -588,7 +892,15 @@
   "imm": {},
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/carina_white"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Carnage",
@@ -598,7 +910,15 @@
   "imm": {},
   "abil": {},
   "atk": "C",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Cassandra Nova",
@@ -610,7 +930,14 @@
    "aar": "Only the opponent’s Disorient effects"
   },
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/cassandranova"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Cassie Lang",
@@ -627,7 +954,12 @@
    "trueAccuracy": true
   },
   "atk": "B",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Chee'ilth",
@@ -640,7 +972,14 @@
    "purify": "Cleanse"
   },
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Civil Warrior",
@@ -653,7 +992,14 @@
   },
   "abil": {},
   "atk": "D",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Colossus",
@@ -670,7 +1016,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Colossus (Age of Apocalypse)",
@@ -686,7 +1039,14 @@
   },
   "abil": {},
   "atk": "B",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Corvus Glaive",
@@ -701,6 +1061,13 @@
   "def": "C",
   "threats": [
    "Bleed"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
   ]
  },
  {
@@ -714,7 +1081,14 @@
   },
   "abil": {},
   "atk": "S+",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Count Nefaria",
@@ -727,7 +1101,14 @@
   },
   "abil": {},
   "atk": "S+",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Crossbones",
@@ -743,7 +1124,12 @@
    "purify": "Needs high sig"
   },
   "atk": "S+",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Cull Obsidian",
@@ -755,7 +1141,14 @@
    "trueAccuracy": true
   },
   "atk": "S",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Cyclops (Blue Team)",
@@ -767,7 +1160,14 @@
    "trueFocus": true
   },
   "atk": "S",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Cyclops (New Xavier School)",
@@ -777,7 +1177,15 @@
   "imm": {},
   "abil": {},
   "atk": "E",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Dani Moonstar",
@@ -787,7 +1195,15 @@
   "imm": {},
   "abil": {},
   "atk": "A",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Daredevil (Classic)",
@@ -799,7 +1215,14 @@
    "missCounter": true
   },
   "atk": "E",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Daredevil (Hell's Kitchen)",
@@ -813,7 +1236,12 @@
    "missCounter": true
   },
   "atk": "C",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Dark Phoenix",
@@ -827,7 +1255,14 @@
   },
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Darkhawk",
@@ -840,7 +1275,14 @@
   },
   "abil": {},
   "atk": "D",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Dazzler",
@@ -854,7 +1296,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Deadpool",
@@ -864,7 +1313,15 @@
   "imm": {},
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Deadpool (X-Force)",
@@ -874,7 +1331,15 @@
   "imm": {},
   "abil": {},
   "atk": "S+",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Diablo",
@@ -889,7 +1354,12 @@
    "staggerNullify": true
   },
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Doctor Bong",
@@ -902,7 +1372,14 @@
   },
   "abil": {},
   "atk": "S+",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Doctor Doom",
@@ -918,7 +1395,12 @@
    "staggerNullify": true
   },
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Doctor Doom (Doomsday)",
@@ -928,7 +1410,16 @@
   "imm": {},
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "release date",
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Doctor Doom (Stellar-Forged)",
@@ -938,7 +1429,16 @@
   "imm": {},
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "release date",
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Doctor Octopus",
@@ -948,7 +1448,15 @@
   "imm": {},
   "abil": {},
   "atk": "C",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Doctor Strange",
@@ -962,7 +1470,12 @@
    "staggerNullify": true
   },
   "atk": "S+",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Doctor Voodoo",
@@ -974,7 +1487,14 @@
    "staggerNullify": true
   },
   "atk": "B",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Domino",
@@ -989,6 +1509,13 @@
   "def": "S",
   "threats": [
    "Miss"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
   ]
  },
  {
@@ -1005,7 +1532,12 @@
    "staggerNullify": true
   },
   "atk": "E",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Dracula",
@@ -1017,7 +1549,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Dragon Man",
@@ -1031,7 +1570,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Drax",
@@ -1041,7 +1587,15 @@
   "imm": {},
   "abil": {},
   "atk": "E",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Dust",
@@ -1055,7 +1609,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Ebony Maw",
@@ -1075,7 +1636,14 @@
   "profile": {
    "note": "His Falter and guaranteed-critical protection can cause Miss. Keep an eye on his Focus while baiting specials.",
    "source": "https://www.mcocvault.com/champions/ebonymaw"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Electro",
@@ -1090,6 +1658,13 @@
   "def": "B",
   "threats": [
    "Shock"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
   ]
  },
  {
@@ -1105,6 +1680,13 @@
   "def": "D",
   "threats": [
    "Bleed"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
   ]
  },
  {
@@ -1118,7 +1700,14 @@
    "trueAccuracy": true
   },
   "atk": "B",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Emma Frost",
@@ -1138,7 +1727,12 @@
    "ignoreEvade": "In Telepath (diamond) form"
   },
   "atk": "B",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Enchantress",
@@ -1158,7 +1752,14 @@
   "profile": {
    "note": "Handle her spell removal conditions as she casts each spell. A single immunity does not bypass the spell system.",
    "source": "https://www.mcocvault.com/champions/enchantress"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Falcon",
@@ -1170,7 +1771,14 @@
    "aar": true
   },
   "atk": "S",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Falcon (Joaquín Torres)",
@@ -1182,7 +1790,14 @@
    "slow": "Applied when the opponent launches a special attack"
   },
   "atk": "C",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/falcon_joaquintorres"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Franken-Castle",
@@ -1196,7 +1811,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Galan",
@@ -1213,7 +1835,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Gambit",
@@ -1223,7 +1852,15 @@
   "imm": {},
   "abil": {},
   "atk": "C",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Gamora",
@@ -1236,7 +1873,14 @@
    "trueStrike": true
   },
   "atk": "A",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Gentle",
@@ -1249,7 +1893,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Ghost",
@@ -1265,6 +1916,13 @@
   "def": "D",
   "threats": [
    "Miss"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
   ]
  },
  {
@@ -1280,7 +1938,12 @@
    "staggerNullify": true
   },
   "atk": "A",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Ghost Rider (Robbie Reyes)",
@@ -1293,7 +1956,14 @@
   },
   "abil": {},
   "atk": "B",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Gladiator",
@@ -1306,7 +1976,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Goldpool",
@@ -1316,7 +1993,15 @@
   "imm": {},
   "abil": {},
   "atk": "E",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Gorr",
@@ -1328,7 +2013,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Green Goblin",
@@ -1338,7 +2030,15 @@
   "imm": {},
   "abil": {},
   "atk": "E",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Green Goblin (Stellar-Forged)",
@@ -1350,7 +2050,14 @@
    "ignoreUnstoppable": "While the heavy attack's Halt is active"
   },
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/green_goblin_stellar"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Groot",
@@ -1362,7 +2069,14 @@
   },
   "abil": {},
   "atk": "E",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Guardian",
@@ -1372,7 +2086,15 @@
   "imm": {},
   "abil": {},
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Guillotine",
@@ -1385,6 +2107,14 @@
   "def": "D",
   "threats": [
    "Bleed"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
   ]
  },
  {
@@ -1395,7 +2125,15 @@
   "imm": {},
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Guillotine 2099",
@@ -1408,7 +2146,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Gwenom",
@@ -1421,7 +2166,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Gwenpool",
@@ -1431,7 +2183,15 @@
   "imm": {},
   "abil": {},
   "atk": "B",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Havok",
@@ -1443,7 +2203,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Hawkeye",
@@ -1460,7 +2227,12 @@
   "def": "D",
   "threats": [
    "Bleed"
-  ]
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Heimdall",
@@ -1481,7 +2253,14 @@
   "profile": {
    "note": "Auto-Block is a well-timed block while True Strike is active. More buffs or personal passives increase his defender Auto-Block chance.",
    "source": "https://www.mcocvault.com/champions/heimdall"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Hela",
@@ -1491,7 +2270,15 @@
   "imm": {},
   "abil": {},
   "atk": "B",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Hercules",
@@ -1503,7 +2290,14 @@
   },
   "abil": {},
   "atk": "S+",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "High Evolutionary",
@@ -1527,7 +2321,12 @@
   "profile": {
    "note": "Alternate basic attack types to avoid triggering Auto-Block. While inside his field, a non-damaging debuff can trigger reversed controls.",
    "source": "https://www.mcocvault.com/champions/highevolutionary"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Hit-Monkey",
@@ -1540,6 +2339,14 @@
   "def": "B",
   "threats": [
    "Evade"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
   ]
  },
  {
@@ -1552,7 +2359,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Howard the Duck",
@@ -1564,7 +2378,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Hulk",
@@ -1581,7 +2402,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Hulk (Immortal)",
@@ -1594,7 +2422,14 @@
   },
   "abil": {},
   "atk": "B",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Hulk (Ragnarok)",
@@ -1607,7 +2442,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Hulkbuster",
@@ -1617,7 +2459,15 @@
   "imm": {},
   "abil": {},
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Hulkling",
@@ -1641,7 +2491,14 @@
   "profile": {
    "note": "Plan for Indestructible and Unblockable buffs. He is immune to several common forms of power control.",
    "source": "https://www.mcocvault.com/champions/hulkling"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Human Torch",
@@ -1660,7 +2517,12 @@
   "def": "B",
   "threats": [
    "Incinerate"
-  ]
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Human Torch (Victorious)",
@@ -1678,7 +2540,14 @@
   },
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/humantorch_victorious"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Hyperion",
@@ -1699,7 +2568,14 @@
   "profile": {
    "note": "Respond to his Power Gain buffs before he reaches Special 3.",
    "source": "https://www.mcocvault.com/champions/hyperion"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Iceman",
@@ -1722,7 +2598,12 @@
   "threats": [
    "Coldsnap",
    "Frostbite"
-  ]
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Ikaris",
@@ -1735,7 +2616,14 @@
   },
   "abil": {},
   "atk": "D",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Imperiosa",
@@ -1750,7 +2638,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Invisible Woman",
@@ -1767,7 +2662,15 @@
   "profile": {
    "note": "Her invisibility causes attacks to Miss and can restore her Force Field when awakened.",
    "source": "https://www.mcocvault.com/champions/invisiblewoman"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Invisible Woman (Victorious)",
@@ -1777,7 +2680,15 @@
   "imm": {},
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/invisiblewoman_victorious"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Iron Fist",
@@ -1787,7 +2698,15 @@
   "imm": {},
   "abil": {},
   "atk": "E",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Iron Fist (Immortal)",
@@ -1797,7 +2716,15 @@
   "imm": {},
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Iron Man",
@@ -1807,7 +2734,15 @@
   "imm": {},
   "abil": {},
   "atk": "A",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Iron Man (Infamous)",
@@ -1820,7 +2755,14 @@
   },
   "abil": {},
   "atk": "B",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Iron Man (Infinity War)",
@@ -1833,7 +2775,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Iron Patriot",
@@ -1843,7 +2792,15 @@
   "imm": {},
   "abil": {},
   "atk": "E",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Ironheart",
@@ -1859,7 +2816,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Isophyne",
@@ -1873,7 +2837,14 @@
   },
   "abil": {},
   "atk": "B",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Jabari Panther",
@@ -1887,7 +2858,14 @@
    "slow": true
   },
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Jack O'Lantern",
@@ -1900,7 +2878,14 @@
   },
   "abil": {},
   "atk": "S+",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Jean Grey",
@@ -1921,7 +2906,14 @@
   "profile": {
    "note": "The Force Field can inflict Delirium when depleted. Purifying debuffs can help her rebuild pressure.",
    "source": "https://www.mcocvault.com/champions/jeangrey_current"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Jessica Jones",
@@ -1931,7 +2923,15 @@
   "imm": {},
   "abil": {},
   "atk": "D",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Joe Fixit",
@@ -1944,7 +2944,14 @@
   },
   "abil": {},
   "atk": "B",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Jubilee",
@@ -1956,7 +2963,14 @@
    "slow": true
   },
   "atk": "D",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Juggernaut",
@@ -1971,6 +2985,13 @@
   "def": "D",
   "threats": [
    "Unstoppable"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
   ]
  },
  {
@@ -1981,7 +3002,15 @@
   "imm": {},
   "abil": {},
   "atk": "E",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Karnak",
@@ -1993,7 +3022,14 @@
    "trueStrike": true
   },
   "atk": "C",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Karolina Dean",
@@ -2008,7 +3044,14 @@
   },
   "abil": {},
   "atk": "S+",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Kate Bishop",
@@ -2020,7 +3063,14 @@
    "missCounter": "With heavy-attack Tracking debuff"
   },
   "atk": "S+",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Killmonger",
@@ -2033,7 +3083,14 @@
    "trueStrike": true
   },
   "atk": "C",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Kindred",
@@ -2057,7 +3114,14 @@
   "profile": {
    "note": "Infestation feeds a close-range Degeneration aura. Punish recovery after a special to pause charge gain, and watch for the awakened low-health Root.",
    "source": "https://www.mcocvault.com/champions/kindred"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "King Groot",
@@ -2073,7 +3137,12 @@
    "purify": true
   },
   "atk": "D",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "King Groot (Deathless)",
@@ -2087,7 +3156,14 @@
   },
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Kingpin",
@@ -2101,7 +3177,12 @@
    "purify": "Synergy with The Hood"
   },
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Kitty Pryde",
@@ -2123,7 +3204,14 @@
   "profile": {
    "note": "Kitty can Phase on a forward dash once she has enough Prowess. Wait out Phase or bring a Miss counter.",
    "source": "https://www.mcocvault.com/champions/kittypryde"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Knull",
@@ -2145,7 +3233,14 @@
   "profile": {
    "note": "Track Corruption and the awakening-dependent Unstoppable window.",
    "source": "https://www.mcocvault.com/champions/knull"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Korg",
@@ -2169,7 +3264,12 @@
   "profile": {
    "note": "Energy hits avoid his awakened Rock Shield retaliation. Manage Crowd Excitement to limit his Unstoppable and Unblockable window.",
    "source": "https://www.mcocvault.com/champions/korg"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Kraven",
@@ -2183,7 +3283,12 @@
    "trueAccuracy": true
   },
   "atk": "D",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Kushala",
@@ -2196,7 +3301,14 @@
   },
   "abil": {},
   "atk": "S+",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Lady Deathstrike",
@@ -2211,7 +3323,14 @@
   },
   "abil": {},
   "atk": "B",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Lizard",
@@ -2227,7 +3346,12 @@
    "missCounter": "After inflicting Tracking"
   },
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Loki",
@@ -2237,7 +3361,15 @@
   "imm": {},
   "abil": {},
   "atk": "D",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Longshot",
@@ -2252,7 +3384,12 @@
    "trueAccuracy": true
   },
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Luke Cage",
@@ -2264,7 +3401,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Lumatrix",
@@ -2277,7 +3421,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "M'Baku",
@@ -2291,7 +3442,12 @@
    "purify": "Cleanse"
   },
   "atk": "B",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "M.O.D.O.K.",
@@ -2301,7 +3457,15 @@
   "imm": {},
   "abil": {},
   "atk": "D",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Madelyne Pryor",
@@ -2314,7 +3478,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Maestro",
@@ -2335,7 +3506,14 @@
   "profile": {
    "note": "Watch for Glancing and Root during Superior Rage. Atrophy can prevent the Root from his special.",
    "source": "https://www.mcocvault.com/champions/maestro_trophy"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Magik",
@@ -2349,7 +3527,12 @@
    "staggerNullify": true
   },
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Magneto",
@@ -2359,7 +3542,15 @@
   "imm": {},
   "abil": {},
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Magneto (House of X)",
@@ -2371,7 +3562,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Man-Thing",
@@ -2387,7 +3585,12 @@
    "staggerNullify": true
   },
   "atk": "D",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Mangog",
@@ -2401,7 +3604,14 @@
   },
   "abil": {},
   "atk": "D",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Mantis",
@@ -2413,7 +3623,14 @@
    "purify": "Cleanse"
   },
   "atk": "B",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Masacre",
@@ -2423,7 +3640,15 @@
   "imm": {},
   "abil": {},
   "atk": "A",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Medusa",
@@ -2437,7 +3662,12 @@
    "aar": true
   },
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Mephisto",
@@ -2454,7 +3684,12 @@
    "staggerNullify": true
   },
   "atk": "D",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Mister Fantastic",
@@ -2464,7 +3699,15 @@
   "imm": {},
   "abil": {},
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Mister Fantastic (Victorious)",
@@ -2477,7 +3720,14 @@
    "missCounter": "Intercept to inflict Tracking with the full Victorious Four synergy"
   },
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/mrfantastic_victorious"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Mister Negative",
@@ -2491,7 +3741,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Mister Sinister",
@@ -2506,7 +3763,12 @@
    "trueStrike": "Synergy with Cyclops or Phoenix"
   },
   "atk": "S+",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Misty Knight",
@@ -2518,7 +3780,14 @@
    "purify": true
   },
   "atk": "D",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Mojo",
@@ -2537,7 +3806,14 @@
   "profile": {
    "note": "His Anti-Life Field punishes the expiration or removal of your buffs with Degeneration. Favor attackers who can fight with few buffs.",
    "source": "https://www.mcocvault.com/champions/mojo"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Mole Man",
@@ -2552,7 +3828,12 @@
    "trueAccuracy": true
   },
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Moon Knight",
@@ -2565,6 +3846,14 @@
   "def": "D",
   "threats": [
    "Bleed"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
   ]
  },
  {
@@ -2580,7 +3869,12 @@
    "purify": true
   },
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Morbius",
@@ -2590,7 +3884,15 @@
   "imm": {},
   "abil": {},
   "atk": "B",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Mordo",
@@ -2604,7 +3906,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Morningstar",
@@ -2621,7 +3930,12 @@
   "def": "C",
   "threats": [
    "Bleed"
-  ]
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Mr. Knight",
@@ -2634,7 +3948,14 @@
    "trueAccuracy": true
   },
   "atk": "A",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Ms. Marvel",
@@ -2646,7 +3967,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Ms. Marvel (Kamala Khan)",
@@ -2658,7 +3986,14 @@
   },
   "abil": {},
   "atk": "E",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Mysterio",
@@ -2683,7 +4018,12 @@
   "profile": {
    "note": "Do not attack recklessly into the Reflection Gas window after Special 1. Special 2 introduces Miss.",
    "source": "https://www.mcocvault.com/champions/mysterio"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Namor",
@@ -2693,7 +4033,15 @@
   "imm": {},
   "abil": {},
   "atk": "A",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Nebula",
@@ -2707,7 +4055,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Negasonic Teenage Warhead",
@@ -2717,7 +4072,15 @@
   "imm": {},
   "abil": {},
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Nick Fury",
@@ -2741,7 +4104,12 @@
   "profile": {
    "note": "Plan for the second life when awakened. At higher Tactical Charges, some of Fury's attacks can become Unblockable.",
    "source": "https://www.mcocvault.com/champions/nickfury"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Nico Minoru",
@@ -2762,7 +4130,14 @@
   "profile": {
    "note": "Her defender spell blocks your buffs. Special 1 can leave her Invisible, and her Poison can become Acid Burn against Cosmic opponents.",
    "source": "https://www.mcocvault.com/champions/nicominoru"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Night Thrasher",
@@ -2777,7 +4152,12 @@
    "trueAccuracy": true
   },
   "atk": "C",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Nightcrawler",
@@ -2790,6 +4170,14 @@
   "def": "A",
   "threats": [
    "Evade"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
   ]
  },
  {
@@ -2804,7 +4192,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Northstar",
@@ -2814,7 +4209,15 @@
   "imm": {},
   "abil": {},
   "atk": "C",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Nova",
@@ -2826,7 +4229,14 @@
    "trueStrike": true
   },
   "atk": "C",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Odin",
@@ -2838,7 +4248,14 @@
    "trueStrike": true
   },
   "atk": "A",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Okoye",
@@ -2851,7 +4268,14 @@
    "ignoreEvade": "While the Ensnare from dodging is active"
   },
   "atk": "S+",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/okoye"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Old Man Logan",
@@ -2866,6 +4290,13 @@
   "def": "D",
   "threats": [
    "Bleed"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
   ]
  },
  {
@@ -2878,7 +4309,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Omega Sentinel",
@@ -2892,7 +4330,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Onslaught",
@@ -2911,7 +4356,15 @@
   "profile": {
    "note": "Prepare for Delirium on Special 2. Purify or immunity can bring some of his debuffs back as passives.",
    "source": "https://www.mcocvault.com/champions/onslaught"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Patriot",
@@ -2921,7 +4374,15 @@
   "imm": {},
   "abil": {},
   "atk": "B",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Peni Parker",
@@ -2947,7 +4408,12 @@
   "profile": {
    "note": "Reduce the Sync-Shield by hitting her block before trying to push through Spider-Protocol.",
    "source": "https://www.mcocvault.com/champions/peniparker"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Phoenix",
@@ -2967,6 +4433,13 @@
   "def": "D",
   "threats": [
    "Incinerate"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
   ]
  },
  {
@@ -2992,7 +4465,12 @@
   "profile": {
    "note": "Pure Light makes her specials harder to handle. After Special 2 in Pure Light, let Untouchable expire or use a Miss counter.",
    "source": "https://www.mcocvault.com/champions/photon"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Phyla-Vell",
@@ -3005,7 +4483,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Pixie",
@@ -3018,7 +4503,14 @@
    "ignoreEvade": "Awakened, against Skill opponents while Neuroshock is active"
   },
   "atk": "B",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/pixie"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Platinumpool",
@@ -3028,7 +4520,15 @@
   "imm": {},
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Professor X",
@@ -3040,7 +4540,14 @@
   },
   "abil": {},
   "atk": "B",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Prowler",
@@ -3055,7 +4562,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Proxima Midnight",
@@ -3067,7 +4581,14 @@
    "trueAccuracy": true
   },
   "atk": "B",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Psycho-Man",
@@ -3077,7 +4598,15 @@
   "imm": {},
   "abil": {},
   "atk": "E",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Psylocke",
@@ -3087,7 +4616,15 @@
   "imm": {},
   "abil": {},
   "atk": "D",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Punisher",
@@ -3102,6 +4639,13 @@
   "def": "D",
   "threats": [
    "Bleed"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
   ]
  },
  {
@@ -3112,7 +4656,15 @@
   "imm": {},
   "abil": {},
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Purgatory",
@@ -3125,7 +4677,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Quake",
@@ -3137,7 +4696,14 @@
    "trueAccuracy": true
   },
   "atk": "S+",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Quicksilver",
@@ -3149,7 +4715,14 @@
    "missCounter": "At 300+ Momentum"
   },
   "atk": "B",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Red Goblin",
@@ -3162,7 +4735,14 @@
   },
   "abil": {},
   "atk": "D",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Red Guardian",
@@ -3176,7 +4756,12 @@
    "slow": true
   },
   "atk": "S",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Red Hulk",
@@ -3192,6 +4777,13 @@
   "def": "C",
   "threats": [
    "Incinerate"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
   ]
  },
  {
@@ -3217,7 +4809,14 @@
   "profile": {
    "note": "Special 1 gives Auto-Block, while Special 2 gives Unstoppable. Avoid hitting his block when his Armor Up effects are active.",
    "source": "https://www.mcocvault.com/champions/redskull"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Rhino",
@@ -3230,6 +4829,14 @@
   "def": "S",
   "threats": [
    "Unstoppable"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
   ]
  },
  {
@@ -3250,7 +4857,14 @@
   "profile": {
    "note": "Avoid letting Rintrah build mystical charges near the wall. Knocking him down reduces his charges.",
    "source": "https://www.mcocvault.com/champions/rintrah"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Rocket Raccoon",
@@ -3260,7 +4874,15 @@
   "imm": {},
   "abil": {},
   "atk": "B",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Rogue",
@@ -3270,7 +4892,15 @@
   "imm": {},
   "abil": {},
   "atk": "D",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Ronan",
@@ -3282,7 +4912,14 @@
   },
   "abil": {},
   "atk": "D",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Ronin",
@@ -3297,6 +4934,13 @@
   "def": "D",
   "threats": [
    "Bleed"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
   ]
  },
  {
@@ -3318,7 +4962,14 @@
   "profile": {
    "note": "Specials and rapid health loss can grant Auto-Block. Her counterattack triggers on basic hits, and Unblockable can trigger extra Disintegration.",
    "source": "https://www.mcocvault.com/champions/rubythursday"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Sabretooth",
@@ -3334,6 +4985,13 @@
   "def": "B",
   "threats": [
    "Bleed"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
   ]
  },
  {
@@ -3348,7 +5006,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Sasquatch",
@@ -3361,7 +5026,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Sauron",
@@ -3374,7 +5046,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Scarlet Witch",
@@ -3386,7 +5065,14 @@
    "staggerNullify": true
   },
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Scarlet Witch (Classic)",
@@ -3398,7 +5084,14 @@
    "staggerNullify": true
   },
   "atk": "B",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Scorpion",
@@ -3415,6 +5108,13 @@
   "def": "A",
   "threats": [
    "Poison"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
   ]
  },
  {
@@ -3425,7 +5125,15 @@
   "imm": {},
   "abil": {},
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Sentinel",
@@ -3451,7 +5159,14 @@
   "profile": {
    "note": "Avoid repeating the same attack into Sentinel to slow Analysis. His heavy can become briefly Unstoppable.",
    "source": "https://www.mcocvault.com/champions/sentinel"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Sentry",
@@ -3465,7 +5180,14 @@
   },
   "abil": {},
   "atk": "B",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Sersi",
@@ -3484,7 +5206,15 @@
   "profile": {
    "note": "Sersi's Glancing can weaken damage windows. Her buffs sustain much of her defensive pressure.",
    "source": "https://www.mcocvault.com/champions/sersi"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Shang-Chi",
@@ -3497,7 +5227,14 @@
    "slow": true
   },
   "atk": "S",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Shathra",
@@ -3507,7 +5244,15 @@
   "imm": {},
   "abil": {},
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Shatterstar",
@@ -3520,7 +5265,14 @@
    "ignoreEvade": "At 4+ personal Daunteds against non-Tech opponents"
   },
   "atk": "A",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/shatterstar"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "She-Hulk",
@@ -3534,7 +5286,12 @@
    "slow": true
   },
   "atk": "A",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "She-Hulk (Deathless)",
@@ -3549,7 +5306,12 @@
    "missCounter": "While personal Fear is active"
   },
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Shocker",
@@ -3562,7 +5324,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Shuri",
@@ -3583,7 +5352,14 @@
   "profile": {
    "note": "Her heavy charge can activate Untouchable. Plan for Shock and bait out that window before committing.",
    "source": "https://www.mcocvault.com/champions/shuri"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Silk",
@@ -3598,6 +5374,13 @@
   "def": "B",
   "threats": [
    "Evade"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
   ]
  },
  {
@@ -3610,7 +5393,14 @@
    "slow": true
   },
   "atk": "E",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Silver Sable",
@@ -3622,7 +5412,14 @@
    "missCounter": "Heavy attacks"
   },
   "atk": "C",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Silver Samurai",
@@ -3632,7 +5429,15 @@
   "imm": {},
   "abil": {},
   "atk": "A",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/silversamurai"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Silver Surfer",
@@ -3642,7 +5447,15 @@
   "imm": {},
   "abil": {},
   "atk": "B",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Solvarch",
@@ -3656,7 +5469,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Sorcerer Supreme",
@@ -3669,7 +5489,14 @@
    "staggerNullify": true
   },
   "atk": "B",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Spider-Gwen",
@@ -3684,6 +5511,13 @@
   "def": "B",
   "threats": [
    "Evade"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
   ]
  },
  {
@@ -3694,7 +5528,15 @@
   "imm": {},
   "abil": {},
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Spider-Man (Classic)",
@@ -3707,6 +5549,14 @@
   "def": "B",
   "threats": [
    "Evade"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
   ]
  },
  {
@@ -3720,6 +5570,14 @@
   "def": "B",
   "threats": [
    "Evade"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
   ]
  },
  {
@@ -3732,7 +5590,14 @@
    "staggerNullify": "SP1 final hit removes a Fury Buff, with a cooldown"
   },
   "atk": "S+",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/spiderman_pavitr"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Spider-Man (Stark Enhanced)",
@@ -3745,6 +5610,14 @@
   "def": "D",
   "threats": [
    "Evade"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
   ]
  },
  {
@@ -3758,7 +5631,14 @@
    "slow": true
   },
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Spider-Man (Supreme)",
@@ -3768,7 +5648,15 @@
   "imm": {},
   "abil": {},
   "atk": "C",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Spider-Man (Symbiote)",
@@ -3784,7 +5672,12 @@
    "trueStrike": "Synergy with Shocker"
   },
   "atk": "A",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Spider-Man 2099",
@@ -3796,7 +5689,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Spider-Man Noir",
@@ -3808,7 +5708,14 @@
    "aar": "Defensive Ability Accuracy while his Disorients are active"
   },
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/spiderman_noir"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Spider-Punk",
@@ -3822,7 +5729,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Spider-Slayer (J. Jonah Jameson)",
@@ -3837,7 +5751,12 @@
    "slow": true
   },
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Spider-Woman (Jessica Drew)",
@@ -3860,7 +5779,14 @@
   "profile": {
    "note": "Her Fumble can prevent Dexterity during specials. Shock immunity alone does not stop her Power Sting from applying.",
    "source": "https://www.mcocvault.com/champions/spiderwoman"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Spiral",
@@ -3873,7 +5799,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Spot",
@@ -3894,7 +5827,14 @@
   "profile": {
    "note": "Once he has five Spots, a basic hit triggers Untouchable. A Miss can immediately inflict Rupture.",
    "source": "https://www.mcocvault.com/champions/spot"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Squirrel Girl",
@@ -3906,7 +5846,14 @@
    "trueAccuracy": true
   },
   "atk": "C",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Star-Lord",
@@ -3916,7 +5863,15 @@
   "imm": {},
   "abil": {},
   "atk": "D",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Star-Lord (Kitty Pryde)",
@@ -3926,7 +5881,15 @@
   "imm": {},
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/starlord_kittypryde"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Star-Lord (Stellar-Forged)",
@@ -3936,7 +5899,15 @@
   "imm": {},
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/starlord_stellar"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Storm",
@@ -3950,7 +5921,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Storm (Pyramid X)",
@@ -3965,7 +5943,12 @@
    "slow": true
   },
   "atk": "B",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Stryfe",
@@ -3975,7 +5958,15 @@
   "imm": {},
   "abil": {},
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Sunspot",
@@ -3990,6 +5981,13 @@
   "def": "C",
   "threats": [
    "Incinerate"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
   ]
  },
  {
@@ -4003,7 +6001,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Superior Iron Man",
@@ -4013,7 +6018,15 @@
   "imm": {},
   "abil": {},
   "atk": "B",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Symbiote Supreme",
@@ -4025,7 +6038,14 @@
    "staggerNullify": true
   },
   "atk": "A",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Taskmaster",
@@ -4037,7 +6057,14 @@
    "ignoreEvade": true
   },
   "atk": "D",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Terrax",
@@ -4058,7 +6085,14 @@
   "profile": {
    "note": "Create space during Rock Field. His Metal-specific power control immunities limit some Tech matchups.",
    "source": "https://www.mcocvault.com/champions/terrax"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Thanos",
@@ -4068,7 +6102,15 @@
   "imm": {},
   "abil": {},
   "atk": "E",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Thanos (Deathless)",
@@ -4086,7 +6128,12 @@
    "missCounter": "With Panic debuff"
   },
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "The Champion",
@@ -4102,7 +6149,12 @@
    "trueAccuracy": true
   },
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "The Destroyer",
@@ -4119,7 +6171,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "The Hood",
@@ -4132,7 +6191,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "The Leader",
@@ -4144,7 +6210,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "The Maker",
@@ -4157,7 +6230,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "The Overseer",
@@ -4174,7 +6254,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "The Serpent",
@@ -4201,7 +6288,12 @@
   "profile": {
    "note": "True Focus can stop Dexterity against his specials. His defensive Dread ramp and survival effect need a separate plan.",
    "source": "https://www.mcocvault.com/champions/serpent"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Thing",
@@ -4226,7 +6318,14 @@
   "profile": {
    "note": "Manage the 15 Rock Stack threshold by baiting a special or feeding hits into block. His Nullify and Stagger immunity makes Slow or Halt more useful.",
    "source": "https://www.mcocvault.com/champions/thing"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Thing (Victorious)",
@@ -4241,7 +6340,14 @@
   },
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/thing_victorious"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Thor",
@@ -4251,7 +6357,15 @@
   "imm": {},
   "abil": {},
   "atk": "B",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Thor (Jane Foster)",
@@ -4261,7 +6375,15 @@
   "imm": {},
   "abil": {},
   "atk": "B",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Thor (Ragnarok)",
@@ -4274,7 +6396,14 @@
   },
   "abil": {},
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Tigra",
@@ -4286,7 +6415,14 @@
    "trueAccuracy": true
   },
   "atk": "S",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Titania",
@@ -4299,7 +6435,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Toad",
@@ -4313,7 +6456,12 @@
    "slow": true
   },
   "atk": "B",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Ultron",
@@ -4327,7 +6475,14 @@
   },
   "abil": {},
   "atk": "B",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Ultron (Classic)",
@@ -4340,7 +6495,14 @@
   },
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Unstoppable Colossus",
@@ -4355,6 +6517,13 @@
   "def": "C",
   "threats": [
    "Unstoppable"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
   ]
  },
  {
@@ -4365,7 +6534,15 @@
   "imm": {},
   "abil": {},
   "atk": "S",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Venom",
@@ -4378,7 +6555,14 @@
    "trueStrike": true
   },
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Venom the Duck",
@@ -4388,7 +6572,15 @@
   "imm": {},
   "abil": {},
   "atk": "B",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Venompool",
@@ -4403,7 +6595,12 @@
    "staggerNullify": true
   },
   "atk": "B",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Vision",
@@ -4416,7 +6613,14 @@
   },
   "abil": {},
   "atk": "D",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Vision (Aarkus)",
@@ -4428,7 +6632,14 @@
    "aar": true
   },
   "atk": "C",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Vision (Age of Ultron)",
@@ -4441,7 +6652,14 @@
   },
   "abil": {},
   "atk": "D",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Vision (Deathless)",
@@ -4457,7 +6675,14 @@
   },
   "abil": {},
   "atk": null,
-  "def": null
+  "def": null,
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Viv Vision",
@@ -4474,7 +6699,14 @@
   },
   "abil": {},
   "atk": "B",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Void",
@@ -4486,7 +6718,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Vox",
@@ -4502,7 +6741,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Vulture",
@@ -4517,7 +6763,14 @@
   },
   "abil": {},
   "atk": "D",
-  "def": "C"
+  "def": "C",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "War Machine",
@@ -4527,7 +6780,15 @@
   "imm": {},
   "abil": {},
   "atk": "C",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Warlock",
@@ -4542,7 +6803,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Wasp",
@@ -4552,7 +6820,15 @@
   "imm": {},
   "abil": {},
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Wave",
@@ -4564,7 +6840,14 @@
    "missCounter": "While Tracking is active at fight start or from Untouchable Wave"
   },
   "atk": "A",
-  "def": "A"
+  "def": "A",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocvault.com/champions/wave"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Werewolf By Night",
@@ -4576,7 +6859,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "White Tiger",
@@ -4588,7 +6878,14 @@
   },
   "abil": {},
   "atk": "A",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Wiccan",
@@ -4601,7 +6898,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Winter Soldier",
@@ -4616,6 +6920,13 @@
   "def": "D",
   "threats": [
    "Shock"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
   ]
  },
  {
@@ -4629,6 +6940,14 @@
   "def": "D",
   "threats": [
    "Bleed"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
   ]
  },
  {
@@ -4644,6 +6963,13 @@
   "def": "S",
   "threats": [
    "Bleed"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
   ]
  },
  {
@@ -4657,6 +6983,14 @@
   "def": "D",
   "threats": [
    "Bleed"
+  ],
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
   ]
  },
  {
@@ -4667,7 +7001,15 @@
   "imm": {},
   "abil": {},
   "atk": "B",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities",
+   "ability counters"
+  ]
  },
  {
   "name": "Yelena Belova",
@@ -4688,7 +7030,12 @@
   "profile": {
    "note": "During Elimination, Light and Heavy attacks can trigger Reversal and instant Bleeds. Keep track of her combo and favor safe punish windows.",
    "source": "https://www.mcocvault.com/champions/yelenabelova"
-  }
+  },
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": []
  },
  {
   "name": "Yellowjacket",
@@ -4700,7 +7047,14 @@
    "slow": true
   },
   "atk": "C",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  },
  {
   "name": "Yondu",
@@ -4712,7 +7066,14 @@
   },
   "abil": {},
   "atk": "S",
-  "def": "B"
+  "def": "B",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "ability counters"
+  ]
  },
  {
   "name": "Ægon",
@@ -4725,6 +7086,13 @@
    "trueAccuracy": "After 150-hit combo"
   },
   "atk": "A",
-  "def": "D"
+  "def": "D",
+  "source": {
+   "catalog": "https://marvel-contestofchampions.fandom.com/wiki/List_of_Champions",
+   "kit": "https://www.mcocguideblog.com/2017/05/champions-immune-to-bleed-poison-incinerate-coldsnap-shock-abilities.html"
+  },
+  "dataGaps": [
+   "immunities"
+  ]
  }
 ]
