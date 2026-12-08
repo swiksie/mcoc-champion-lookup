@@ -1,7 +1,12 @@
-# Catalysts needed to rank up, per rarity and starting rank.
-# Format: rarity|fromRank|count x Tier N Type; ...   (Type = Basic, Class or Alpha; Class catalysts must match the champion's class)
-# Source: community MCOC wiki "Upgrading" page, rank and level chart (read 8 Dec 2026). Gold and ISO-8 are not included: the wiki does not list them.
-# maxRank lines: rarity|max|N
+# Rank-up costs per rarity and starting rank.
+# Format: rarity|fromRank|catalysts|ISO points|rank fee gold|level-up gold using matching class ISO.
+# Max rank lines: rarity|max|N. Lower rarities can omit the three optional cost fields.
+# ISO points and level-up gold are for taking the starting rank from level 1 to max.
+# Gold and ISO figures are historical player measurements or estimates, not independently current-verified. ? = unavailable.
+# https://marvel-contestofchampions.fandom.com/wiki/Upgrading
+# https://forums.playcontestofchampions.com/en/discussion/316537/why-gold-offers-would-have-been-a-horrible-idea/p1
+# https://forums.playcontestofchampions.com/en/discussion/329681/almost-everything-you-know-about-iso-is-probably-wrong-part-two-i-need-how-much-iso/p1
+# https://forums.playcontestofchampions.com/en/discussion/245411/iso-required-to-level-up-a-6
 1|max|2
 1|1|1 x Tier 1 Basic
 2|max|3
@@ -12,23 +17,23 @@
 3|2|5 x Tier 2 Basic; 1 x Tier 2 Class
 3|3|3 x Tier 3 Basic; 2 x Tier 2 Class
 4|max|5
-4|1|4 x Tier 3 Basic; 3 x Tier 2 Class
-4|2|5 x Tier 3 Basic; 1 x Tier 3 Class; 1 x Tier 1 Alpha
-4|3|3 x Tier 4 Basic; 2 x Tier 3 Class; 1 x Tier 1 Alpha
-4|4|5 x Tier 4 Basic; 3 x Tier 4 Class; 2 x Tier 1 Alpha
+4|1|4 x Tier 3 Basic; 3 x Tier 2 Class|?|?|?
+4|2|5 x Tier 3 Basic; 1 x Tier 3 Class; 1 x Tier 1 Alpha|?|?|?
+4|3|3 x Tier 4 Basic; 2 x Tier 3 Class; 1 x Tier 1 Alpha|?|?|?
+4|4|5 x Tier 4 Basic; 3 x Tier 4 Class; 2 x Tier 1 Alpha|?|?|?
 5|max|5
-5|1|2 x Tier 4 Basic; 3 x Tier 3 Class; 5 x Tier 1 Alpha
-5|2|4 x Tier 4 Basic; 3 x Tier 4 Class; 5 x Tier 1 Alpha; 2 x Tier 2 Alpha
-5|3|6 x Tier 4 Basic; 4 x Tier 4 Class; 6 x Tier 1 Alpha; 4 x Tier 2 Alpha
-5|4|2 x Tier 5 Basic; 6 x Tier 4 Class; 6 x Tier 1 Alpha; 6 x Tier 2 Alpha
+5|1|2 x Tier 4 Basic; 3 x Tier 3 Class; 5 x Tier 1 Alpha|?|135642|41339
+5|2|4 x Tier 4 Basic; 3 x Tier 4 Class; 5 x Tier 1 Alpha; 2 x Tier 2 Alpha|?|271370|106553
+5|3|6 x Tier 4 Basic; 4 x Tier 4 Class; 6 x Tier 1 Alpha; 4 x Tier 2 Alpha|?|407056|212840
+5|4|2 x Tier 5 Basic; 6 x Tier 4 Class; 6 x Tier 1 Alpha; 6 x Tier 2 Alpha|452073|542742|320890
 6|max|5
-6|1|7 x Tier 4 Basic; 7 x Tier 4 Class; 3 x Tier 5 Basic; 7 x Tier 2 Alpha
-6|2|4 x Tier 5 Basic; 8 x Tier 4 Class; 1 x Tier 5 Class; 8 x Tier 2 Alpha
-6|3|3 x Tier 6 Basic; 5 x Tier 5 Basic; 2 x Tier 5 Class; 3 x Tier 3 Alpha
-6|4|6 x Tier 6 Basic; 3 x Tier 6 Class; 3 x Tier 5 Class; 6 x Tier 3 Alpha
+6|1|7 x Tier 4 Basic; 7 x Tier 4 Class; 3 x Tier 5 Basic; 7 x Tier 2 Alpha|430000|529173|420276
+6|2|4 x Tier 5 Basic; 8 x Tier 4 Class; 1 x Tier 5 Class; 8 x Tier 2 Alpha|950000|705565|635778
+6|3|3 x Tier 6 Basic; 5 x Tier 5 Basic; 2 x Tier 5 Class; 3 x Tier 3 Alpha|1100000|811399|744083
+6|4|6 x Tier 6 Basic; 3 x Tier 6 Class; 3 x Tier 5 Class; 6 x Tier 3 Alpha|?|?|?
 7|max|6
-7|1|7 x Tier 6 Basic; 4 x Tier 6 Class; 4 x Tier 5 Class; 7 x Tier 3 Alpha
-7|2|3 x Tier 4 Alpha; 5 x Tier 6 Class; 8 x Tier 6 Basic; 8 x Tier 3 Alpha; 5 x Tier 5 Class
-7|3|3 x Tier 7 Basic; 4 x Tier 4 Alpha; 6 x Tier 6 Class; 9 x Tier 6 Basic; 9 x Tier 3 Alpha
-7|4|3 x Tier 5 Alpha; 4 x Tier 7 Basic; 6 x Tier 4 Alpha; 7 x Tier 6 Class
-7|5|4 x Tier 7 Class; 4 x Tier 5 Alpha; 6 x Tier 7 Basic; 9 x Tier 4 Alpha
+7|1|7 x Tier 6 Basic; 4 x Tier 6 Class; 4 x Tier 5 Class; 7 x Tier 3 Alpha|?|?|?
+7|2|3 x Tier 4 Alpha; 5 x Tier 6 Class; 8 x Tier 6 Basic; 8 x Tier 3 Alpha; 5 x Tier 5 Class|?|?|?
+7|3|3 x Tier 7 Basic; 4 x Tier 4 Alpha; 6 x Tier 6 Class; 9 x Tier 6 Basic; 9 x Tier 3 Alpha|?|?|?
+7|4|3 x Tier 5 Alpha; 4 x Tier 7 Basic; 6 x Tier 4 Alpha; 7 x Tier 6 Class|?|?|?
+7|5|4 x Tier 7 Class; 4 x Tier 5 Alpha; 6 x Tier 7 Basic; 9 x Tier 4 Alpha|?|?|?
