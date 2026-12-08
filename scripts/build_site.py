@@ -13,5 +13,5 @@ payload = json.dumps({"champions": champions, "aw": aw, "extra": extra}, ensure_
 payload = payload.replace("</", "<\\/")  # keep the JSON from closing the <script> tag
 html = (ROOT / "src" / "index.html").read_text(encoding="utf-8").replace("/*DATA*/", payload)
 (ROOT / "dist").mkdir(exist_ok=True)
-(ROOT / "dist" / "index.html").write_text(html, encoding="utf-8")
+(ROOT / "dist" / "index.html").write_text(html, encoding="utf-8", newline="\n")
 print("wrote dist/index.html", len(html) // 1024, "KB")

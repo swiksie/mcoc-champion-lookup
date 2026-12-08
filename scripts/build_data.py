@@ -97,7 +97,7 @@ for n, threats in PROFILES.items():
         c["threats"] = threats
 
 
-(ROOT / "data" / "champions.json").write_text(json.dumps(champs, ensure_ascii=False, indent=1), encoding="utf-8")
+(ROOT / "data" / "champions.json").write_text(json.dumps(champs, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
 
 # Alliance War Season 71
 nodes = []
@@ -122,7 +122,7 @@ aw = {"season": 71, "defenseTactic": "Genesis 2026", "attackTactic": "Coda 2026"
       "attackTacticChampions": ["Doctor Doom", "Ghost Rider (Robbie Reyes)", "Kushala", "Purgatory", "Magik", "Agatha Harkness", "Scarlet Witch", "Diablo", "Dragon Man", "Mephisto", "White Tiger", "Wong", "Iron Man (Infamous)", "Star-Lord (Kitty Pryde)", "Jack O'Lantern", "Omega Sentinel", "Shuri", "Peni Parker", "Mysterio", "Lady Deathstrike", "Iron Man (Infinity War)", "Iron Man", "The Maker", "Sentinel"],
       "nodes": nodes, "nodeText": node_text,
       "nodeTextSource": "https://marvel-contestofchampions.fandom.com/wiki/Node"}
-(ROOT / "data" / "aw-season-71.json").write_text(json.dumps(aw, ensure_ascii=False, indent=1), encoding="utf-8")
+(ROOT / "data" / "aw-season-71.json").write_text(json.dumps(aw, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
 print(len(champs), "champions,", len(nodes), "AW nodes")
 
 # Extra reference data (rank-up costs, ...) -> data/extra.json
@@ -147,7 +147,7 @@ if rk_path.exists():
         r["steps"][frm] = items
     extra["rankup"] = ru
     extra["rankupSource"] = "https://marvel-contestofchampions.fandom.com/wiki/Upgrading"
-(ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8")
+(ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
 print("extra:", ", ".join(extra) or "none")
 
 # Masteries -> data/extra.json
@@ -175,7 +175,7 @@ if ms_path.exists():
     extra["masteries"] = ms
     extra["masteryPresets"] = presets
     extra["masteryPoints"] = 63
-    (ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8")
+    (ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     print("masteries:", len(ms), "presets:", len(presets))
 
 # Optional: ability summaries (MCOC-20) and synergies (MCOC-14) -> data/extra.json
@@ -193,7 +193,22 @@ if sy_path.exists():
         if line.strip() and not line.startswith("#") and line.count("|") >= 2:
             n, partners, eff = [x.strip() for x in line.split("|", 2)]
             extra["synergies"].append({"champ": n, "partners": [p.strip() for p in partners.split(",") if p.strip()], "effect": eff})
-(ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8")
+
+# Champion portraits use a fixed CDN base in the app. Store only relative paths.
+portrait_path = RAW / "portraits.txt"
+if portrait_path.exists():
+    portraits = {}
+    for line in portrait_path.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("#"):
+            continue
+        name, path = line.split("|", 1)
+        if not re.fullmatch(r"[a-f0-9]/[a-f0-9]{2}/[\w.%\-]+_portrait\.png", path, re.ASCII):
+            raise ValueError(f"Invalid portrait path for {name}: {path}")
+        champion = find(name)
+        if champion:
+            portraits[champion["name"]] = path
+    extra["portraits"] = portraits
+(ROOT / "data" / "extra.json").write_text(json.dumps(extra, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
 
 if missing:
     print("UNMATCHED:", sorted(missing), file=sys.stderr)
